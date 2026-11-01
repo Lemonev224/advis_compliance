@@ -2,8 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { Bell, ChevronDown, Search, Menu, X, Check, Users, FileText, IdCard, CornerDownLeft, LogOut, Languages, Globe, RotateCcw } from "lucide-react";
+import { usePathname, useRouter } from "next/navigation";
+import { Bell, ChevronDown, Search, Menu, X, Check, Users, FileText, IdCard, CornerDownLeft, LogOut, Languages, Globe, RotateCcw, HardHat, ArrowRight } from "lucide-react";
 import { cx, StatusText } from "@/compliance/components/ui";
 import { SidebarNav } from "./Sidebar";
 import { COMPANIES, documents } from "@/compliance/lib/data";
@@ -170,12 +170,32 @@ function AccountMenu() {
   );
 }
 
+// Search ignores accents and case, so "mendez" finds Méndez and "acogida" finds the Spanish label.
+const fold = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+const PAGES = [
+  { label: "Dashboard", href: "/compliance-demo" },
+  { label: "Action inbox", href: "/compliance-demo/inbox" },
+  { label: "Workers", href: "/compliance-demo/workers" },
+  { label: "Contracts", href: "/compliance-demo/workers/contracts" },
+  { label: "Documents", href: "/compliance-demo/workers/documents" },
+  { label: "Permits & immigration", href: "/compliance-demo/permits" },
+  { label: "Site access", href: "/compliance-demo/site-access" },
+  { label: "Calendar", href: "/compliance-demo/calendar" },
+  { label: "Inspection packs", href: "/compliance-demo/inspection-packs" },
+  { label: "Reports", href: "/compliance-demo/reports" },
+  { label: "Settings", href: "/compliance-demo/settings" },
+];
+
 function CommandPalette({ open, onClose }: { open: boolean; onClose: () => void }) {
   const { t } = useT();
-  const { workers, permits } = useDemo().data;
+  const router = useRouter();
+  const { workers, permits, siteBoard } = useDemo().data;
   const [q, setQ] = useState("");
+  const [active, setActive] = useState(0);
   const inputRef = useRef<HTMLInputElement>(null);
-  useEffect(() => { if (open) { setQ(""); setTimeout(() => inputRef.current?.focus(), 0); } }, [open]);
+  const listRef = useRef<HTMLDivElement>(null);
+  useEffect(() => { if (open) { setQ(""); setActive(0); setTimeout(() => inputRef.current?.focus(), 0); } }, [open]);
   useEffect(() => {
     if (!open) return;
     const k = (e: KeyboardEvent) => e.key === "Escape" && onClose();
@@ -183,34 +203,65 @@ function CommandPalette({ open, onClose }: { open: boolean; onClose: () => void 
     return () => document.removeEventListener("keydown", k);
   }, [open, onClose]);
   if (!open) return null;
-  // Matches the text as shown (translated) and the English original.
-  const m = (s: string) => s.toLowerCase().includes(q.toLowerCase()) || t(s).toLowerCase().includes(q.toLowerCase());
-  const groups = [
-    { label: t("Workers"), icon: Users, items: workers.filter((w) => m(w.name) || m(w.role)).slice(0, 5).map((w) => ({ t: w.name, s: `${t(w.role)} · ${w.company}`, href: `/compliance-demo/workers/${w.id}`, status: w.status })) },
-    { label: t("Documents"), icon: FileText, items: documents.filter((d) => m(d.name) || m(d.worker)).slice(0, 3).map((d) => ({ t: t(d.name), s: d.worker, href: "/compliance-demo/workers/documents", status: d.status })) },
-    { label: t("Permits"), icon: IdCard, items: permits.filter((p) => m(p.name) || m(p.type)).slice(0, 3).map((p) => ({ t: `${p.name} · ${t(p.stage)}`, s: t(p.type), href: "/compliance-demo/permits", status: undefined })) },
+
+  // Every word typed must appear in the English original or the text as shown (translated).
+  const words = fold(q).split(/\s+/).filter(Boolean);
+  const m = (...fields: string[]) => {
+    const hay = fold(fields.flatMap((f) => [f, t(f)]).join(" "));
+    return words.every((w) => hay.includes(w));
+  };
+  type Hit = { t: string; s: string; href: string; status?: "ok" | "warn" | "bad" | "pending" };
+  const groups: { label: string; icon: typeof Users; items: Hit[] }[] = [
+    { label: t("Workers"), icon: Users, items: workers.filter((w) => m(w.name, w.role, w.company, w.site, w.nat)).slice(0, 5)
+      .map((w) => ({ t: w.name, s: `${t(w.role)} · ${w.company} · ${w.site}`, href: `/compliance-demo/workers/${w.id}`, status: w.status })) },
+    { label: t("Sites"), icon: HardHat, items: siteBoard.filter((b) => m(b.name, b.project)).slice(0, 4)
+      .map((b) => ({ t: b.name, s: `${t(b.project)} · ${t("{n} workers", { n: b.assigned })}`, href: "/compliance-demo/site-access" })) },
+    { label: t("Permits"), icon: IdCard, items: permits.filter((p) => m(p.name, p.type, p.stage, p.company)).slice(0, 3)
+      .map((p) => ({ t: `${p.name} · ${t(p.stage)}`, s: t(p.type), href: `/compliance-demo/permits?open=${p.id}` })) },
+    { label: t("Documents"), icon: FileText, items: documents.filter((d) => m(d.name, d.worker, d.file)).slice(0, 3)
+      .map((d) => ({ t: t(d.name), s: `${d.worker} · ${d.file}`, href: "/compliance-demo/workers/documents", status: d.status })) },
+    { label: t("Pages"), icon: ArrowRight, items: (words.length ? PAGES.filter((pg) => m(pg.label)) : []).slice(0, 4)
+      .map((pg) => ({ t: t(pg.label), s: "", href: pg.href })) },
   ].filter((g) => g.items.length);
+  const flat = groups.flatMap((g) => g.items);
+  const go = (href: string) => { onClose(); router.push(href); };
+  const onKey = (e: React.KeyboardEvent) => {
+    if (e.key === "ArrowDown") { e.preventDefault(); setActive((a) => Math.min(flat.length - 1, a + 1)); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); setActive((a) => Math.max(0, a - 1)); }
+    else if (e.key === "Enter" && flat[active]) { e.preventDefault(); go(flat[active].href); }
+  };
+  let index = -1;
   return (
     <div className="fixed inset-0 z-50 flex items-start justify-center bg-nav-bg/40 px-4 pt-[12vh] backdrop-blur-[2px]" onMouseDown={onClose}>
       <div role="dialog" aria-label={t("Search")} className="w-full max-w-[600px] overflow-hidden rounded-card border border-line bg-surface shadow-pop" onMouseDown={(e) => e.stopPropagation()}>
         <div className="flex items-center gap-3 border-b border-line px-4">
           <Search className="size-[18px] text-ink-muted" aria-hidden />
-          <input ref={inputRef} value={q} onChange={(e) => setQ(e.target.value)} placeholder={t("Search workers, documents, permits…")} className="h-14 flex-1 bg-transparent outline-hidden text-[15px]" />
+          <input ref={inputRef} value={q} onChange={(e) => { setQ(e.target.value); setActive(0); }} onKeyDown={onKey}
+            role="combobox" aria-expanded aria-controls="search-results" aria-activedescendant={flat[active] ? `search-hit-${active}` : undefined}
+            placeholder={t("Search workers, sites, documents, permits…")} className="h-14 flex-1 bg-transparent outline-hidden text-[15px]" />
           <span className="kbd">Esc</span>
         </div>
-        <div className="max-h-[420px] overflow-y-auto p-1.5 scroll-thin">
+        <div ref={listRef} id="search-results" role="listbox" className="max-h-[420px] overflow-y-auto p-1.5 scroll-thin">
           {groups.length === 0 && <div className="px-3 py-10 text-center text-sm text-ink-muted">{t("No results for “{q}”", { q })}</div>}
           {groups.map((g) => (
             <div key={g.label} className="mb-1">
               <div className="eyebrow px-2.5 pt-2 pb-1">{g.label}</div>
-              {g.items.map((it, i) => (
-                <Link key={it.t + i} href={it.href} onClick={onClose} className="group flex items-center gap-3 rounded-ctl px-2.5 py-2 text-ink no-underline hover:bg-accent-tint hover:text-ink">
-                  <g.icon className="size-4 text-ink-muted" aria-hidden />
-                  <span className="min-w-0 flex-1"><span className="block truncate font-medium">{it.t}</span><span className="block truncate text-xs text-ink-muted">{it.s}</span></span>
-                  {it.status && it.status !== "ok" && <StatusText status={it.status}>{t({ warn: "Expiring", bad: "Blocked", pending: "Pending" }[it.status])}</StatusText>}
-                  <CornerDownLeft className="size-3.5 text-ink-muted opacity-0 group-hover:opacity-100" aria-hidden />
-                </Link>
-              ))}
+              {g.items.map((it) => {
+                index += 1;
+                const i = index;
+                const on = i === active;
+                return (
+                  <Link key={it.href + it.t} id={`search-hit-${i}`} role="option" aria-selected={on} href={it.href}
+                    onClick={(e) => { e.preventDefault(); go(it.href); }} onMouseEnter={() => setActive(i)}
+                    ref={(el) => { if (on && el) el.scrollIntoView({ block: "nearest" }); }}
+                    className={cx("group flex items-center gap-3 rounded-ctl px-2.5 py-2 text-ink no-underline hover:text-ink", on && "bg-accent-tint")}>
+                    <g.icon className="size-4 text-ink-muted" aria-hidden />
+                    <span className="min-w-0 flex-1"><span className="block truncate font-medium">{it.t}</span>{it.s && <span className="block truncate text-xs text-ink-muted">{it.s}</span>}</span>
+                    {it.status && it.status !== "ok" && <StatusText status={it.status}>{t({ warn: "Expiring", bad: "Blocked", pending: "Pending" }[it.status])}</StatusText>}
+                    <CornerDownLeft className={cx("size-3.5 text-ink-muted", on ? "opacity-100" : "opacity-0")} aria-hidden />
+                  </Link>
+                );
+              })}
             </div>
           ))}
         </div>
@@ -234,7 +285,6 @@ export function Topbar() {
     document.addEventListener("keydown", k);
     return () => document.removeEventListener("keydown", k);
   }, []);
-  const settings = pathname.startsWith("/compliance-demo/settings");
 
   return (
     <>
@@ -245,7 +295,7 @@ export function Topbar() {
         <button onClick={() => setPalette(true)} aria-label={t("Search")} className="btn-secondary w-10 px-0 sm:hidden"><Search className="size-[18px]" aria-hidden /></button>
         <button onClick={() => setPalette(true)} className="hidden sm:flex h-ctl max-w-[520px] flex-1 basis-[200px] items-center gap-2 rounded-ctl border border-line-input bg-surface-subtle px-3 text-left text-ink-muted hover:border-line-strong">
           <Search className="size-4" aria-hidden />
-          <span className="flex-1 truncate">{settings ? t("Search settings…") : t("Search workers, documents, permits…")}</span>
+          <span className="flex-1 truncate">{t("Search workers, sites, documents, permits…")}</span>
           <span className="kbd hidden sm:inline">⌘K</span>
         </button>
         <div className="ml-auto flex items-center gap-2">

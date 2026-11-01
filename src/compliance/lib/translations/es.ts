@@ -1124,4 +1124,9 @@ export const es: Record<string, string> = {
   "Built in seconds from today's data": "Se genera en segundos con los datos de hoy",
   "Signed": "Firmada el",
   "1 worker on this site cannot check in until their papers are fixed; the system blocks them automatically. Everyone else is cleared to work.": "1 trabajador de esta obra no puede fichar hasta que regularice sus papeles; el sistema lo bloquea automáticamente. El resto puede trabajar.",
+  "Pages": "Páginas",
+  "Add site": "Añadir obra",
+  "Search workers, sites, documents, permits…": "Buscar trabajadores, obras, documentos, permisos…",
+  "Adding sites is coming soon": "Añadir obras llegará pronto",
+  "In the full version you'll create a site with its address, dates and site manager, then assign workers to it. For now the demo has four sample sites.": "En la versión completa podrá crear una obra con su dirección, fechas y jefe de obra, y asignarle trabajadores. Por ahora la demo tiene cuatro obras de ejemplo.",
 };

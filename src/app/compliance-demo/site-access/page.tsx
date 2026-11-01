@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { UserPlus, ShieldCheck, MapPin } from "lucide-react";
+import { UserPlus, ShieldCheck, MapPin, Plus } from "lucide-react";
+import { useToast } from "@/compliance/components/Toast";
 import { PageHeader, Segmented, Avatar, StatusText, StatusPill, Progress, cx } from "@/compliance/components/ui";
 import { workerHref } from "@/compliance/lib/data";
 import { useDemo } from "@/compliance/components/DemoState";
@@ -18,6 +19,7 @@ export default function SiteAccessPage() {
   const { siteBoard, accessSummary: sum } = useDemo().data;
   const hrefFor = (name: string) => (live ? "/compliance-demo/workers" : workerHref(name));
   const [view, setView] = useState("board");
+  const notify = useToast();
   const flat = siteBoard.flatMap((s) => s.workers.map((w) => ({ ...w, site: s.name })));
 
   return (
@@ -28,6 +30,10 @@ export default function SiteAccessPage() {
         description={<>{longDate(lang, demoToday())} · {t("access is granted only while contract, permit and site documents are all valid")}</>}
         actions={<>
           <Segmented tone="strong" label={t("View")} active={view} onSelect={setView} items={[{ id: "board", label: t("Board") }, { id: "table", label: t("Table") }]} />
+          <button type="button" className="btn-secondary"
+            onClick={() => notify({ title: t("Adding sites is coming soon"), body: t("In the full version you'll create a site with its address, dates and site manager, then assign workers to it. For now the demo has four sample sites.") })}>
+            <Plus className="size-4" aria-hidden />{t("Add site")}
+          </button>
           <Link href="/compliance-demo/inspection-packs" className="btn-secondary"><ShieldCheck className="size-4" aria-hidden />{t("Inspection pack")}</Link>
           <Link href="/compliance-demo/workers" className="btn-primary"><UserPlus className="size-4" aria-hidden />{t("Assign workers")}</Link>
         </>}
