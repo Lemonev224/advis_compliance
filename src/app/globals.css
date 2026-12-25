@@ -98,3 +98,16 @@ body {
 .text-accent-light {
   color: var(--cyan);
 }
+
+/* Photos dissolve into the page instead of ending in a hard edge */
+.photo-fade {
+  mask-image: linear-gradient(to bottom, transparent 0%, black 45%, black 62%, transparent 100%);
+}
+.photo-fade-side {
+  mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+}
+@media (min-width: 1024px) {
+  .photo-fade-side {
+    mask-image: linear-gradient(to right, black 55%, transparent 100%);
+  }
+}

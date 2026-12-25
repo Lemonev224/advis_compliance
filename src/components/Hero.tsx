@@ -22,7 +22,7 @@ export function Hero() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, ease }}
-          className="pt-[128px] sm:pt-[152px]"
+          className="relative z-10 pt-[128px] sm:pt-[152px]"
         >
           <p className="text-[14px] font-semibold text-teal">{t("label")}</p>
           <h1 className="mt-5 max-w-[1020px] text-balance text-[38px] font-semibold leading-[1.06] tracking-[-0.035em] text-ink sm:text-[54px] lg:text-[68px]">
@@ -45,18 +45,25 @@ export function Hero() {
           </div>
         </motion.div>
 
-        <div className="relative mt-14 h-[240px] overflow-hidden rounded-lg sm:h-[340px] lg:mt-16 lg:h-[440px]">
-          <Image
-            src="/andorra.png"
-            alt={t("imageAlt")}
-            fill
-            loading="eager"
-            fetchPriority="high"
-            className="object-cover object-[50%_60%]"
-            sizes="(min-width: 1320px) 1240px, 100vw"
-          />
-        </div>
+      </Container>
 
+      {/* Full-width photo that dissolves into the white page above and below.
+          It starts just under the buttons so the sky becomes the page background. */}
+      <div className="photo-fade pointer-events-none relative -mt-4 h-[300px] sm:-mt-6 sm:h-[420px] lg:-mt-12 lg:h-[580px]">
+        <Image
+          src="/andorra.png"
+          alt={t("imageAlt")}
+          fill
+          loading="eager"
+          fetchPriority="high"
+          className="object-cover object-[50%_70%] saturate-[0.55]"
+          sizes="100vw"
+        />
+        <div aria-hidden className="absolute inset-0 bg-blue/25 mix-blend-soft-light" />
+        <div aria-hidden className="absolute inset-0 bg-white/15" />
+      </div>
+
+      <Container className="relative -mt-4 lg:-mt-6">
         <dl className="grid grid-cols-2 border-b border-ink/12 lg:grid-cols-4">
           {stats.map((s, i) => (
             <div

@@ -183,7 +183,7 @@ export function ButtonLink({
 }) {
   const styles = {
     primary: "bg-navy text-white hover:bg-[#1c2650]",
-    secondary: "border border-ink/15 text-ink hover:border-ink/40",
+    secondary: "border border-ink/15 bg-white text-ink hover:border-ink/40",
     light: "bg-white text-ink hover:bg-white/90",
   }[variant];
   return (

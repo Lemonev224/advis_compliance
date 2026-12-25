@@ -15,12 +15,12 @@ export function AboutSection() {
       <Container>
         <Reveal>
           <div className="grid overflow-hidden rounded-lg border border-ink/8 bg-white lg:grid-cols-2">
-            <div className="relative min-h-[280px] lg:min-h-[520px]">
+            <div className="photo-fade-side relative min-h-[280px] lg:min-h-[520px]">
               <Image
                 src="/andorra2.jpeg"
                 alt={t("imageAlt")}
                 fill
-                className="object-cover"
+                className="object-cover saturate-[0.55]"
                 sizes="(min-width: 1024px) 50vw, 100vw"
               />
             </div>
