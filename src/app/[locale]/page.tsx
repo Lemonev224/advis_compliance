@@ -5,7 +5,6 @@ import { ServicesSection } from "@/components/ServicesSection";
 import { SectorsSection } from "@/components/SectorsSection";
 import { WorkSection } from "@/components/WorkSection";
 import { HowItWorksSection } from "@/components/HowItWorksSection";
-import { StatsSection } from "@/components/StatsSection";
 import { WhySection } from "@/components/WhySection";
 import { AboutSection } from "@/components/AboutSection";
 import { FaqSection } from "@/components/FaqSection";
@@ -25,7 +24,6 @@ export default function Home() {
       <SectorsSection />
       <WorkSection />
       <HowItWorksSection />
-      <StatsSection />
       <WhySection />
       <AboutSection />
       <FaqSection />

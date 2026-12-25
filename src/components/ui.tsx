@@ -189,7 +189,7 @@ export function ButtonLink({
   return (
     <a
       href={href}
-      className={`group inline-flex items-center justify-center gap-2.5 rounded-xl px-6 py-3.5 text-[15px] font-semibold transition-colors ${styles} ${className}`}
+      className={`group inline-flex items-center justify-center gap-2.5 rounded-md px-6 py-3.5 text-[15px] font-semibold transition-colors ${styles} ${className}`}
     >
       {children}
     </a>

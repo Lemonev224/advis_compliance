@@ -54,17 +54,6 @@ body {
   background-color: var(--teal);
 }
 
-/* Flowing dashes along the hero connections */
-.flow-dash {
-  stroke-dasharray: 6 12;
-  animation: flow-dash 1.1s linear infinite;
-}
-@keyframes flow-dash {
-  to {
-    stroke-dashoffset: -18;
-  }
-}
-
 /* Fine technical grid, used as an ambient backdrop */
 .bg-grid {
   background-image:
@@ -102,16 +91,10 @@ body {
     scroll-behavior: auto !important;
   }
 }
-/* Heading highlight: the second half of each title, in the logo colours */
+/* Heading highlight: the second half of each title, in one logo colour */
 .text-accent {
-  background-image: linear-gradient(90deg, var(--blue) 0%, var(--teal) 55%, var(--cyan) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--blue);
 }
 .text-accent-light {
-  background-image: linear-gradient(90deg, #8fb2ff 0%, var(--cyan) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--cyan);
 }

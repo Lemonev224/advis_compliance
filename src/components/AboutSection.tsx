@@ -14,10 +14,10 @@ export function AboutSection() {
     <section id="company" className="relative bg-paper py-24 lg:py-32">
       <Container>
         <Reveal>
-          <div className="grid overflow-hidden rounded-[24px] border border-ink/8 bg-white lg:grid-cols-2">
+          <div className="grid overflow-hidden rounded-lg border border-ink/8 bg-white lg:grid-cols-2">
             <div className="relative min-h-[280px] lg:min-h-[520px]">
               <Image
-                src="/andorra.png"
+                src="/andorra2.jpeg"
                 alt={t("imageAlt")}
                 fill
                 className="object-cover"
