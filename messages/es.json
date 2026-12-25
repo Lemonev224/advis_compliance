@@ -1,416 +1,580 @@
 {
+  "meta": {
+    "title": "Advisorly: automatización de procesos y software a medida para empresas en crecimiento",
+    "description": "Automatizamos los pedidos, presupuestos, reservas y papeleo que frenan a las empresas, y desarrollamos software a medida cuando las herramientas estándar no encajan. Cerca de Barcelona y en Andorra. Auditoría de procesos gratuita.",
+    "keywords": [
+      "automatización de procesos",
+      "software a medida para empresas",
+      "automatización para pymes",
+      "consultoría de automatización Barcelona",
+      "automatización Andorra",
+      "automatizar pedidos en el ERP",
+      "automatización de reservas",
+      "desarrollo de software a medida Andorra"
+    ]
+  },
   "nav": {
-    "platform": "Plataforma",
-    "industries": "Sectores",
-    "howItWorks": "Cómo Funciona",
-    "company": "Empresa",
-    "contact": "Contacto",
-    "bookDemo": "Reservar una Demo",
-    "shiftcomply": "ShiftComply",
-    "tryDemo": "Prueba la demo"
+    "services": "Servicios",
+    "howItWorks": "Proceso",
+    "faq": "Preguntas",
+    "bookCall": "Reserva una auditoría gratuita",
+    "language": "Cambiar idioma",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "work": "Ejemplos",
+    "sectors": "A quién ayudamos"
   },
   "hero": {
-    "eyebrow": "Infraestructura de Cumplimiento",
-    "headlinePart1": "Cumplimiento normativo,",
-    "headlineHighlight": "integrado",
-    "headlinePart2": "en el negocio.",
-    "subtext": "Convertimos requisitos normativos complejos en infraestructura de software escalable para sectores regulados.",
-    "ctaPrimary": "Contáctanos",
-    "ctaSecondary": "Cómo Funciona"
-  },
-  "heroDashboard": {
-    "complianceStatus": "Estado de cumplimiento",
-    "onTrack": "Al día",
-    "controls": "Controles",
-    "evidence": "Evidencias",
-    "openRisks": "Riesgos abiertos"
+    "headlineLead": "Mejores procesos.",
+    "headlineHighlight": "Pensados para vuestro negocio.",
+    "subtext": "Automatizamos los pedidos, presupuestos, reservas y papeleo que frenan vuestro negocio, y desarrollamos software a medida cuando las herramientas estándar no encajan. Todo sobre las herramientas que ya usáis.",
+    "ctaPrimary": "Reserva una auditoría gratuita",
+    "ctaSecondary": "Cómo trabajamos",
+    "dashboard": {
+      "url": "app.advisorly.tech",
+      "workspace": "Empresa",
+      "nav": [
+        "Resumen",
+        "Pedidos",
+        "Reservas",
+        "Documentos",
+        "Ajustes"
+      ],
+      "title": "Resumen",
+      "subtitle": "Actualizado hace 2 minutos",
+      "search": "Buscar",
+      "range": "Últimos 30 días",
+      "chartTitle": "Solicitudes procesadas",
+      "chartLegend": "Diario",
+      "channelsTitle": "Por origen",
+      "activityTitle": "Actividad reciente",
+      "viewAll": "Ver todo",
+      "stats": [
+        {
+          "label": "Pedidos introducidos automáticamente",
+          "value": "342",
+          "delta": "+9%"
+        },
+        {
+          "label": "Reservas confirmadas",
+          "value": "128",
+          "delta": "+21"
+        },
+        {
+          "label": "Gestionado automáticamente",
+          "value": "94%",
+          "delta": "+3 pts"
+        },
+        {
+          "label": "Horas ahorradas",
+          "value": "74 h",
+          "delta": "+11 h"
+        }
+      ],
+      "channels": [
+        {
+          "label": "Correo",
+          "value": 46
+        },
+        {
+          "label": "WhatsApp",
+          "value": 31
+        },
+        {
+          "label": "Teléfono",
+          "value": 13
+        },
+        {
+          "label": "Formulario web",
+          "value": 10
+        }
+      ],
+      "rows": [
+        {
+          "item": "Pedido de compra PO-4821",
+          "party": "Grup Serra",
+          "route": "Correo → ERP",
+          "time": "09:42",
+          "status": "Sincronizado",
+          "tone": "ok"
+        },
+        {
+          "item": "Solicitud de presupuesto",
+          "party": "Vidal & Associats",
+          "route": "Formulario web → Borrador",
+          "time": "09:38",
+          "status": "Borrador listo",
+          "tone": "info"
+        },
+        {
+          "item": "Reserva, sábado 11:00",
+          "party": "Cliente",
+          "route": "WhatsApp → Calendario",
+          "time": "09:31",
+          "status": "Confirmada",
+          "tone": "ok"
+        },
+        {
+          "item": "Factura INV-2207",
+          "party": "Mas Ribes S.L.",
+          "route": "PDF → Contabilidad",
+          "time": "09:24",
+          "status": "Revisar",
+          "tone": "warn"
+        },
+        {
+          "item": "Pedido semanal a proveedor",
+          "party": "Proveedor",
+          "route": "Correo → Proveedor",
+          "time": "09:15",
+          "status": "Enviado",
+          "tone": "ok"
+        }
+      ]
+    },
+    "label": "Consultoría de tecnología y automatización · Andorra · Barcelona",
+    "facts": [
+      "Auditoría de procesos gratuita",
+      "Soluciones a medida cuando las necesitéis",
+      "En castellano e inglés"
+    ],
+    "flow": {
+      "inputsLabel": "Entra",
+      "outputsLabel": "Sale",
+      "inputs": [
+        {
+          "title": "Correo",
+          "text": "Pedido de compra adjunto (PDF)"
+        },
+        {
+          "title": "WhatsApp",
+          "text": "¿Puedo reservar para el sábado?"
+        },
+        {
+          "title": "Formulario web",
+          "text": "Solicitud de presupuesto, 3 artículos"
+        },
+        {
+          "title": "Teléfono",
+          "text": "Un cliente pregunta por el pedido #4821"
+        }
+      ],
+      "hub": {
+        "title": "Advisorly",
+        "text": "Lee, revisa, reparte"
+      },
+      "outputs": [
+        {
+          "title": "ERP",
+          "text": "Pedido #4821 creado"
+        },
+        {
+          "title": "Calendario",
+          "text": "Reserva confirmada"
+        },
+        {
+          "title": "Presupuestos",
+          "text": "Borrador Q-318 listo para revisar"
+        },
+        {
+          "title": "Panel",
+          "text": "Cifras de hoy actualizadas"
+        }
+      ]
+    },
+    "dashboardNote": "Panel de ejemplo. Todos los nombres y cifras son ilustrativos."
   },
   "problem": {
-    "headline": "El cumplimiento normativo no debería vivir en hojas de cálculo.",
-    "subtext": "Las normativas son complejas. Los requisitos cambian. Las evidencias están dispersas entre sistemas. Los equipos dedican tiempo valioso a hacer seguimiento manual de controles, documentos, riesgos y obligaciones.",
-    "points": {
-      "manual": {
-        "title": "Procesos manuales",
-        "description": "Controles, políticas y revisiones gestionados a mano, una actualización de hoja de cálculo tras otra."
+    "titleLead": "Los negocios funcionan con mensajes y papeleo.",
+    "titleHighlight": "Y los dos lo frenan todo.",
+    "subtext": "Pedidos, presupuestos, reservas y documentos llegan por correo, WhatsApp, teléfono y papel. Alguien los vuelve a teclear, los persigue y corrige los errores. Es tiempo que no vuelve.",
+    "items": [
+      {
+        "title": "Pedidos tecleados a mano",
+        "text": "Los pedidos de clientes y a proveedores llegan en PDF, correo y llamadas, y alguien vuelve a escribir cada línea."
       },
-      "fragmented": {
-        "title": "Evidencias fragmentadas",
-        "description": "Pruebas de cumplimiento dispersas entre herramientas, tickets, bandejas de entrada y unidades compartidas."
+      {
+        "title": "Solicitudes esperando",
+        "text": "Las peticiones de presupuesto pasan días en la bandeja. Los mensajes de clientes a las once de la noche se quedan sin respuesta."
       },
-      "changing": {
-        "title": "Normativas cambiantes",
-        "description": "Los requisitos cambian mientras el proceso creado para cumplirlos permanece estático."
+      {
+        "title": "Nadie sabe en qué punto está",
+        "text": "Dónde está un pedido, qué está reservado, qué va con retraso: vive en una pizarra o en la cabeza de una persona."
       },
-      "disconnected": {
-        "title": "Sistemas desconectados",
-        "description": "El cumplimiento normativo queda al margen de los sistemas donde realmente se hace el trabajo."
+      {
+        "title": "Documentos por todas partes",
+        "text": "Facturas, albaranes y certificados repartidos entre carpetas y correos."
       }
+    ],
+    "exampleLabel": "Por ejemplo",
+    "exampleValue": "10 horas a la semana",
+    "exampleText": "Un equipo que dedica 3 minutos a volver a teclear cada uno de 40 pedidos al día pierde unas 10 horas a la semana en introducir datos.",
+    "handledTag": "Lo gestiona Advisorly",
+    "finalTitle": "El trabajo en el que sois buenos de verdad",
+    "finalText": "Vuestros clientes, vuestro producto, vuestro equipo.",
+    "finalTag": "Vuelve a ser vuestro"
+  },
+  "services": {
+    "titleLead": "Software que se adapta",
+    "titleHighlight": "a cómo funciona vuestro negocio.",
+    "subtext": "Empezamos por las herramientas que ya tenéis y las conectamos. Cuando nada estándar encaja, desarrollamos una solución a medida alrededor de cómo trabajáis.",
+    "items": [
+      {
+        "title": "Soluciones a medida",
+        "text": "Cuando las herramientas estándar no encajan, construimos software alrededor de vuestro proceso: seguimiento de pedidos, checklists, aprobaciones, portales de clientes y herramientas internas que el equipo usa de verdad."
+      },
+      {
+        "title": "Presupuestos y pedidos",
+        "text": "Solicitudes y pedidos leídos automáticamente, borradores de presupuesto en horas y pedidos limpios directos a vuestro sistema."
+      },
+      {
+        "title": "Mensajes de clientes y reservas",
+        "text": "Un asistente que responde en WhatsApp, Instagram y la web, gestiona reservas y citas, y envía recordatorios, de día y de noche."
+      },
+      {
+        "title": "Paneles",
+        "text": "Pedidos, reservas, trabajos con retraso y facturas pendientes en una sola pantalla, actualizados cada día."
+      }
+    ],
+    "visual": {
+      "appTitle": "Pedido de cliente #1042",
+      "appSub": "Grup Serra · 24 artículos",
+      "steps": [
+        "Recibido",
+        "Preparado",
+        "Revisado",
+        "Entregado"
+      ],
+      "appButton": "Marcar paso hecho",
+      "appProgress": "2 de 4 pasos hechos",
+      "orderFile": "PO-4821.pdf",
+      "orderFrom": "De Grup Serra",
+      "orderLabel": "Pedido #4821",
+      "qty": "Unidades",
+      "delivery": "Entrega",
+      "deliveryVal": "12 dic",
+      "orderStatus": "Creado en vuestro ERP",
+      "cert": "Certificado de material 3.1",
+      "certSub": "Chapa de acero · Lote 7741",
+      "certStatus": "Revisado y archivado",
+      "cae": "Seguro de la contrata",
+      "caeStatus": "Caduca en 14 días",
+      "dashTitle": "Pedidos esta semana",
+      "onTime": "A tiempo",
+      "late": "Con retraso",
+      "days": [
+        "lu",
+        "ma",
+        "mi",
+        "ju",
+        "vi",
+        "sá",
+        "do"
+      ],
+      "chatIn": "Hola, ¿tenéis algo libre el sábado?",
+      "chatOut": "Sí, a las 11:00 o a las 17:30. ¿Qué os va mejor?",
+      "chatStatus": "Cita reservada"
+    },
+    "cta": "Reserva una auditoría gratuita"
+  },
+  "work": {
+    "titleLead": "Lo que construimos,",
+    "titleHighlight": "con datos de ejemplo.",
+    "subtext": "Cómo los pedidos, presupuestos y reservas pasan de donde llegan a los sistemas que ya usáis. Los nombres y cifras son inventados.",
+    "figure": "Fig.",
+    "captions": {
+      "flow": "De cualquier origen a vuestros sistemas"
     }
   },
-  "solution": {
-    "headline": "Documentación de cumplimiento, gestionada por la plataforma.",
-    "description": "Transformamos políticas, evidencias y trámites en un único flujo de trabajo automatizado para que tu equipo dedique menos tiempo a buscar documentos y más a hacer crecer el negocio.",
-    "cta": "Habla con nosotros",
-    "live": "En vivo",
-    "complianceScore": "Puntuación de cumplimiento",
-    "paperworkByType": "Documentación por tipo",
-    "filingStatus": "Estado de tramitación",
-    "disclaimer": "Maqueta de producto mostrada con datos ilustrativos únicamente con fines demostrativos.",
-    "points": {
-      "intake": {
-        "title": "Recepción automatizada",
-        "description": "Las políticas, contratos y certificados se capturan y organizan desde el momento en que llegan."
-      },
-      "verification": {
-        "title": "Verificación continua",
-        "description": "Cada documento se verifica automáticamente contra los marcos normativos que debe cumplir."
-      },
-      "filing": {
-        "title": "Archivado listo para auditoría",
-        "description": "La documentación aprobada se archiva y gestiona por versiones, lista para presentar a cualquier auditor bajo demanda."
-      }
-    },
-    "bars": {
-      "policies": "Políticas",
-      "contracts": "Contratos",
-      "audits": "Auditorías",
-      "certs": "Certificados"
-    },
-    "segments": {
-      "approved": "Aprobado",
-      "review": "En revisión",
-      "pending": "Pendiente"
-    }
-  },
-  "architecture": {
-    "headline": "Creado una vez. Adaptado a cada sector.",
-    "subtext": "La misma infraestructura de cumplimiento se adapta a diferentes entornos normativos, ampliándose en módulos específicos de cada sector y, con el tiempo, en productos específicos de cada sector.",
-    "layerInfrastructure": "Infraestructura de Cumplimiento",
-    "coreModules": {
-      "controls": "Controles",
-      "evidence": "Evidencias",
-      "risk": "Riesgo"
-    },
-    "layerIndustryModules": "Módulos Sectoriales",
-    "industries": {
-      "hospitality": "Hostelería",
-      "logistics": "Logística",
-      "retail": "Comercio",
-      "construction": "Construcción"
-    },
-    "layerSaasProducts": "Productos SaaS",
-    "disclaimer": "Los módulos sectoriales están diseñados para dar soporte a estos sectores a medida que la plataforma se amplíe — no reflejan a los clientes actuales."
-  },
-  "dashboard": {
-    "eyebrow": "Producto",
-    "headline": "Tu centro de mando del cumplimiento.",
-    "subtext": "Controles, evidencias, riesgo y monitoreo, unificados en una sola vista operativa.",
-    "illustrativeLabel": "Datos ilustrativos de muestra",
-    "tabs": {
-      "overview": "Resumen",
-      "controls": "Controles",
-      "evidence": "Evidencias",
-      "risk": "Riesgo"
-    },
-    "complianceStatus": "Estado de cumplimiento",
-    "onTrack": "Al día",
-    "controlsLabel": "Controles",
-    "evidenceLabel": "Evidencias",
-    "evidenceCaption": "elementos recopilados",
-    "openRisksLabel": "Riesgos abiertos",
-    "openRisksCaption": "2 marcados esta semana",
-    "frameworksLabel": "Marcos normativos",
-    "coverage": "cobertura",
-    "recentActivity": "Actividad reciente",
-    "live": "En directo",
-    "activity": {
-      "evidenceVerified": {
-        "label": "Evidencia verificada",
-        "detail": "Revisión de accesos Q3 · automatizada",
-        "time": "hace 2 min"
-      },
-      "controlUpdated": {
-        "label": "Control actualizado",
-        "detail": "Cifrado en reposo · CC6.1",
-        "time": "hace 18 min"
-      },
-      "riskIdentified": {
-        "label": "Riesgo identificado",
-        "detail": "Alcance de acceso de proveedores · Medio",
-        "time": "hace 41 min"
-      },
-      "policyReviewed": {
-        "label": "Política revisada",
-        "detail": "Política de retención de datos · v3.2",
-        "time": "hace 1 h"
-      }
-    },
-    "footnote": "Este mockup de producto se muestra con datos ilustrativos únicamente con fines de demostración."
-  },
-  "integrations": {
-    "headline": "Conecta las herramientas que tus equipos ya utilizan.",
-    "cardTitle": "Sincroniza controles, evidencias y registros automáticamente.",
-    "cardSubtext": "Sin sustituir nada. Statum se conecta a los sistemas CRM, ERP y RRHH que ya utilizas.",
-    "cta": "Explora las integraciones"
-  },
-  "industries": {
-    "headline": "Infraestructura de cumplimiento para sectores regulados.",
-    "subtext": "La misma infraestructura central está diseñada para dar soporte a diversos entornos normativos a medida que la plataforma se amplíe.",
-    "ctaTalkToUs": "Habla con nosotros",
-    "moduleLabels": {
-      "controls": "Controles",
-      "evidence": "Evidencias",
-      "risk": "Riesgo",
-      "monitoring": "Monitoreo"
-    },
-    "list": {
-      "logistics": {
-        "name": "Logística",
-        "note": "Creado para dar soporte a cadenas de suministro, operaciones de transporte y gestión de flotas.",
-        "focus": [
-          "Cumplimiento de transportistas",
-          "Documentación de flota",
-          "Auditorías de rutas"
-        ]
-      },
-      "construction": {
-        "name": "Construcción",
-        "note": "Diseñado para la ejecución de proyectos, contratistas, operaciones de obra y cumplimiento normativo.",
-        "focus": [
-          "Registros de seguridad de obra",
-          "Verificación de contratistas",
-          "Seguimiento de permisos"
-        ]
-      },
-      "retail": {
-        "name": "Comercio",
-        "note": "Creado para dar soporte a tiendas, comercio electrónico, inventario y operaciones con clientes.",
-        "focus": [
-          "Protección de datos",
-          "Auditorías de proveedores",
-          "Normativa de consumo"
-        ]
-      },
-      "hospitality": {
-        "name": "Hostelería",
-        "note": "Diseñado para hoteles, restaurantes, salas y operaciones centradas en el cliente.",
-        "focus": [
-          "Gestión de datos de huéspedes",
-          "Salud y seguridad",
-          "Licencias"
-        ]
-      },
-      "tourism": {
-        "name": "Turismo",
-        "note": "Creado para dar soporte a empresas de viajes, operadores turísticos y experiencias para visitantes.",
-        "focus": [
-          "Normativa transfronteriza",
-          "Datos de reservas",
-          "Licencias de operador"
-        ]
-      },
-      "other": {
-        "name": "Otros Sectores",
-        "note": "Infraestructura flexible diseñada para adaptarse a nuevos sectores y modelos de negocio.",
-        "focus": [
-          "Conjuntos de controles personalizados",
-          "Nuevos marcos normativos",
-          "Normativa emergente"
-        ]
-      }
+  "why": {
+    "titleLead": "Por qué trabajar",
+    "titleHighlight": "con Advisorly.",
+    "subtext": "Advisorly está dirigida por sus fundadores. Trabajáis directamente con quienes diseñan y construyen vuestro software, desde la primera llamada hasta cada mejora.",
+    "note": "Construimos y mantenemos el software. Para cuestiones legales, fiscales o contables, seguid con vuestra gestoría o asesor.",
+    "compare": {
+      "us": "Advisorly",
+      "them": "Proyecto informático típico",
+      "rows": [
+        {
+          "label": "Quién lo construye",
+          "us": "Los fundadores con quienes habláis",
+          "them": "Un equipo que no conocéis"
+        },
+        {
+          "label": "Encaje",
+          "us": "Hecho alrededor de vuestro proceso",
+          "them": "Os adaptáis al software"
+        },
+        {
+          "label": "Vuestros sistemas",
+          "us": "Se mantienen y se conectan",
+          "them": "A menudo se sustituyen"
+        },
+        {
+          "label": "Primera versión",
+          "us": "Dos o tres semanas",
+          "them": "Meses"
+        },
+        {
+          "label": "Tras el lanzamiento",
+          "us": "Mejorado cada mes",
+          "them": "Tiques de soporte"
+        },
+        {
+          "label": "Precio",
+          "us": "Cerrado antes de empezar",
+          "them": "Facturado por horas"
+        }
+      ]
     }
   },
   "howItWorks": {
-    "headline": "De la normativa a la infraestructura operativa.",
-    "subtext": "El cumplimiento normativo no es una configuración puntual. Cada ciclo entender, construir, monitorear, escalar alimenta el siguiente, de modo que la infraestructura mantiene el ritmo a medida que cambian los requisitos y las operaciones.",
-    "cta": "Más información",
-    "steps": {
-      "understand": {
-        "title": "Entender",
-        "description": "Traducir los requisitos normativos en controles estructurados."
+    "titleLead": "De un proceso caótico",
+    "titleHighlight": "a software que lo hace funcionar.",
+    "subtext": "Cuatro pasos. Vosotros seguís con vuestro negocio mientras construimos.",
+    "steps": [
+      {
+        "title": "Auditoría",
+        "text": "Pasamos una hora con vosotros para ver cómo se mueven hoy los pedidos, presupuestos, reservas y el trabajo de oficina."
       },
-      "build": {
-        "title": "Construir",
-        "description": "Convertir los controles en políticas, flujos de trabajo y procesos operativos."
+      {
+        "title": "Plan",
+        "text": "Recibís un plan de una página: qué proceso arreglar primero, qué ahorra y qué cuesta."
       },
-      "monitor": {
-        "title": "Monitorear",
-        "description": "Hacer seguimiento continuo del cumplimiento y recopilar evidencias."
+      {
+        "title": "Desarrollo",
+        "text": "Construimos el software sobre vuestros sistemas actuales. La primera versión suele funcionar en dos o tres semanas."
       },
-      "scale": {
-        "title": "Escalar",
-        "description": "Ampliar la misma infraestructura a nuevos requisitos, entidades y sectores."
+      {
+        "title": "Funcionamiento y mejora",
+        "text": "Lo supervisamos, lo corregimos y lo mejoramos cada mes, con un breve informe con las cifras."
       }
+    ],
+    "visual": {
+      "auditTitle": "Auditoría de procesos gratuita",
+      "auditTime": "Martes 10:00 · 1 hora",
+      "auditStatus": "Confirmada",
+      "planTitle": "Vuestro plan de una página",
+      "planItems": [
+        "Pedidos a vuestro sistema",
+        "Borradores de presupuesto automáticos",
+        "Panel semanal"
+      ],
+      "buildLabel": "Conectado",
+      "runTitle": "Informe mensual",
+      "runMonth": "Este mes",
+      "runLabel": "Horas ahorradas"
     }
   },
-  "proof": {
-    "headline": "Construido una vez. Construido para durar.",
-    "subtext": "No añadimos el cumplimiento normativo sobre software antiguo. La infraestructura —controles, evidencias, riesgo y monitoreo— se construyó primero, para que cada módulo sectorial herede el mismo rigor.",
-    "stats": {
-      "modules": {
-        "caption": "módulos principales: controles, evidencias, riesgo y monitoreo"
+  "tools": {
+    "titleLead": "Funciona con",
+    "titleHighlight": "las herramientas que ya usáis.",
+    "subtext": "Conectamos lo que tenéis en lugar de pediros que cambiéis. Si algo hay que sustituirlo, os decimos antes por qué y cuánto cuesta.",
+    "flow": {
+      "customers": "Vuestros clientes",
+      "customersNote": "WhatsApp, correo, llamadas",
+      "app": "Advisorly",
+      "appNote": "Recoge, revisa, ordena",
+      "systems": "Vuestros sistemas",
+      "systemsNote": "ERP, hojas de cálculo, contabilidad"
+    },
+    "items": [
+      {
+        "title": "Correo, WhatsApp y PDF",
+        "text": "Pedidos, presupuestos y reservas leídos donde ya llegan."
       },
-      "frameworks": {
-        "caption": "marcos normativos de referencia, desde ISO 27001 hasta la EU AI Act"
+      {
+        "title": "Vuestro ERP o sistema de reservas",
+        "text": "Datos limpios, sin volver a teclear. Vuestros sistemas se quedan donde están."
       },
-      "industries": {
-        "caption": "sectores que la plataforma está diseñada para soportar"
+      {
+        "title": "Vuestro equipo",
+        "text": "Pantallas sencillas en tableta o móvil en lugar de papel y pizarras."
       }
-    }
+    ]
+  },
+  "faq": {
+    "titleLead": "Preguntas,",
+    "titleHighlight": "respuestas.",
+    "items": [
+      {
+        "q": "¿Qué pasa en la auditoría gratuita?",
+        "a": "Pasamos una hora con vosotros viendo cómo se mueven hoy los pedidos, presupuestos, reservas y el trabajo de oficina. Recibís un plan de una página con qué arreglar primero, qué ahorra y qué cuesta. Sin compromiso."
+      },
+      {
+        "q": "¿Trabajáis con mi tipo de negocio?",
+        "a": "Probablemente. La industria y la hostelería son donde más experiencia tenemos, pero trabajamos con cualquier negocio en el que los pedidos, las solicitudes y el papeleo ocupan demasiado tiempo. Si no podemos ayudar, os lo diremos con sinceridad."
+      },
+      {
+        "q": "¿Desarrolláis software a medida o usáis herramientas existentes?",
+        "a": "Las dos cosas. Empezamos por las herramientas que ya tenéis y las conectamos. Cuando nada estándar encaja, desarrollamos una solución a medida para vuestro negocio."
+      },
+      {
+        "q": "¿Tenemos que cambiar de ERP o de sistema de reservas?",
+        "a": "No. Construimos sobre lo que tenéis. Si algo realmente hay que sustituirlo, os lo decimos antes de empezar."
+      },
+      {
+        "q": "¿Cuánto tarda en funcionar?",
+        "a": "La primera versión suele funcionar en dos o tres semanas, y después mejora mes a mes."
+      },
+      {
+        "q": "¿Y si la IA se equivoca?",
+        "a": "Todo lo que no esté claro se marca para que lo revise una persona antes de llegar a vuestros sistemas. Vosotros mantenéis el control."
+      },
+      {
+        "q": "¿Están seguros nuestros datos?",
+        "a": "Solo los ve quien vosotros decidáis, y todo se configura pensando en la protección de datos desde el primer día. En la llamada os explicamos exactamente dónde se guardan."
+      },
+      {
+        "q": "¿Dónde trabajáis y en qué idiomas?",
+        "a": "En persona en Barcelona, el Vallès y Andorra, y a distancia en cualquier otro sitio. En castellano o inglés."
+      }
+    ],
+    "intro": "Lo que hay que saber antes de reservar. Para cualquier otra cosa,",
+    "introLink": "preguntadnos directamente."
   },
   "about": {
-    "headline": "Construyendo la infraestructura detrás de la próxima generación de negocios regulados.",
-    "subtext": "Estamos construyendo un nuevo enfoque para el cumplimiento normativo: infraestructura de software que puede adaptarse a diferentes entornos normativos, sectores y modelos de negocio. Con sede en Andorra, en el corazón de Europa.",
-    "markers": {
-      "andorra": "Creado en Andorra",
-      "europe": "Diseñado para Europa",
-      "global": "Creado para escalar globalmente"
-    }
+    "headline": "Fundadores que construyen, no solo aconsejan.",
+    "subtext": "Advisorly tiene su sede en Andorra y también da servicio en toda la zona de Barcelona. Trabajamos con negocios de todo tipo para encontrar dónde se pierde el tiempo entre pedidos, presupuestos, reservas y papeleo, lo automatizamos, desarrollamos software a medida donde hace falta y lo seguimos mejorando.",
+    "markers": [
+      "Andorra y zona de Barcelona",
+      "En castellano e inglés",
+      "Software hecho alrededor de vuestro proceso"
+    ],
+    "imageAlt": "Andorra la Vella, Andorra"
   },
   "contact": {
-    "headline": "¿Listos para integrar el cumplimiento en tu negocio?",
-    "subtext": "Habla con nosotros sobre la infraestructura de cumplimiento que tu negocio necesita.",
+    "headline": "Reserva una auditoría de procesos gratuita",
+    "subtext": "Contadnos un poco sobre vuestro negocio. Veremos cómo se mueven hoy los pedidos, presupuestos, reservas y el trabajo de oficina, y os diremos qué arreglaríamos primero.",
+    "points": [
+      "Sin compromiso",
+      "En castellano o inglés",
+      "En persona o en línea"
+    ],
     "form": {
       "name": "Nombre",
-      "namePlaceholder": "Jane Doe",
-      "email": "Correo de trabajo",
-      "emailPlaceholder": "jane@empresa.com",
-      "company": "Empresa",
-      "companyPlaceholder": "Nombre de la empresa",
-      "message": "¿Qué quieres resolver?",
-      "messagePlaceholder": "Cuéntanos un poco sobre tus necesidades de cumplimiento",
-      "submit": "Enviar mensaje",
+      "namePlaceholder": "Tu nombre",
+      "email": "Correo electrónico",
+      "emailPlaceholder": "tu@negocio.com",
+      "company": "Nombre del negocio",
+      "companyPlaceholder": "Vuestro negocio",
+      "phone": "Teléfono",
+      "phonePlaceholder": "Opcional",
+      "size": "Número de trabajadores",
+      "sizeOptions": [
+        "1–10",
+        "11–50",
+        "51–150",
+        "Más de 150"
+      ],
+      "problem": "Problema principal",
+      "problemOptions": [
+        "Pedidos y presupuestos",
+        "Reservas y mensajes de clientes",
+        "Facturas y documentos",
+        "Una solución a medida",
+        "Aún no lo sé"
+      ],
+      "location": "Ubicación",
+      "locationOptions": [
+        "Zona de Barcelona",
+        "Andorra",
+        "Resto de España",
+        "Otro lugar"
+      ],
+      "message": "¿Qué proceso os frena más?",
+      "messagePlaceholder": "Opcional",
+      "select": "Elige una",
+      "submit": "Reservar mi auditoría gratuita",
       "submitting": "Enviando…",
-      "success": "Gracias — nos pondremos en contacto en breve.",
-      "genericError": "Algo salió mal. Inténtalo de nuevo."
+      "success": "Gracias. Nos pondremos en contacto en un día laborable para buscar un momento.",
+      "genericError": "Algo ha fallado. Inténtalo de nuevo."
     }
   },
   "footer": {
-    "location": "Andorra · Europa",
+    "tagline": "Automatización de procesos y software a medida para empresas en crecimiento.",
+    "location": "Barcelona · Andorra",
     "links": {
-      "industries": "Sectores",
-      "howItWorks": "Cómo Funciona",
-      "terms": "Términos de Uso",
-      "privacy": "Política de Privacidad"
+      "services": "Servicios",
+      "howItWorks": "Proceso",
+      "faq": "Preguntas",
+      "contact": "Reserva una auditoría gratuita",
+      "terms": "Condiciones de uso",
+      "privacy": "Política de privacidad",
+      "work": "Ejemplos",
+      "sectors": "A quién ayudamos"
     },
     "rights": "Todos los derechos reservados."
   },
-  "shiftcomply": {
-    "metaTitle": "ShiftComply: personal de temporada, contratos y alojamiento",
-    "metaDescription": "ShiftComply reúne los contratos de temporada, las habitaciones del personal y los documentos laborales de los hoteles, y te avisa antes de que nada caduque.",
-    "headline": "Personal de temporada, contratos y alojamiento, en un solo lugar.",
-    "subtext": "ShiftComply reúne cada contrato de temporada, habitación del personal y documento laboral, y te avisa antes de que nada caduque, para que nadie se quede en una habitación cuando su contrato ya ha terminado.",
-    "ctaDemo": "Prueba la demo",
-    "ctaContact": "Habla con nosotros",
-    "builtFor": "Pensado para los hoteles de temporada de Andorra",
-    "problemTitle": "El final de temporada es cuando todo se escapa",
-    "problems": {
-      "rooms": {
-        "title": "Habitaciones sin contrato",
-        "text": "Un contrato termina, pero el empleado sigue en una habitación del personal, sin ninguna prórroga registrada."
-      },
-      "documents": {
-        "title": "Documentos que caducan en silencio",
-        "text": "Permisos de trabajo, documentos de identidad y certificados caducan sin que nadie lo note hasta una inspección."
-      },
-      "spreadsheets": {
-        "title": "Todo está disperso",
-        "text": "Los contratos en una carpeta, las habitaciones en una hoja de cálculo y los permisos en el correo de alguien."
-      }
-    },
-    "featuresTitle": "Qué hace ShiftComply",
-    "featuresSubtext": "Una sola vista de quién trabaja para ti, dónde vive y qué falta.",
-    "features": {
-      "contracts": {
-        "title": "Contratos con avisos",
-        "text": "Mira qué contratos terminan en los próximos 30 días, renuévalos en un solo paso y conserva el historial."
-      },
-      "housing": {
-        "title": "Alojamiento ligado a los contratos",
-        "text": "Cada estancia sigue el contrato que la ampara, y las salidas atrasadas quedan señaladas."
-      },
-      "documents": {
-        "title": "Documentos archivados",
-        "text": "Contratos firmados, documentos de identidad, permisos y certificados de cada empleado, con fechas de caducidad y versiones anteriores."
-      },
-      "reminders": {
-        "title": "Recordatorios y calendario",
-        "text": "Un calendario y una cronología de finales de contrato, salidas y documentos que caducan."
-      },
-      "team": {
-        "title": "Tu equipo, tu gestoría",
-        "text": "Invita a los responsables y da acceso de solo lectura a tu gestoría en lugar de enviar hojas de cálculo."
-      },
-      "import": {
-        "title": "Configuración en minutos",
-        "text": "Importa el personal desde una hoja de cálculo y añade todo un edificio de personal de una vez."
-      }
-    },
-    "stepsTitle": "Cómo funciona",
-    "steps": {
-      "one": {
-        "title": "Añade habitaciones y personal",
-        "text": "Importa la lista del personal y describe los edificios del personal."
-      },
-      "two": {
-        "title": "ShiftComply vigila las fechas",
-        "text": "Los finales de contrato, las salidas y las caducidades de documentos se controlan por ti."
-      },
-      "three": {
-        "title": "Actúa sobre lo necesario",
-        "text": "El panel muestra qué renovar, quién debe salir y qué hay que recoger."
-      }
-    },
-    "privacyTitle": "Pensado para datos del personal",
-    "privacy": {
-      "access": "Solo las personas que invites pueden ver tu hotel, con acceso de administrador, responsable o solo lectura.",
-      "files": "Los documentos se guardan de forma privada, se abren con enlaces de corta duración y cada consulta queda registrada.",
-      "control": "Archiva a quienes se van, exporta tus datos o elimina registros definitivamente."
-    },
-    "ctaTitle": "Míralo con un hotel de ejemplo",
-    "ctaText": "La demo funciona con datos inventados de un hotel de temporada. Pídenos un código de acceso.",
-    "screenshotAlt": "El panel de ShiftComply con contratos que terminan pronto, habitaciones atrasadas y documentos que faltan",
-    "demo": {
-      "metaTitle": "Demo de ShiftComply",
-      "title": "Prueba la demo de ShiftComply",
-      "text": "Explora un hotel de temporada de ejemplo con personal, habitaciones, contratos y documentos. Introduce el código de acceso que te han dado.",
-      "label": "Código de acceso",
-      "placeholder": "Tu código",
-      "submit": "Abrir la demo",
-      "checking": "Comprobando",
-      "wrong": "Ese código no es correcto. Revísalo y vuelve a intentarlo.",
-      "failed": "No se ha podido comprobar el código. Vuelve a intentarlo.",
-      "noCode": "¿Aún no tienes código?",
-      "askUs": "Pídenos uno",
-      "points": {
-        "staff": "18 empleados de ejemplo con contratos de temporada",
-        "housing": "Alojamiento del personal con salidas atrasadas por resolver",
-        "documents": "Documentos, avisos de caducidad e historial"
-      },
-      "note": "Todo lo que hay en la demo es inventado. Los cambios que hagas se quedan en tu navegador y no se guardan.",
-      "back": "Sobre ShiftComply"
-    }
+  "labels": {
+    "problem": "El problema",
+    "services": "Servicios",
+    "work": "Ejemplos",
+    "howItWorks": "Proceso",
+    "packages": "Paquetes",
+    "why": "Principios",
+    "about": "Quiénes somos",
+    "faq": "Preguntas",
+    "contact": "Contacto"
   },
-  "complianceDemo": {
-    "metaTitle": "Demo de Advisorly",
-    "title": "Prueba la demo de Advisorly",
-    "text": "Explora un grupo constructor de ejemplo con trabajadores en cuatro obras de Andorra. Introduce el código de acceso que te hemos dado.",
-    "label": "Código de acceso",
-    "placeholder": "Tu código",
-    "submit": "Abrir la demo",
-    "checking": "Comprobando",
-    "wrong": "Ese código no es correcto. Revísalo y vuelve a intentarlo.",
-    "failed": "No se ha podido comprobar el código. Vuelve a intentarlo.",
-    "noCode": "¿Aún no tienes código?",
-    "askUs": "Pídenos uno",
-    "points": {
-      "workers": "Trabajadores, contratos y permisos de un grupo y sus subcontratistas",
-      "documents": "Documentos con fechas de caducidad y recordatorios automáticos",
-      "sites": "Acceso a obra que bloquea a los trabajadores con papeles caducados"
-    },
-    "note": "Todo lo que hay en la demo es inventado. Nada de lo que hagas se guarda.",
-    "back": "Volver a Advisorly",
-    "termsLead": "Al abrir la demo aceptas nuestras",
-    "termsLink": "Condiciones de uso"
+  "stats": {
+    "titleLead": "Fácil de empezar.",
+    "titleHighlight": "Fácil de medir.",
+    "items": [
+      {
+        "value": "1 hora",
+        "label": "Auditoría de procesos gratuita"
+      },
+      {
+        "value": "2–3 semanas",
+        "label": "Hasta una primera versión funcionando"
+      },
+      {
+        "value": "Directo",
+        "label": "Trabajáis con los fundadores que lo construyen"
+      },
+      {
+        "value": "Cada mes",
+        "label": "Mejoras y un informe con las cifras"
+      }
+    ]
+  },
+  "sectors": {
+    "titleLead": "Cualquier negocio con demasiado papeleo.",
+    "titleHighlight": "Algunos que conocemos especialmente bien.",
+    "subtext": "Trabajamos con negocios de todo tipo, en Andorra, en la zona de Barcelona y más allá. La industria y la hostelería son donde más experiencia tenemos, pero si los pedidos, las solicitudes y el papeleo os frenan, podemos ayudar.",
+    "cta": "Reserva una auditoría gratuita",
+    "items": [
+      {
+        "name": "Fabricantes",
+        "text": "Talleres y fábricas de cualquier tamaño.",
+        "items": [
+          "Borradores de presupuesto a partir de solicitudes y planos",
+          "Pedidos de compra leídos directamente al ERP",
+          "Panel de producción y pedidos con retraso",
+          "Documentación de proveedores y calidad"
+        ]
+      },
+      {
+        "name": "Hostelería",
+        "text": "Hoteles, restaurantes, bares y cafeterías.",
+        "items": [
+          "Asistente de reservas y clientes en WhatsApp, Instagram y la web",
+          "Confirmaciones y recordatorios que reducen los plantones",
+          "Pedidos a proveedores sin llamadas",
+          "Peticiones de reseña y un informe mensual"
+        ]
+      },
+      {
+        "name": "Vuestro negocio",
+        "text": "Comercios, servicios, oficinas y más.",
+        "items": [
+          "Pedidos, consultas y reservas recogidos automáticamente",
+          "Facturas, cobros y documentos sin perseguir a nadie",
+          "Paneles con las cifras que importan",
+          "Una solución a medida cuando nada más encaja"
+        ]
+      }
+    ]
   }
 }

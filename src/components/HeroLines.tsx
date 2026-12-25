@@ -6,7 +6,8 @@ import { useEffect, useRef } from "react";
 /* Animated vector line-field background for the hero.
    Each ribbon is a family of strands interpolated between two edge curves.
    The edge curves' control points drift on slow, out-of-phase sine waves, so
-   the ribbons gently breathe and twist. Path data is written straight to the
+   the ribbons gently breathe and twist. Colours are the logo's indigo, teal
+   and cyan. Path data is written straight to the
    DOM inside requestAnimationFrame (no React re-renders), the loop pauses when
    the hero is off-screen or the tab is hidden, and it stays still for users
    who prefer reduced motion. */
@@ -169,17 +170,17 @@ export function HeroLines({ className = "" }: { className?: string }) {
     >
       <defs>
         <linearGradient id="hl-main" x1="0" y1="900" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-          <stop offset="0" stopColor="#2451B8" />
-          <stop offset="0.5" stopColor="#2A6FDB" />
-          <stop offset="1" stopColor="#18C6D1" />
+          <stop offset="0" stopColor="#324FAB" />
+          <stop offset="0.5" stopColor="#0397BD" />
+          <stop offset="1" stopColor="#26CED1" />
         </linearGradient>
         <linearGradient id="hl-back" x1="200" y1="900" x2="1300" y2="100" gradientUnits="userSpaceOnUse">
-          <stop offset="0" stopColor="#18C6D1" />
-          <stop offset="1" stopColor="#2451B8" />
+          <stop offset="0" stopColor="#26CED1" />
+          <stop offset="1" stopColor="#324FAB" />
         </linearGradient>
         <radialGradient id="hl-glow" cx="820" cy="380" r="560" gradientUnits="userSpaceOnUse">
-          <stop offset="0" stopColor="#2A6FDB" stopOpacity="0.09" />
-          <stop offset="1" stopColor="#2A6FDB" stopOpacity="0" />
+          <stop offset="0" stopColor="#0397BD" stopOpacity="0.07" />
+          <stop offset="1" stopColor="#0397BD" stopOpacity="0" />
         </radialGradient>
       </defs>
 

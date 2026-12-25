@@ -1,416 +1,580 @@
 {
+  "meta": {
+    "title": "Advisorly: automatització de processos i programari a mida per a empreses que creixen",
+    "description": "Automatitzem les comandes, els pressupostos, les reserves i la paperassa que frenen les empreses, i desenvolupem programari a mida quan les eines estàndard no encaixen. A prop de Barcelona i a Andorra. Auditoria de processos gratuïta.",
+    "keywords": [
+      "automatització de processos",
+      "programari a mida per a empreses",
+      "automatització per a pimes",
+      "consultoria d'automatització Barcelona",
+      "automatització Andorra",
+      "automatitzar comandes a l'ERP",
+      "automatització de reserves",
+      "desenvolupament de programari a mida Andorra"
+    ]
+  },
   "nav": {
-    "platform": "Plataforma",
-    "industries": "Sectors",
-    "howItWorks": "Com Funciona",
-    "company": "Empresa",
-    "contact": "Contacte",
-    "bookDemo": "Reserva una Demo",
-    "shiftcomply": "ShiftComply",
-    "tryDemo": "Prova la demo"
+    "services": "Serveis",
+    "howItWorks": "Procés",
+    "faq": "Preguntes",
+    "bookCall": "Reserva una auditoria gratuïta",
+    "language": "Canvia l'idioma",
+    "openMenu": "Obre el menú",
+    "closeMenu": "Tanca el menú",
+    "work": "Exemples",
+    "sectors": "A qui ajudem"
   },
   "hero": {
-    "eyebrow": "Infraestructura de Compliment",
-    "headlinePart1": "Compliment normatiu,",
-    "headlineHighlight": "integrat",
-    "headlinePart2": "al negoci.",
-    "subtext": "Convertim requisits normatius complexos en infraestructura de programari escalable per a sectors regulats.",
-    "ctaPrimary": "Contacta amb Nosaltres",
-    "ctaSecondary": "Com Funciona"
-  },
-  "heroDashboard": {
-    "complianceStatus": "Estat de compliment",
-    "onTrack": "Al dia",
-    "controls": "Controls",
-    "evidence": "Evidències",
-    "openRisks": "Riscos oberts"
+    "headlineLead": "Millors processos.",
+    "headlineHighlight": "Pensats per al vostre negoci.",
+    "subtext": "Automatitzem les comandes, els pressupostos, les reserves i la paperassa que frenen el vostre negoci, i desenvolupem programari a mida quan les eines estàndard no encaixen. Tot sobre les eines que ja feu servir.",
+    "ctaPrimary": "Reserva una auditoria gratuïta",
+    "ctaSecondary": "Com treballem",
+    "dashboard": {
+      "url": "app.advisorly.tech",
+      "workspace": "Empresa",
+      "nav": [
+        "Resum",
+        "Comandes",
+        "Reserves",
+        "Documents",
+        "Configuració"
+      ],
+      "title": "Resum",
+      "subtitle": "Actualitzat fa 2 minuts",
+      "search": "Cerca",
+      "range": "Últims 30 dies",
+      "chartTitle": "Sol·licituds processades",
+      "chartLegend": "Diari",
+      "channelsTitle": "Per origen",
+      "activityTitle": "Activitat recent",
+      "viewAll": "Veure-ho tot",
+      "stats": [
+        {
+          "label": "Comandes introduïdes automàticament",
+          "value": "342",
+          "delta": "+9%"
+        },
+        {
+          "label": "Reserves confirmades",
+          "value": "128",
+          "delta": "+21"
+        },
+        {
+          "label": "Gestionat automàticament",
+          "value": "94%",
+          "delta": "+3 pts"
+        },
+        {
+          "label": "Hores estalviades",
+          "value": "74 h",
+          "delta": "+11 h"
+        }
+      ],
+      "channels": [
+        {
+          "label": "Correu",
+          "value": 46
+        },
+        {
+          "label": "WhatsApp",
+          "value": 31
+        },
+        {
+          "label": "Telèfon",
+          "value": 13
+        },
+        {
+          "label": "Formulari web",
+          "value": 10
+        }
+      ],
+      "rows": [
+        {
+          "item": "Comanda de compra PO-4821",
+          "party": "Grup Serra",
+          "route": "Correu → ERP",
+          "time": "09:42",
+          "status": "Sincronitzada",
+          "tone": "ok"
+        },
+        {
+          "item": "Sol·licitud de pressupost",
+          "party": "Vidal & Associats",
+          "route": "Formulari web → Esborrany",
+          "time": "09:38",
+          "status": "Esborrany llest",
+          "tone": "info"
+        },
+        {
+          "item": "Reserva, dissabte 11:00",
+          "party": "Client",
+          "route": "WhatsApp → Calendari",
+          "time": "09:31",
+          "status": "Confirmada",
+          "tone": "ok"
+        },
+        {
+          "item": "Factura INV-2207",
+          "party": "Mas Ribes S.L.",
+          "route": "PDF → Comptabilitat",
+          "time": "09:24",
+          "status": "Cal revisar",
+          "tone": "warn"
+        },
+        {
+          "item": "Comanda setmanal a proveïdor",
+          "party": "Proveïdor",
+          "route": "Correu → Proveïdor",
+          "time": "09:15",
+          "status": "Enviada",
+          "tone": "ok"
+        }
+      ]
+    },
+    "label": "Consultoria de tecnologia i automatització · Andorra · Barcelona",
+    "facts": [
+      "Auditoria de processos gratuïta",
+      "Solucions a mida quan les necessiteu",
+      "En castellà i anglès"
+    ],
+    "flow": {
+      "inputsLabel": "Entra",
+      "outputsLabel": "Surt",
+      "inputs": [
+        {
+          "title": "Correu",
+          "text": "Comanda de compra adjunta (PDF)"
+        },
+        {
+          "title": "WhatsApp",
+          "text": "Puc reservar per dissabte?"
+        },
+        {
+          "title": "Formulari web",
+          "text": "Sol·licitud de pressupost, 3 articles"
+        },
+        {
+          "title": "Telèfon",
+          "text": "Un client pregunta per la comanda #4821"
+        }
+      ],
+      "hub": {
+        "title": "Advisorly",
+        "text": "Llegeix, revisa, reparteix"
+      },
+      "outputs": [
+        {
+          "title": "ERP",
+          "text": "Comanda #4821 creada"
+        },
+        {
+          "title": "Calendari",
+          "text": "Reserva confirmada"
+        },
+        {
+          "title": "Pressupostos",
+          "text": "Esborrany Q-318 llest per revisar"
+        },
+        {
+          "title": "Tauler",
+          "text": "Xifres d'avui actualitzades"
+        }
+      ]
+    },
+    "dashboardNote": "Tauler d'exemple. Tots els noms i xifres són il·lustratius."
   },
   "problem": {
-    "headline": "El compliment normatiu no hauria de viure en fulls de càlcul.",
-    "subtext": "Les normatives són complexes. Els requisits canvien. Les evidències estan disperses entre sistemes. Els equips dediquen temps valuós a fer seguiment manual de controls, documents, riscos i obligacions.",
-    "points": {
-      "manual": {
-        "title": "Processos manuals",
-        "description": "Controls, polítiques i revisions gestionats a mà, una actualització de full de càlcul rere l'altra."
+    "titleLead": "Els negocis funcionen amb missatges i paperassa.",
+    "titleHighlight": "I tots dos ho alenteixen tot.",
+    "subtext": "Comandes, pressupostos, reserves i documents arriben per correu, WhatsApp, telèfon i paper. Algú els torna a teclejar, els persegueix i n'arregla els errors. És temps que no torna.",
+    "items": [
+      {
+        "title": "Comandes teclejades a mà",
+        "text": "Les comandes de clients i a proveïdors arriben en PDF, correu i trucades, i algú torna a escriure cada línia."
       },
-      "fragmented": {
-        "title": "Evidències fragmentades",
-        "description": "Proves de compliment disperses entre eines, tiquets, safates d'entrada i unitats compartides."
+      {
+        "title": "Sol·licituds esperant",
+        "text": "Les peticions de pressupost passen dies a la safata. Els missatges de clients a les onze de la nit es queden sense resposta."
       },
-      "changing": {
-        "title": "Normatives canviants",
-        "description": "Els requisits canvien mentre el procés creat per satisfer-los es manté estàtic."
+      {
+        "title": "Ningú sap en quin punt és",
+        "text": "On és una comanda, què està reservat, què va endarrerit: viu en una pissarra o al cap d'una persona."
       },
-      "disconnected": {
-        "title": "Sistemes desconnectats",
-        "description": "El compliment normatiu queda al marge dels sistemes on realment es fa la feina."
+      {
+        "title": "Documents arreu",
+        "text": "Factures, albarans i certificats repartits entre carpetes i correus."
       }
+    ],
+    "exampleLabel": "Per exemple",
+    "exampleValue": "10 hores a la setmana",
+    "exampleText": "Un equip que dedica 3 minuts a tornar a teclejar cadascuna de 40 comandes al dia perd unes 10 hores a la setmana en entrada de dades.",
+    "handledTag": "Ho gestiona Advisorly",
+    "finalTitle": "La feina en què sou bons de debò",
+    "finalText": "Els vostres clients, el vostre producte, el vostre equip.",
+    "finalTag": "Torna a ser vostra"
+  },
+  "services": {
+    "titleLead": "Programari que s'adapta",
+    "titleHighlight": "a com funciona el vostre negoci.",
+    "subtext": "Comencem per les eines que ja teniu i les connectem. Quan res estàndard no encaixa, desenvolupem una solució a mida al voltant de com treballeu.",
+    "items": [
+      {
+        "title": "Solucions a mida",
+        "text": "Quan les eines estàndard no encaixen, construïm programari al voltant del vostre procés: seguiment de comandes, llistes de control, aprovacions, portals de clients i eines internes que l'equip fa servir de debò."
+      },
+      {
+        "title": "Pressupostos i comandes",
+        "text": "Sol·licituds i comandes llegides automàticament, esborranys de pressupost en hores i comandes netes directes al vostre sistema."
+      },
+      {
+        "title": "Missatges de clients i reserves",
+        "text": "Un assistent que respon a WhatsApp, Instagram i el web, gestiona reserves i cites, i envia recordatoris, de dia i de nit."
+      },
+      {
+        "title": "Taulers",
+        "text": "Comandes, reserves, feines endarrerides i factures pendents en una sola pantalla, actualitzades cada dia."
+      }
+    ],
+    "visual": {
+      "appTitle": "Comanda de client #1042",
+      "appSub": "Grup Serra · 24 articles",
+      "steps": [
+        "Rebuda",
+        "Preparada",
+        "Revisada",
+        "Lliurada"
+      ],
+      "appButton": "Marcar pas fet",
+      "appProgress": "2 de 4 passos fets",
+      "orderFile": "PO-4821.pdf",
+      "orderFrom": "De Grup Serra",
+      "orderLabel": "Comanda #4821",
+      "qty": "Unitats",
+      "delivery": "Lliurament",
+      "deliveryVal": "12 des.",
+      "orderStatus": "Creada al vostre ERP",
+      "cert": "Certificat de material 3.1",
+      "certSub": "Xapa d'acer · Lot 7741",
+      "certStatus": "Revisat i arxivat",
+      "cae": "Assegurança del contractista",
+      "caeStatus": "Caduca d'aquí a 14 dies",
+      "dashTitle": "Comandes aquesta setmana",
+      "onTime": "A temps",
+      "late": "Endarrerides",
+      "days": [
+        "dl",
+        "dt",
+        "dc",
+        "dj",
+        "dv",
+        "ds",
+        "dg"
+      ],
+      "chatIn": "Hola, teniu res lliure dissabte?",
+      "chatOut": "Sí, a les 11:00 o a les 17:30. Què us va millor?",
+      "chatStatus": "Cita reservada"
+    },
+    "cta": "Reserva una auditoria gratuïta"
+  },
+  "work": {
+    "titleLead": "El que construïm,",
+    "titleHighlight": "amb dades d'exemple.",
+    "subtext": "Com les comandes, els pressupostos i les reserves passen d'on arriben als sistemes que ja feu servir. Els noms i les xifres són inventats.",
+    "figure": "Fig.",
+    "captions": {
+      "flow": "De qualsevol origen als vostres sistemes"
     }
   },
-  "solution": {
-    "headline": "Documentació de compliment, gestionada per la plataforma.",
-    "description": "Transformem polítiques, evidències i tràmits en un únic flux de treball automatitzat perquè el teu equip dediqui menys temps a cercar documents i més a fer créixer el negoci.",
-    "cta": "Parla amb nosaltres",
-    "live": "En directe",
-    "complianceScore": "Puntuació de compliment",
-    "paperworkByType": "Documentació per tipus",
-    "filingStatus": "Estat de tramitació",
-    "disclaimer": "Maqueta de producte mostrada amb dades il·lustratives només amb fins demostratius.",
-    "points": {
-      "intake": {
-        "title": "Recepció automatitzada",
-        "description": "Les polítiques, contractes i certificats es capturen i organitzen des del moment en què arriben."
-      },
-      "verification": {
-        "title": "Verificació contínua",
-        "description": "Cada document es verifica automàticament en relació amb els marcs normatius que ha de complir."
-      },
-      "filing": {
-        "title": "Arxivat a punt per a auditories",
-        "description": "La documentació aprovada s'arxiva i es gestiona per versions, a punt per lliurar a qualsevol auditor quan calgui."
-      }
-    },
-    "bars": {
-      "policies": "Polítiques",
-      "contracts": "Contractes",
-      "audits": "Auditories",
-      "certs": "Certificats"
-    },
-    "segments": {
-      "approved": "Aprovat",
-      "review": "En revisió",
-      "pending": "Pendent"
-    }
-  },
-  "architecture": {
-    "headline": "Creat una vegada. Adaptat a cada sector.",
-    "subtext": "La mateixa infraestructura de compliment s'adapta a diferents entorns normatius, ampliant-se en mòduls específics de cada sector i, amb el temps, en productes específics de cada sector.",
-    "layerInfrastructure": "Infraestructura de Compliment",
-    "coreModules": {
-      "controls": "Controls",
-      "evidence": "Evidències",
-      "risk": "Risc"
-    },
-    "layerIndustryModules": "Mòduls Sectorials",
-    "industries": {
-      "hospitality": "Hostaleria",
-      "logistics": "Logística",
-      "retail": "Comerç",
-      "construction": "Construcció"
-    },
-    "layerSaasProducts": "Productes SaaS",
-    "disclaimer": "Els mòduls sectorials estan dissenyats per donar suport a aquests sectors a mesura que la plataforma s'ampliï — no reflecteixen els clients actuals."
-  },
-  "dashboard": {
-    "eyebrow": "Producte",
-    "headline": "El teu centre de comandament del compliment.",
-    "subtext": "Controls, evidències, risc i monitoratge, unificats en una sola vista operativa.",
-    "illustrativeLabel": "Dades il·lustratives de mostra",
-    "tabs": {
-      "overview": "Resum",
-      "controls": "Controls",
-      "evidence": "Evidències",
-      "risk": "Risc"
-    },
-    "complianceStatus": "Estat de compliment",
-    "onTrack": "Al dia",
-    "controlsLabel": "Controls",
-    "evidenceLabel": "Evidències",
-    "evidenceCaption": "elements recollits",
-    "openRisksLabel": "Riscos oberts",
-    "openRisksCaption": "2 marcats aquesta setmana",
-    "frameworksLabel": "Marcs normatius",
-    "coverage": "cobertura",
-    "recentActivity": "Activitat recent",
-    "live": "En directe",
-    "activity": {
-      "evidenceVerified": {
-        "label": "Evidència verificada",
-        "detail": "Revisió d'accessos Q3 · automatitzada",
-        "time": "fa 2 min"
-      },
-      "controlUpdated": {
-        "label": "Control actualitzat",
-        "detail": "Xifratge en repòs · CC6.1",
-        "time": "fa 18 min"
-      },
-      "riskIdentified": {
-        "label": "Risc identificat",
-        "detail": "Abast d'accés de proveïdors · Mitjà",
-        "time": "fa 41 min"
-      },
-      "policyReviewed": {
-        "label": "Política revisada",
-        "detail": "Política de retenció de dades · v3.2",
-        "time": "fa 1 h"
-      }
-    },
-    "footnote": "Aquest mockup de producte es mostra amb dades il·lustratives només amb finalitats de demostració."
-  },
-  "integrations": {
-    "headline": "Connecta les eines que els teus equips ja utilitzen.",
-    "cardTitle": "Sincronitza controls, evidències i registres automàticament.",
-    "cardSubtext": "Sense substituir res. Statum es connecta als sistemes CRM, ERP i RRHH que ja utilitzes.",
-    "cta": "Explora les integracions"
-  },
-  "industries": {
-    "headline": "Infraestructura de compliment per a sectors regulats.",
-    "subtext": "La mateixa infraestructura central està dissenyada per donar suport a diversos entorns normatius a mesura que la plataforma s'ampliï.",
-    "ctaTalkToUs": "Parla amb nosaltres",
-    "moduleLabels": {
-      "controls": "Controls",
-      "evidence": "Evidències",
-      "risk": "Risc",
-      "monitoring": "Monitoratge"
-    },
-    "list": {
-      "logistics": {
-        "name": "Logística",
-        "note": "Creat per donar suport a cadenes de subministrament, operacions de transport i gestió de flotes.",
-        "focus": [
-          "Compliment de transportistes",
-          "Documentació de flota",
-          "Auditories de rutes"
-        ]
-      },
-      "construction": {
-        "name": "Construcció",
-        "note": "Dissenyat per a l'execució de projectes, contractistes, operacions d'obra i compliment normatiu.",
-        "focus": [
-          "Registres de seguretat d'obra",
-          "Verificació de contractistes",
-          "Seguiment de permisos"
-        ]
-      },
-      "retail": {
-        "name": "Comerç",
-        "note": "Creat per donar suport a botigues, comerç electrònic, inventari i operacions amb clients.",
-        "focus": [
-          "Protecció de dades",
-          "Auditories de proveïdors",
-          "Normativa de consum"
-        ]
-      },
-      "hospitality": {
-        "name": "Hostaleria",
-        "note": "Dissenyat per a hotels, restaurants, sales i operacions centrades en el client.",
-        "focus": [
-          "Gestió de dades de clients",
-          "Salut i seguretat",
-          "Llicències"
-        ]
-      },
-      "tourism": {
-        "name": "Turisme",
-        "note": "Creat per donar suport a empreses de viatges, operadors turístics i experiències per a visitants.",
-        "focus": [
-          "Normativa transfronterera",
-          "Dades de reserves",
-          "Llicències d'operador"
-        ]
-      },
-      "other": {
-        "name": "Altres Sectors",
-        "note": "Infraestructura flexible dissenyada per adaptar-se a nous sectors i models de negoci.",
-        "focus": [
-          "Conjunts de controls personalitzats",
-          "Nous marcs normatius",
-          "Normativa emergent"
-        ]
-      }
+  "why": {
+    "titleLead": "Per què treballar",
+    "titleHighlight": "amb Advisorly.",
+    "subtext": "Advisorly està dirigida pels seus fundadors. Treballeu directament amb qui dissenya i construeix el vostre programari, des de la primera trucada fins a cada millora.",
+    "note": "Construïm i mantenim el programari. Per a qüestions legals, fiscals o comptables, continueu amb la vostra gestoria o assessor.",
+    "compare": {
+      "us": "Advisorly",
+      "them": "Projecte informàtic típic",
+      "rows": [
+        {
+          "label": "Qui ho construeix",
+          "us": "Els fundadors amb qui parleu",
+          "them": "Un equip que no coneixeu"
+        },
+        {
+          "label": "Encaix",
+          "us": "Fet al voltant del vostre procés",
+          "them": "Us adapteu al programari"
+        },
+        {
+          "label": "Els vostres sistemes",
+          "us": "Es mantenen i es connecten",
+          "them": "Sovint se substitueixen"
+        },
+        {
+          "label": "Primera versió",
+          "us": "Dues o tres setmanes",
+          "them": "Mesos"
+        },
+        {
+          "label": "Després del llançament",
+          "us": "Millorat cada mes",
+          "them": "Tiquets de suport"
+        },
+        {
+          "label": "Preu",
+          "us": "Tancat abans de començar",
+          "them": "Facturat per hores"
+        }
+      ]
     }
   },
   "howItWorks": {
-    "headline": "De la normativa a la infraestructura operativa.",
-    "subtext": "El compliment normatiu no és una configuració puntual. Cada cicle entendre, construir, monitorar, escalar alimenta el següent, de manera que la infraestructura manté el ritme a mesura que canvien els requisits i les operacions.",
-    "cta": "Més informació",
-    "steps": {
-      "understand": {
-        "title": "Entendre",
-        "description": "Traduir els requisits normatius en controls estructurats."
+    "titleLead": "D'un procés caòtic",
+    "titleHighlight": "a programari que el fa funcionar.",
+    "subtext": "Quatre passos. Vosaltres seguiu amb el vostre negoci mentre construïm.",
+    "steps": [
+      {
+        "title": "Auditoria",
+        "text": "Passem una hora amb vosaltres per veure com es mouen avui les comandes, els pressupostos, les reserves i la feina d'oficina."
       },
-      "build": {
-        "title": "Construir",
-        "description": "Convertir els controls en polítiques, fluxos de treball i processos operatius."
+      {
+        "title": "Pla",
+        "text": "Rebeu un pla d'una pàgina: quin procés arreglar primer, què estalvia i què costa."
       },
-      "monitor": {
-        "title": "Monitorar",
-        "description": "Fer seguiment continu del compliment i recollir evidències."
+      {
+        "title": "Desenvolupament",
+        "text": "Construïm el programari sobre els vostres sistemes actuals. La primera versió sol funcionar en dues o tres setmanes."
       },
-      "scale": {
-        "title": "Escalar",
-        "description": "Ampliar la mateixa infraestructura a nous requisits, entitats i sectors."
+      {
+        "title": "Funcionament i millora",
+        "text": "El supervisem, el corregim i el millorem cada mes, amb un breu informe amb les xifres."
       }
+    ],
+    "visual": {
+      "auditTitle": "Auditoria de processos gratuïta",
+      "auditTime": "Dimarts 10:00 · 1 hora",
+      "auditStatus": "Confirmada",
+      "planTitle": "El vostre pla d'una pàgina",
+      "planItems": [
+        "Comandes al vostre sistema",
+        "Esborranys de pressupost automàtics",
+        "Tauler setmanal"
+      ],
+      "buildLabel": "Connectat",
+      "runTitle": "Informe mensual",
+      "runMonth": "Aquest mes",
+      "runLabel": "Hores estalviades"
     }
   },
-  "proof": {
-    "headline": "Construït una vegada. Construït per durar.",
-    "subtext": "No vam afegir el compliment normatiu sobre programari antic. La infraestructura —controls, evidències, risc i monitoratge— es va construir primer, perquè cada mòdul sectorial hereti el mateix rigor.",
-    "stats": {
-      "modules": {
-        "caption": "mòduls principals: controls, evidències, risc i monitoratge"
+  "tools": {
+    "titleLead": "Funciona amb",
+    "titleHighlight": "les eines que ja feu servir.",
+    "subtext": "Connectem el que teniu en lloc de demanar-vos que canvieu. Si cal substituir alguna cosa, us diem abans per què i quant costa.",
+    "flow": {
+      "customers": "Els vostres clients",
+      "customersNote": "WhatsApp, correu, trucades",
+      "app": "Advisorly",
+      "appNote": "Recull, revisa, ordena",
+      "systems": "Els vostres sistemes",
+      "systemsNote": "ERP, fulls de càlcul, comptabilitat"
+    },
+    "items": [
+      {
+        "title": "Correu, WhatsApp i PDF",
+        "text": "Comandes, pressupostos i reserves llegits on ja arriben."
       },
-      "frameworks": {
-        "caption": "marcs normatius de referència, des d'ISO 27001 fins a l'EU AI Act"
+      {
+        "title": "El vostre ERP o sistema de reserves",
+        "text": "Dades netes, sense tornar a teclejar. Els vostres sistemes es queden on són."
       },
-      "industries": {
-        "caption": "sectors que la plataforma està dissenyada per suportar"
+      {
+        "title": "El vostre equip",
+        "text": "Pantalles senzilles en tauleta o mòbil en lloc de paper i pissarres."
       }
-    }
+    ]
+  },
+  "faq": {
+    "titleLead": "Preguntes,",
+    "titleHighlight": "respostes.",
+    "items": [
+      {
+        "q": "Què passa a l'auditoria gratuïta?",
+        "a": "Passem una hora amb vosaltres mirant com es mouen avui les comandes, els pressupostos, les reserves i la feina d'oficina. Rebeu un pla d'una pàgina amb què arreglar primer, què estalvia i què costa. Sense compromís."
+      },
+      {
+        "q": "Treballeu amb el meu tipus de negoci?",
+        "a": "Probablement. La indústria i l'hostaleria són on tenim més experiència, però treballem amb qualsevol negoci on les comandes, les sol·licituds i la paperassa ocupen massa temps. Si no us podem ajudar, us ho direm amb sinceritat."
+      },
+      {
+        "q": "Desenvolupeu programari a mida o feu servir eines existents?",
+        "a": "Totes dues coses. Comencem per les eines que ja teniu i les connectem. Quan res estàndard no encaixa, desenvolupem una solució a mida per al vostre negoci."
+      },
+      {
+        "q": "Hem de canviar d'ERP o de sistema de reserves?",
+        "a": "No. Construïm sobre el que teniu. Si de debò cal substituir alguna cosa, us ho diem abans de començar."
+      },
+      {
+        "q": "Quant triga a funcionar?",
+        "a": "La primera versió sol funcionar en dues o tres setmanes, i després millora mes a mes."
+      },
+      {
+        "q": "I si la IA s'equivoca?",
+        "a": "Tot el que no estigui clar es marca perquè ho revisi una persona abans d'arribar als vostres sistemes. Vosaltres manteniu el control."
+      },
+      {
+        "q": "Les nostres dades estan segures?",
+        "a": "Només les veu qui vosaltres decidiu, i tot es configura pensant en la protecció de dades des del primer dia. A la trucada us expliquem exactament on es desen."
+      },
+      {
+        "q": "On treballeu i en quins idiomes?",
+        "a": "En persona a Barcelona, el Vallès i Andorra, i a distància a qualsevol altre lloc. En castellà o anglès."
+      }
+    ],
+    "intro": "El que cal saber abans de reservar. Per a qualsevol altra cosa,",
+    "introLink": "pregunteu-nos directament."
   },
   "about": {
-    "headline": "Construint la infraestructura darrere de la propera generació de negocis regulats.",
-    "subtext": "Estem construint un nou enfocament per al compliment normatiu: infraestructura de programari que pot adaptar-se a diferents entorns normatius, sectors i models de negoci. Amb seu a Andorra, al cor d'Europa.",
-    "markers": {
-      "andorra": "Creat a Andorra",
-      "europe": "Dissenyat per a Europa",
-      "global": "Creat per escalar globalment"
-    }
+    "headline": "Fundadors que construeixen, no només aconsellen.",
+    "subtext": "Advisorly té la seu a Andorra i també dona servei a tota la zona de Barcelona. Treballem amb negocis de tota mena per trobar on es perd el temps entre comandes, pressupostos, reserves i paperassa, ho automatitzem, desenvolupem programari a mida on cal i el continuem millorant.",
+    "markers": [
+      "Andorra i zona de Barcelona",
+      "En castellà i anglès",
+      "Programari fet al voltant del vostre procés"
+    ],
+    "imageAlt": "Andorra la Vella, Andorra"
   },
   "contact": {
-    "headline": "Preparats per integrar el compliment al teu negoci?",
-    "subtext": "Parla amb nosaltres sobre la infraestructura de compliment que el teu negoci necessita.",
+    "headline": "Reserva una auditoria de processos gratuïta",
+    "subtext": "Expliqueu-nos una mica el vostre negoci. Mirarem com es mouen avui les comandes, els pressupostos, les reserves i la feina d'oficina, i us direm què arreglaríem primer.",
+    "points": [
+      "Sense compromís",
+      "En castellà o anglès",
+      "En persona o en línia"
+    ],
     "form": {
       "name": "Nom",
-      "namePlaceholder": "Jane Doe",
-      "email": "Correu de treball",
-      "emailPlaceholder": "jane@empresa.com",
-      "company": "Empresa",
-      "companyPlaceholder": "Nom de l'empresa",
-      "message": "Què vols resoldre?",
-      "messagePlaceholder": "Explica'ns una mica les teves necessitats de compliment",
-      "submit": "Envia el missatge",
+      "namePlaceholder": "El vostre nom",
+      "email": "Correu electrònic",
+      "emailPlaceholder": "vosaltres@negoci.com",
+      "company": "Nom del negoci",
+      "companyPlaceholder": "El vostre negoci",
+      "phone": "Telèfon",
+      "phonePlaceholder": "Opcional",
+      "size": "Nombre de treballadors",
+      "sizeOptions": [
+        "1–10",
+        "11–50",
+        "51–150",
+        "Més de 150"
+      ],
+      "problem": "Problema principal",
+      "problemOptions": [
+        "Comandes i pressupostos",
+        "Reserves i missatges de clients",
+        "Factures i documents",
+        "Una solució a mida",
+        "Encara no ho sé"
+      ],
+      "location": "Ubicació",
+      "locationOptions": [
+        "Zona de Barcelona",
+        "Andorra",
+        "Resta d'Espanya",
+        "Un altre lloc"
+      ],
+      "message": "Quin procés us frena més?",
+      "messagePlaceholder": "Opcional",
+      "select": "Trieu-ne una",
+      "submit": "Reserva la meva auditoria gratuïta",
       "submitting": "Enviant…",
-      "success": "Gràcies — ens posarem en contacte aviat.",
-      "genericError": "S'ha produït un error. Torna-ho a provar."
+      "success": "Gràcies. Ens posarem en contacte en un dia laborable per trobar un moment.",
+      "genericError": "Alguna cosa no ha funcionat. Torneu-ho a provar."
     }
   },
   "footer": {
-    "location": "Andorra · Europa",
+    "tagline": "Automatització de processos i programari a mida per a empreses que creixen.",
+    "location": "Barcelona · Andorra",
     "links": {
-      "industries": "Sectors",
-      "howItWorks": "Com Funciona",
-      "terms": "Termes d'Ús",
-      "privacy": "Política de Privacitat"
+      "services": "Serveis",
+      "howItWorks": "Procés",
+      "faq": "Preguntes",
+      "contact": "Reserva una auditoria gratuïta",
+      "terms": "Condicions d'ús",
+      "privacy": "Política de privadesa",
+      "work": "Exemples",
+      "sectors": "A qui ajudem"
     },
     "rights": "Tots els drets reservats."
   },
-  "shiftcomply": {
-    "metaTitle": "ShiftComply: personal de temporada, contractes i allotjament",
-    "metaDescription": "ShiftComply reuneix els contractes de temporada, les habitacions del personal i els documents laborals dels hotels, i t'avisa abans que res caduqui.",
-    "headline": "Personal de temporada, contractes i allotjament, en un sol lloc.",
-    "subtext": "ShiftComply reuneix cada contracte de temporada, habitació del personal i document laboral, i t'avisa abans que res caduqui, perquè ningú es quedi en una habitació després que el seu contracte hagi acabat.",
-    "ctaDemo": "Prova la demo",
-    "ctaContact": "Parla amb nosaltres",
-    "builtFor": "Pensat per als hotels de temporada d'Andorra",
-    "problemTitle": "El final de temporada és quan tot s'escapa",
-    "problems": {
-      "rooms": {
-        "title": "Habitacions sense contracte",
-        "text": "Un contracte s'acaba, però l'empleat continua en una habitació del personal, sense cap pròrroga registrada."
-      },
-      "documents": {
-        "title": "Documents que caduquen en silenci",
-        "text": "Permisos de treball, documents d'identitat i certificats caduquen sense que ningú se n'adoni fins a una inspecció."
-      },
-      "spreadsheets": {
-        "title": "Tot està dispers",
-        "text": "Els contractes en una carpeta, les habitacions en un full de càlcul i els permisos a la bústia d'algú."
-      }
-    },
-    "featuresTitle": "Què fa ShiftComply",
-    "featuresSubtext": "Una sola vista de qui treballa per a tu, on viu i què falta.",
-    "features": {
-      "contracts": {
-        "title": "Contractes amb avisos",
-        "text": "Mira quins contractes acaben els propers 30 dies, renova'ls en un sol pas i conserva l'historial."
-      },
-      "housing": {
-        "title": "Allotjament lligat als contractes",
-        "text": "Cada estada segueix el contracte que l'empara, i les sortides endarrerides queden marcades."
-      },
-      "documents": {
-        "title": "Documents arxivats",
-        "text": "Contractes signats, documents d'identitat, permisos i certificats per a cada empleat, amb dates de caducitat i versions anteriors."
-      },
-      "reminders": {
-        "title": "Recordatoris i calendari",
-        "text": "Un calendari i una cronologia de finals de contracte, sortides i documents que caduquen."
-      },
-      "team": {
-        "title": "El teu equip, la teva gestoria",
-        "text": "Convida els responsables i dona accés de només lectura a la gestoria en lloc d'enviar fulls de càlcul."
-      },
-      "import": {
-        "title": "Configuració en minuts",
-        "text": "Importa el personal des d'un full de càlcul i afegeix tot un edifici de personal de cop."
-      }
-    },
-    "stepsTitle": "Com funciona",
-    "steps": {
-      "one": {
-        "title": "Afegeix habitacions i personal",
-        "text": "Importa la llista del personal i descriu els edificis del personal."
-      },
-      "two": {
-        "title": "ShiftComply vigila les dates",
-        "text": "Els finals de contracte, les sortides i les caducitats dels documents es controlen per tu."
-      },
-      "three": {
-        "title": "Actua sobre el que cal",
-        "text": "El tauler mostra què cal renovar, qui ha de sortir i què cal recollir."
-      }
-    },
-    "privacyTitle": "Pensat per a dades del personal",
-    "privacy": {
-      "access": "Només les persones que convidis poden veure el teu hotel, amb accés d'administrador, responsable o només lectura.",
-      "files": "Els documents es desen de forma privada, s'obren amb enllaços de curta durada i cada consulta queda registrada.",
-      "control": "Arxiva les persones que marxen, exporta les teves dades o elimina registres definitivament."
-    },
-    "ctaTitle": "Mira-ho amb un hotel d'exemple",
-    "ctaText": "La demo funciona amb dades inventades d'un hotel de temporada. Demana'ns un codi d'accés.",
-    "screenshotAlt": "El tauler de ShiftComply amb contractes que acaben aviat, habitacions endarrerides i documents que falten",
-    "demo": {
-      "metaTitle": "Demo de ShiftComply",
-      "title": "Prova la demo de ShiftComply",
-      "text": "Explora un hotel de temporada d'exemple amb personal, habitacions, contractes i documents. Introdueix el codi d'accés que t'han donat.",
-      "label": "Codi d'accés",
-      "placeholder": "El teu codi",
-      "submit": "Obre la demo",
-      "checking": "Comprovant",
-      "wrong": "Aquest codi no és correcte. Revisa'l i torna-ho a provar.",
-      "failed": "No s'ha pogut comprovar el codi. Torna-ho a provar.",
-      "noCode": "Encara no tens codi?",
-      "askUs": "Demana'ns-en un",
-      "points": {
-        "staff": "18 empleats d'exemple amb contractes de temporada",
-        "housing": "Allotjament del personal amb sortides endarrerides per resoldre",
-        "documents": "Documents, avisos de caducitat i historial"
-      },
-      "note": "Tot el que hi ha a la demo és inventat. Els canvis que facis es queden al teu navegador i no es desen.",
-      "back": "Sobre ShiftComply"
-    }
+  "labels": {
+    "problem": "El problema",
+    "services": "Serveis",
+    "work": "Exemples",
+    "howItWorks": "Procés",
+    "packages": "Paquets",
+    "why": "Principis",
+    "about": "Qui som",
+    "faq": "Preguntes",
+    "contact": "Contacte"
   },
-  "complianceDemo": {
-    "metaTitle": "Demo d’Advisorly",
-    "title": "Prova la demo d’Advisorly",
-    "text": "Explora un grup constructor d’exemple amb treballadors a quatre obres d’Andorra. Introdueix el codi d’accés que t’hem donat.",
-    "label": "Codi d’accés",
-    "placeholder": "El teu codi",
-    "submit": "Obre la demo",
-    "checking": "Comprovant",
-    "wrong": "Aquest codi no és correcte. Revisa’l i torna-ho a provar.",
-    "failed": "No s’ha pogut comprovar el codi. Torna-ho a provar.",
-    "noCode": "Encara no tens codi?",
-    "askUs": "Demana’ns-en un",
-    "points": {
-      "workers": "Treballadors, contractes i permisos d’un grup i els seus subcontractistes",
-      "documents": "Documents amb dates de caducitat i recordatoris automàtics",
-      "sites": "Accés a obra que bloqueja els treballadors amb papers caducats"
-    },
-    "note": "Tot el que hi ha a la demo és inventat. Res del que hi facis es desa.",
-    "back": "Torna a Advisorly",
-    "termsLead": "En obrir la demo acceptes les nostres",
-    "termsLink": "Condicions d'ús"
+  "stats": {
+    "titleLead": "Fàcil de començar.",
+    "titleHighlight": "Fàcil de mesurar.",
+    "items": [
+      {
+        "value": "1 hora",
+        "label": "Auditoria de processos gratuïta"
+      },
+      {
+        "value": "2–3 setmanes",
+        "label": "Fins a una primera versió funcionant"
+      },
+      {
+        "value": "Directe",
+        "label": "Treballeu amb els fundadors que ho construeixen"
+      },
+      {
+        "value": "Cada mes",
+        "label": "Millores i un informe amb les xifres"
+      }
+    ]
+  },
+  "sectors": {
+    "titleLead": "Qualsevol negoci amb massa paperassa.",
+    "titleHighlight": "Alguns que coneixem especialment bé.",
+    "subtext": "Treballem amb negocis de tota mena, a Andorra, a la zona de Barcelona i més enllà. La indústria i l'hostaleria són on tenim més experiència, però si les comandes, les sol·licituds i la paperassa us frenen, us podem ajudar.",
+    "cta": "Reserva una auditoria gratuïta",
+    "items": [
+      {
+        "name": "Fabricants",
+        "text": "Tallers i fàbriques de qualsevol mida.",
+        "items": [
+          "Esborranys de pressupost a partir de sol·licituds i plànols",
+          "Comandes de compra llegides directament a l'ERP",
+          "Tauler de producció i comandes endarrerides",
+          "Documentació de proveïdors i qualitat"
+        ]
+      },
+      {
+        "name": "Hostaleria",
+        "text": "Hotels, restaurants, bars i cafeteries.",
+        "items": [
+          "Assistent de reserves i clients a WhatsApp, Instagram i el web",
+          "Confirmacions i recordatoris que redueixen les absències",
+          "Comandes a proveïdors sense trucades",
+          "Peticions de ressenya i un informe mensual"
+        ]
+      },
+      {
+        "name": "El vostre negoci",
+        "text": "Botigues, serveis, oficines i més.",
+        "items": [
+          "Comandes, consultes i reserves recollides automàticament",
+          "Factures, cobraments i documents sense perseguir ningú",
+          "Taulers amb les xifres que importen",
+          "Una solució a mida quan res més no encaixa"
+        ]
+      }
+    ]
   }
 }

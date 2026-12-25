@@ -1,416 +1,580 @@
 {
+  "meta": {
+    "title": "Advisorly: workflow automation and custom software for growing businesses",
+    "description": "We automate the orders, quotes, bookings and paperwork that slow businesses down, and develop custom software when off-the-shelf tools don't fit. Based near Barcelona and in Andorra. Free workflow audit.",
+    "keywords": [
+      "workflow automation",
+      "custom business software",
+      "process automation for SMEs",
+      "automation consultancy Barcelona",
+      "automation Andorra",
+      "ERP order entry automation",
+      "booking automation",
+      "custom software development Andorra"
+    ]
+  },
   "nav": {
-    "platform": "Platform",
-    "industries": "Industries",
-    "howItWorks": "How It Works",
-    "company": "Company",
-    "contact": "Contact",
-    "bookDemo": "Book a Demo",
-    "shiftcomply": "ShiftComply",
-    "tryDemo": "Try the demo"
+    "services": "Services",
+    "howItWorks": "Process",
+    "faq": "FAQ",
+    "bookCall": "Book a free audit",
+    "language": "Change language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "work": "Examples",
+    "sectors": "Who we help"
   },
   "hero": {
-    "eyebrow": "Compliance Infrastructure",
-    "headlinePart1": "Compliance,",
-    "headlineHighlight": "built into",
-    "headlinePart2": "the business.",
-    "subtext": "We turn complex regulatory requirements into scalable software infrastructure for regulated industries.",
-    "ctaPrimary": "Get in Touch",
-    "ctaSecondary": "How It Works"
-  },
-  "heroDashboard": {
-    "complianceStatus": "Compliance status",
-    "onTrack": "On track",
-    "controls": "Controls",
-    "evidence": "Evidence",
-    "openRisks": "Open risks"
+    "headlineLead": "Better workflows.",
+    "headlineHighlight": "Built around your business.",
+    "subtext": "We automate the orders, quotes, bookings and paperwork that slow your business down, and develop custom software when off-the-shelf tools don't fit. All on top of the tools you already use.",
+    "ctaPrimary": "Book a free audit",
+    "ctaSecondary": "How we work",
+    "dashboard": {
+      "url": "app.advisorly.tech",
+      "workspace": "Workspace",
+      "nav": [
+        "Overview",
+        "Orders",
+        "Bookings",
+        "Documents",
+        "Settings"
+      ],
+      "title": "Overview",
+      "subtitle": "Updated 2 minutes ago",
+      "search": "Search",
+      "range": "Last 30 days",
+      "chartTitle": "Requests processed",
+      "chartLegend": "Daily",
+      "channelsTitle": "By source",
+      "activityTitle": "Recent activity",
+      "viewAll": "View all",
+      "stats": [
+        {
+          "label": "Orders entered automatically",
+          "value": "342",
+          "delta": "+9%"
+        },
+        {
+          "label": "Bookings confirmed",
+          "value": "128",
+          "delta": "+21"
+        },
+        {
+          "label": "Handled automatically",
+          "value": "94%",
+          "delta": "+3 pts"
+        },
+        {
+          "label": "Hours saved",
+          "value": "74 h",
+          "delta": "+11 h"
+        }
+      ],
+      "channels": [
+        {
+          "label": "Email",
+          "value": 46
+        },
+        {
+          "label": "WhatsApp",
+          "value": 31
+        },
+        {
+          "label": "Phone",
+          "value": 13
+        },
+        {
+          "label": "Web form",
+          "value": 10
+        }
+      ],
+      "rows": [
+        {
+          "item": "Purchase order PO-4821",
+          "party": "Grup Serra",
+          "route": "Email → ERP",
+          "time": "09:42",
+          "status": "Synced",
+          "tone": "ok"
+        },
+        {
+          "item": "Quote request",
+          "party": "Vidal & Associats",
+          "route": "Web form → Quote draft",
+          "time": "09:38",
+          "status": "Draft ready",
+          "tone": "info"
+        },
+        {
+          "item": "Booking, Saturday 11:00",
+          "party": "Customer",
+          "route": "WhatsApp → Calendar",
+          "time": "09:31",
+          "status": "Confirmed",
+          "tone": "ok"
+        },
+        {
+          "item": "Invoice INV-2207",
+          "party": "Mas Ribes S.L.",
+          "route": "PDF → Accounting",
+          "time": "09:24",
+          "status": "Needs review",
+          "tone": "warn"
+        },
+        {
+          "item": "Weekly supplier order",
+          "party": "Supplier",
+          "route": "Email → Supplier",
+          "time": "09:15",
+          "status": "Sent",
+          "tone": "ok"
+        }
+      ]
+    },
+    "label": "Tech and automation consultancy · Andorra · Barcelona",
+    "facts": [
+      "Free workflow audit",
+      "Custom solutions when you need them",
+      "Spanish and English"
+    ],
+    "flow": {
+      "inputsLabel": "Comes in",
+      "outputsLabel": "Goes out",
+      "inputs": [
+        {
+          "title": "Email",
+          "text": "Purchase order attached (PDF)"
+        },
+        {
+          "title": "WhatsApp",
+          "text": "Can I book for Saturday?"
+        },
+        {
+          "title": "Web form",
+          "text": "Quote request, 3 items"
+        },
+        {
+          "title": "Phone",
+          "text": "Customer asks about order #4821"
+        }
+      ],
+      "hub": {
+        "title": "Advisorly",
+        "text": "Reads, checks, routes"
+      },
+      "outputs": [
+        {
+          "title": "ERP",
+          "text": "Order #4821 created"
+        },
+        {
+          "title": "Calendar",
+          "text": "Booking confirmed"
+        },
+        {
+          "title": "Quotes",
+          "text": "Draft Q-318 ready to review"
+        },
+        {
+          "title": "Dashboard",
+          "text": "Today's numbers updated"
+        }
+      ]
+    },
+    "dashboardNote": "Example dashboard. All names and figures are illustrative."
   },
   "problem": {
-    "headline": "Compliance shouldn't live in spreadsheets.",
-    "subtext": "Regulations are complex. Requirements change. Evidence is scattered across systems. Teams spend valuable time manually tracking controls, documents, risks and obligations.",
-    "points": {
-      "manual": {
-        "title": "Manual processes",
-        "description": "Controls, policies and reviews tracked by hand, one spreadsheet update at a time."
+    "titleLead": "Businesses run on messages and paperwork.",
+    "titleHighlight": "And both slow everything down.",
+    "subtext": "Orders, quotes, bookings and documents arrive by email, WhatsApp, phone and paper. Someone retypes them, chases them and fixes the mistakes. That's time you never get back.",
+    "items": [
+      {
+        "title": "Orders typed in by hand",
+        "text": "Orders from customers and to suppliers arrive as PDFs, emails and calls, and someone types every line again."
       },
-      "fragmented": {
-        "title": "Fragmented evidence",
-        "description": "Proof of compliance scattered across tools, tickets, inboxes and shared drives."
+      {
+        "title": "Requests left waiting",
+        "text": "Quote requests sit in an inbox for days. Customer messages at 11pm go unanswered."
       },
-      "changing": {
-        "title": "Changing regulations",
-        "description": "Requirements shift while the process built to satisfy them stays static."
+      {
+        "title": "Nobody knows the status",
+        "text": "Where an order is, what's booked, what's late: it lives on a whiteboard or in one person's head."
       },
-      "disconnected": {
-        "title": "Disconnected systems",
-        "description": "Compliance sits apart from the systems where the actual work happens."
+      {
+        "title": "Documents everywhere",
+        "text": "Invoices, delivery notes and certificates scattered across folders and inboxes."
       }
+    ],
+    "exampleLabel": "For example",
+    "exampleValue": "10 hours a week",
+    "exampleText": "A team that spends 3 minutes retyping each of 40 orders a day loses about 10 hours a week to data entry.",
+    "handledTag": "Handled by Advisorly",
+    "finalTitle": "The work you're actually good at",
+    "finalText": "Your customers, your product, your team.",
+    "finalTag": "Yours again"
+  },
+  "services": {
+    "titleLead": "Software that fits",
+    "titleHighlight": "how your business works.",
+    "subtext": "We start with the tools you already have and connect them. When nothing off the shelf fits, we develop a custom solution around the way you work.",
+    "items": [
+      {
+        "title": "Custom solutions",
+        "text": "When standard tools don't fit, we build software around your process: order tracking, checklists, approvals, customer portals and internal tools your team actually uses."
+      },
+      {
+        "title": "Quotes and orders",
+        "text": "Requests and orders read automatically, first-draft quotes in hours, and clean orders straight into your system."
+      },
+      {
+        "title": "Customer messages and bookings",
+        "text": "An assistant that answers on WhatsApp, Instagram and the web, handles bookings and appointments, and sends reminders, day and night."
+      },
+      {
+        "title": "Dashboards",
+        "text": "Orders, bookings, late jobs and unpaid invoices on one screen, updated every day."
+      }
+    ],
+    "visual": {
+      "appTitle": "Customer order #1042",
+      "appSub": "Grup Serra · 24 items",
+      "steps": [
+        "Received",
+        "Prepared",
+        "Checked",
+        "Delivered"
+      ],
+      "appButton": "Mark step done",
+      "appProgress": "2 of 4 steps done",
+      "orderFile": "PO-4821.pdf",
+      "orderFrom": "From Grup Serra",
+      "orderLabel": "Order #4821",
+      "qty": "Units",
+      "delivery": "Delivery",
+      "deliveryVal": "12 Dec",
+      "orderStatus": "Created in your ERP",
+      "cert": "Material certificate 3.1",
+      "certSub": "Steel sheet · Batch 7741",
+      "certStatus": "Checked and filed",
+      "cae": "Contractor insurance",
+      "caeStatus": "Expires in 14 days",
+      "dashTitle": "Orders this week",
+      "onTime": "On time",
+      "late": "Late",
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "chatIn": "Hi, do you have anything free on Saturday?",
+      "chatOut": "Yes, 11:00 or 17:30. Which works best?",
+      "chatStatus": "Appointment booked"
+    },
+    "cta": "Book a free workflow audit"
+  },
+  "work": {
+    "titleLead": "What we build,",
+    "titleHighlight": "shown with example data.",
+    "subtext": "How orders, quotes and bookings move from wherever they arrive into the systems you already use. Names and figures are invented.",
+    "figure": "Fig.",
+    "captions": {
+      "flow": "From every source into your systems"
     }
   },
-  "solution": {
-    "headline": "Compliance paperwork, handled by the platform.",
-    "description": "We turn policies, evidence and filings into a single automated workflow so your team spends less time chasing documents and more time running the business.",
-    "cta": "Talk to us",
-    "live": "Live",
-    "complianceScore": "Compliance score",
-    "paperworkByType": "Paperwork by type",
-    "filingStatus": "Filing status",
-    "disclaimer": "Product mockup shown with illustrative data for demonstration purposes only.",
-    "points": {
-      "intake": {
-        "title": "Automated intake",
-        "description": "Policies, contracts and certificates are captured and organized the moment they land."
-      },
-      "verification": {
-        "title": "Continuous verification",
-        "description": "Every document is checked against the frameworks it needs to satisfy, automatically."
-      },
-      "filing": {
-        "title": "Audit-ready filing",
-        "description": "Approved paperwork is filed and versioned, ready to hand to any auditor on demand."
-      }
-    },
-    "bars": {
-      "policies": "Policies",
-      "contracts": "Contracts",
-      "audits": "Audits",
-      "certs": "Certs"
-    },
-    "segments": {
-      "approved": "Approved",
-      "review": "In review",
-      "pending": "Pending"
-    }
-  },
-  "architecture": {
-    "headline": "Built once. Adapted across industries.",
-    "subtext": "The same compliance infrastructure adapts to different regulatory environments, extending into industry-specific modules and, over time, industry-specific products.",
-    "layerInfrastructure": "Compliance Infrastructure",
-    "coreModules": {
-      "controls": "Controls",
-      "evidence": "Evidence",
-      "risk": "Risk"
-    },
-    "layerIndustryModules": "Industry Modules",
-    "industries": {
-      "hospitality": "Hospitality",
-      "logistics": "Logistics",
-      "retail": "Retail",
-      "construction": "Construction"
-    },
-    "layerSaasProducts": "SaaS Products",
-    "disclaimer": "Industry modules are designed to support these sectors as the platform expands — not a reflection of current customers."
-  },
-  "dashboard": {
-    "eyebrow": "Product",
-    "headline": "Your compliance command center.",
-    "subtext": "Controls, evidence, risk and monitoring, unified in a single operational view.",
-    "illustrativeLabel": "Illustrative mockup data",
-    "tabs": {
-      "overview": "Overview",
-      "controls": "Controls",
-      "evidence": "Evidence",
-      "risk": "Risk"
-    },
-    "complianceStatus": "Compliance status",
-    "onTrack": "On track",
-    "controlsLabel": "Controls",
-    "evidenceLabel": "Evidence",
-    "evidenceCaption": "items collected",
-    "openRisksLabel": "Open risks",
-    "openRisksCaption": "2 flagged this week",
-    "frameworksLabel": "Frameworks",
-    "coverage": "coverage",
-    "recentActivity": "Recent activity",
-    "live": "Live",
-    "activity": {
-      "evidenceVerified": {
-        "label": "Evidence verified",
-        "detail": "Access review Q3 · automated",
-        "time": "2m ago"
-      },
-      "controlUpdated": {
-        "label": "Control updated",
-        "detail": "Encryption at rest · CC6.1",
-        "time": "18m ago"
-      },
-      "riskIdentified": {
-        "label": "Risk identified",
-        "detail": "Vendor access scope · Medium",
-        "time": "41m ago"
-      },
-      "policyReviewed": {
-        "label": "Policy reviewed",
-        "detail": "Data retention policy · v3.2",
-        "time": "1h ago"
-      }
-    },
-    "footnote": "Product mockup shown with illustrative data for demonstration purposes only."
-  },
-  "integrations": {
-    "headline": "Connect the tools your teams already run on.",
-    "cardTitle": "Sync controls, evidence and records automatically.",
-    "cardSubtext": "No rip-and-replace. Statum plugs into the CRM, ERP and HR systems you already use.",
-    "cta": "Explore integrations"
-  },
-  "industries": {
-    "headline": "Compliance infrastructure for regulated industries.",
-    "subtext": "The same core infrastructure is designed to support a range of regulatory environments as the platform expands.",
-    "ctaTalkToUs": "Talk to us",
-    "moduleLabels": {
-      "controls": "Controls",
-      "evidence": "Evidence",
-      "risk": "Risk",
-      "monitoring": "Monitoring"
-    },
-    "list": {
-      "logistics": {
-        "name": "Logistics",
-        "note": "Built to support supply chains, transport operations and fleet management.",
-        "focus": [
-          "Carrier compliance",
-          "Fleet documentation",
-          "Route audits"
-        ]
-      },
-      "construction": {
-        "name": "Construction",
-        "note": "Designed for project delivery, contractors, site operations and compliance.",
-        "focus": [
-          "Site safety records",
-          "Contractor vetting",
-          "Permit tracking"
-        ]
-      },
-      "retail": {
-        "name": "Retail",
-        "note": "Built to support stores, ecommerce, inventory and customer operations.",
-        "focus": [
-          "Data protection",
-          "Supplier audits",
-          "Consumer regulations"
-        ]
-      },
-      "hospitality": {
-        "name": "Hospitality",
-        "note": "Designed for hotels, restaurants, venues and guest-focused operations.",
-        "focus": [
-          "Guest data handling",
-          "Health & safety",
-          "Licensing"
-        ]
-      },
-      "tourism": {
-        "name": "Tourism",
-        "note": "Built to support travel businesses, tour operators and visitor experiences.",
-        "focus": [
-          "Cross-border rules",
-          "Booking data",
-          "Operator licensing"
-        ]
-      },
-      "other": {
-        "name": "Other Industries",
-        "note": "Flexible infrastructure designed to adapt to new sectors and business models.",
-        "focus": [
-          "Custom control sets",
-          "New frameworks",
-          "Emerging regulation"
-        ]
-      }
+  "why": {
+    "titleLead": "Why work",
+    "titleHighlight": "with Advisorly.",
+    "subtext": "Advisorly is founder-led. You work directly with the people who design and build your software, from the first call to every improvement.",
+    "note": "We build and run the software. For legal, tax or accounting questions, keep working with your gestoria or advisor.",
+    "compare": {
+      "us": "Advisorly",
+      "them": "Typical IT project",
+      "rows": [
+        {
+          "label": "Who builds it",
+          "us": "The founders you talk to",
+          "them": "A team you never meet"
+        },
+        {
+          "label": "Fit",
+          "us": "Built around your workflow",
+          "them": "You adapt to the software"
+        },
+        {
+          "label": "Your systems",
+          "us": "Kept and connected",
+          "them": "Often replaced"
+        },
+        {
+          "label": "First version",
+          "us": "Two to three weeks",
+          "them": "Months"
+        },
+        {
+          "label": "After launch",
+          "us": "Improved every month",
+          "them": "Support tickets"
+        },
+        {
+          "label": "Price",
+          "us": "Fixed before work starts",
+          "them": "Billed by the hour"
+        }
+      ]
     }
   },
   "howItWorks": {
-    "headline": "From regulation to operational infrastructure.",
-    "subtext": "Compliance isn't a one time setup. Each cycle understand, build, monitor, scale feeds the next, so the infrastructure keeps pace as requirements and operations change.",
-    "cta": "Learn more",
-    "steps": {
-      "understand": {
-        "title": "Understand",
-        "description": "Translate regulatory requirements into structured controls."
+    "titleLead": "From messy workflow",
+    "titleHighlight": "to software that runs it.",
+    "subtext": "Four steps. You keep running your business while we build.",
+    "steps": [
+      {
+        "title": "Audit",
+        "text": "We spend an hour with you mapping how orders, quotes, bookings and admin move today."
       },
-      "build": {
+      {
+        "title": "Plan",
+        "text": "You get a one-page plan: which workflow to fix first, what it saves and what it costs."
+      },
+      {
         "title": "Build",
-        "description": "Turn controls into policies, workflows and operational processes."
+        "text": "We build the software on top of your existing systems. The first version usually runs within two to three weeks."
       },
-      "monitor": {
-        "title": "Monitor",
-        "description": "Continuously track compliance and collect evidence."
-      },
-      "scale": {
-        "title": "Scale",
-        "description": "Extend the same infrastructure across new requirements, entities and industries."
+      {
+        "title": "Run and improve",
+        "text": "We monitor it, fix it and improve it every month, with a short report on the numbers."
       }
+    ],
+    "visual": {
+      "auditTitle": "Free workflow audit",
+      "auditTime": "Tuesday 10:00 · 1 hour",
+      "auditStatus": "Confirmed",
+      "planTitle": "Your one-page plan",
+      "planItems": [
+        "Orders into your system",
+        "Automatic quote drafts",
+        "Weekly dashboard"
+      ],
+      "buildLabel": "Connected",
+      "runTitle": "Monthly report",
+      "runMonth": "This month",
+      "runLabel": "Hours saved"
     }
   },
-  "proof": {
-    "headline": "Built once. Built to hold up.",
-    "subtext": "We didn't bolt compliance onto old software. The infrastructure — controls, evidence, risk and monitoring — was built first, so every industry module inherits the same rigor.",
-    "stats": {
-      "modules": {
-        "caption": "core modules — controls, evidence, risk and monitoring"
+  "tools": {
+    "titleLead": "Works with",
+    "titleHighlight": "the tools you already use.",
+    "subtext": "We connect what you have instead of asking you to switch. If something needs replacing, we tell you why and what it costs first.",
+    "flow": {
+      "customers": "Your customers",
+      "customersNote": "WhatsApp, email, calls",
+      "app": "Advisorly",
+      "appNote": "Captures, checks, sorts",
+      "systems": "Your systems",
+      "systemsNote": "ERP, spreadsheets, accounting"
+    },
+    "items": [
+      {
+        "title": "Email, WhatsApp and PDFs",
+        "text": "Orders, quotes and bookings read where they already arrive."
       },
-      "frameworks": {
-        "caption": "regulatory frameworks referenced, from ISO 27001 to the EU AI Act"
+      {
+        "title": "Your ERP or booking system",
+        "text": "Clean data in, no retyping. Your systems stay where they are."
       },
-      "industries": {
-        "caption": "industries the platform is designed to support"
+      {
+        "title": "Your team",
+        "text": "Simple screens on a tablet or phone instead of paper and whiteboards."
       }
-    }
+    ]
+  },
+  "faq": {
+    "titleLead": "Questions,",
+    "titleHighlight": "answered.",
+    "items": [
+      {
+        "q": "What happens in the free audit?",
+        "a": "We spend an hour with you looking at how orders, quotes, bookings and admin move today. You get a one-page plan of what to fix first, what it saves and what it costs. No obligation."
+      },
+      {
+        "q": "Do you work with my kind of business?",
+        "a": "Probably. Manufacturing and hospitality are where we have the most experience, but we work with any business where orders, requests and paperwork take up too much time. If we can't help, we'll tell you honestly."
+      },
+      {
+        "q": "Do you build custom software or use existing tools?",
+        "a": "Both. We start with the tools you already have and connect them. When nothing off the shelf fits, we develop a custom solution for your business."
+      },
+      {
+        "q": "Do we need to replace our ERP or booking system?",
+        "a": "No. We build on top of what you have. If something really needs replacing, we tell you before we start."
+      },
+      {
+        "q": "How long until it's running?",
+        "a": "The first version usually runs within two to three weeks, then it gets better month by month."
+      },
+      {
+        "q": "What if the AI gets something wrong?",
+        "a": "Anything unclear is flagged for a person to check before it reaches your systems. You stay in control."
+      },
+      {
+        "q": "Is my data safe?",
+        "a": "Only the people you choose can see it, and everything is set up with data protection in mind from day one. We go through exactly where data is stored on the call."
+      },
+      {
+        "q": "Where do you work, and in which languages?",
+        "a": "In person around Barcelona, the Vallès and Andorra, and remotely anywhere else. In Spanish or English."
+      }
+    ],
+    "intro": "What to know before you book. Anything else,",
+    "introLink": "ask us directly."
   },
   "about": {
-    "headline": "Building the infrastructure behind the next generation of regulated businesses.",
-    "subtext": "We're building a new approach to compliance: software infrastructure that can adapt to different regulatory environments, industries and business models. Based in Andorra, at the heart of Europe.",
-    "markers": {
-      "andorra": "Built in Andorra",
-      "europe": "Designed for Europe",
-      "global": "Built to scale globally"
-    }
+    "headline": "Founders who build, not just advise.",
+    "subtext": "Advisorly is based in Andorra and also serves clients across the Barcelona area. We work with businesses of every kind to find where time gets lost between orders, quotes, bookings and paperwork, then automate it, build custom software where it's needed, and keep improving it.",
+    "markers": [
+      "Andorra and the Barcelona area",
+      "Spanish and English",
+      "Software built around your workflow"
+    ],
+    "imageAlt": "Andorra la Vella, Andorra"
   },
   "contact": {
-    "headline": "Ready to build compliance into your business?",
-    "subtext": "Talk to us about the compliance infrastructure your business needs.",
+    "headline": "Book a free workflow audit",
+    "subtext": "Tell us a little about your business. We'll look at how orders, quotes, bookings and admin move today and show you what we'd fix first.",
+    "points": [
+      "No commitment",
+      "In Spanish or English",
+      "In person or online"
+    ],
     "form": {
       "name": "Name",
-      "namePlaceholder": "Jane Doe",
-      "email": "Work email",
-      "emailPlaceholder": "jane@company.com",
-      "company": "Company",
-      "companyPlaceholder": "Company name",
-      "message": "What are you looking to solve?",
-      "messagePlaceholder": "Tell us a bit about your compliance needs",
-      "submit": "Send message",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "you@business.com",
+      "company": "Business name",
+      "companyPlaceholder": "Your business",
+      "phone": "Phone",
+      "phonePlaceholder": "Optional",
+      "size": "Number of staff",
+      "sizeOptions": [
+        "1–10",
+        "11–50",
+        "51–150",
+        "More than 150"
+      ],
+      "problem": "Main problem",
+      "problemOptions": [
+        "Orders and quotes",
+        "Bookings and customer messages",
+        "Invoices and documents",
+        "A custom solution",
+        "Not sure yet"
+      ],
+      "location": "Location",
+      "locationOptions": [
+        "Barcelona area",
+        "Andorra",
+        "Rest of Spain",
+        "Elsewhere"
+      ],
+      "message": "Which workflow slows you down most?",
+      "messagePlaceholder": "Optional",
+      "select": "Choose one",
+      "submit": "Book my free audit",
       "submitting": "Sending…",
-      "success": "Thanks — we'll be in touch shortly.",
+      "success": "Thanks. We'll be in touch within one working day to find a time.",
       "genericError": "Something went wrong. Please try again."
     }
   },
   "footer": {
-    "location": "Andorra · Europe",
+    "tagline": "Workflow automation and custom software for growing businesses.",
+    "location": "Barcelona · Andorra",
     "links": {
-      "industries": "Industries",
-      "howItWorks": "How It Works",
-      "terms": "Terms of Use",
-      "privacy": "Privacy Policy"
+      "services": "Services",
+      "howItWorks": "Process",
+      "faq": "FAQ",
+      "contact": "Book a free audit",
+      "terms": "Terms of use",
+      "privacy": "Privacy policy",
+      "work": "Examples",
+      "sectors": "Who we help"
     },
     "rights": "All rights reserved."
   },
-  "shiftcomply": {
-    "metaTitle": "ShiftComply: seasonal staff, contracts and housing",
-    "metaDescription": "ShiftComply keeps seasonal contracts, staff rooms and work documents in one place for hotels, and warns you before anything expires.",
-    "headline": "Seasonal staff, contracts and housing, in one place.",
-    "subtext": "ShiftComply keeps every seasonal contract, staff room and work document together, and warns you before anything expires, so nobody stays in a room after their contract has ended.",
-    "ctaDemo": "Try the demo",
-    "ctaContact": "Talk to us",
-    "builtFor": "Built for seasonal hotels in Andorra",
-    "problemTitle": "The end of the season is where things slip",
-    "problems": {
-      "rooms": {
-        "title": "Rooms outlive contracts",
-        "text": "A contract ends, but the employee is still in a staff room, with no extension on file."
-      },
-      "documents": {
-        "title": "Documents expire quietly",
-        "text": "Work permits, IDs and certificates run out without anyone noticing until an inspection."
-      },
-      "spreadsheets": {
-        "title": "Everything is scattered",
-        "text": "Contracts in one folder, rooms in a spreadsheet, permits in someone's inbox."
-      }
-    },
-    "featuresTitle": "What ShiftComply does",
-    "featuresSubtext": "One view of who works for you, where they live and what is missing.",
-    "features": {
-      "contracts": {
-        "title": "Contracts with warnings",
-        "text": "See which contracts end in the next 30 days, renew them in one step and keep the history."
-      },
-      "housing": {
-        "title": "Housing linked to contracts",
-        "text": "Every room stay follows the contract behind it, and overdue checkouts are flagged."
-      },
-      "documents": {
-        "title": "Documents on file",
-        "text": "Signed contracts, IDs, permits and certificates per employee, with expiry dates and earlier versions."
-      },
-      "reminders": {
-        "title": "Reminders and calendar",
-        "text": "A calendar and timeline of contract ends, checkouts and expiring documents."
-      },
-      "team": {
-        "title": "Your team, your gestoria",
-        "text": "Invite managers, and give your gestoria read-only access instead of emailing spreadsheets."
-      },
-      "import": {
-        "title": "Set up in minutes",
-        "text": "Import staff from a spreadsheet and add a whole staff building at once."
-      }
-    },
-    "stepsTitle": "How it works",
-    "steps": {
-      "one": {
-        "title": "Add your rooms and staff",
-        "text": "Import your staff list and describe your staff buildings."
-      },
-      "two": {
-        "title": "ShiftComply watches the dates",
-        "text": "Contract ends, checkouts and document expiry dates are tracked for you."
-      },
-      "three": {
-        "title": "Act on what needs attention",
-        "text": "The dashboard shows what to renew, who to check out and what to collect."
-      }
-    },
-    "privacyTitle": "Built for employee data",
-    "privacy": {
-      "access": "Only people you invite can see your hotel, with administrator, manager or read-only access.",
-      "files": "Documents are stored privately, open through short-lived links, and every view is recorded.",
-      "control": "Archive people who leave, export your data, or delete records permanently."
-    },
-    "ctaTitle": "See it with a sample hotel",
-    "ctaText": "The demo runs on made-up data for a seasonal hotel. Ask us for an access code.",
-    "screenshotAlt": "The ShiftComply dashboard with contracts ending soon, overdue rooms and missing documents",
-    "demo": {
-      "metaTitle": "ShiftComply demo",
-      "title": "Try the ShiftComply demo",
-      "text": "Explore a sample seasonal hotel with staff, rooms, contracts and documents. Enter the access code you were given.",
-      "label": "Access code",
-      "placeholder": "Your code",
-      "submit": "Open the demo",
-      "checking": "Checking",
-      "wrong": "That code is not right. Check it and try again.",
-      "failed": "The code could not be checked. Try again.",
-      "noCode": "No code yet?",
-      "askUs": "Ask us for one",
-      "points": {
-        "staff": "18 sample employees with seasonal contracts",
-        "housing": "Staff housing with overdue checkouts to resolve",
-        "documents": "Documents, expiry reminders and history"
-      },
-      "note": "Everything in the demo is made up. Changes you make stay in your browser and are not saved.",
-      "back": "About ShiftComply"
-    }
+  "labels": {
+    "problem": "The problem",
+    "services": "Services",
+    "work": "Examples",
+    "howItWorks": "Process",
+    "packages": "Packages",
+    "why": "Principles",
+    "about": "About",
+    "faq": "FAQ",
+    "contact": "Contact"
   },
-  "complianceDemo": {
-    "metaTitle": "Advisorly demo",
-    "title": "Try the Advisorly demo",
-    "text": "Explore a sample construction group with workers on four Andorran sites. Enter the access code you were given.",
-    "label": "Access code",
-    "placeholder": "Your code",
-    "submit": "Open the demo",
-    "checking": "Checking",
-    "wrong": "That code is not right. Check it and try again.",
-    "failed": "The code could not be checked. Try again.",
-    "noCode": "No code yet?",
-    "askUs": "Ask us for one",
-    "points": {
-      "workers": "Workers, contracts and permits for a group and its subcontractors",
-      "documents": "Documents with expiry dates and automatic reminders",
-      "sites": "Site access that blocks workers whose papers have lapsed"
-    },
-    "note": "Everything in the demo is made up. Nothing you do in it is saved.",
-    "back": "Back to Advisorly",
-    "termsLead": "By opening the demo you agree to our",
-    "termsLink": "Terms of Use"
+  "stats": {
+    "titleLead": "Simple to start.",
+    "titleHighlight": "Easy to measure.",
+    "items": [
+      {
+        "value": "1 hour",
+        "label": "Free workflow audit"
+      },
+      {
+        "value": "2–3 weeks",
+        "label": "To a first working version"
+      },
+      {
+        "value": "Direct",
+        "label": "You work with the founders who build it"
+      },
+      {
+        "value": "Monthly",
+        "label": "Improvements and a report with the numbers"
+      }
+    ]
+  },
+  "sectors": {
+    "titleLead": "Any business with too much admin.",
+    "titleHighlight": "A few we know especially well.",
+    "subtext": "We work with businesses of every kind, in Andorra, around Barcelona and beyond. Manufacturing and hospitality are where we have the most experience, but if orders, requests and paperwork slow you down, we can help.",
+    "cta": "Book a free workflow audit",
+    "items": [
+      {
+        "name": "Manufacturers",
+        "text": "Workshops and factories of any size.",
+        "items": [
+          "First-draft quotes from requests and drawings",
+          "Purchase orders read straight into the ERP",
+          "Production and late-order dashboard",
+          "Supplier and quality documents"
+        ]
+      },
+      {
+        "name": "Hospitality",
+        "text": "Hotels, restaurants, bars and cafés.",
+        "items": [
+          "Guest and booking assistant on WhatsApp, Instagram and the web",
+          "Confirmations and reminders that cut no-shows",
+          "Supplier ordering without the phone calls",
+          "Review requests and a monthly report"
+        ]
+      },
+      {
+        "name": "Your business",
+        "text": "Shops, services, offices and more.",
+        "items": [
+          "Orders, enquiries and bookings captured automatically",
+          "Invoices, payments and documents without chasing",
+          "Dashboards with the numbers that matter",
+          "A custom solution when nothing else fits"
+        ]
+      }
+    ]
   }
 }

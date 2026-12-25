@@ -6,63 +6,46 @@ export default function PrivacyPage() {
     <main className="min-h-screen bg-white">
       <Navigation />
       <section className="mx-auto max-w-[820px] px-6 lg:px-8 pt-32 pb-24">
-        <h1 className="text-[36px] font-semibold tracking-[-0.015em] text-navy">
+        <h1 className="text-[36px] font-semibold tracking-[-0.015em] text-ink">
           Privacy Policy
         </h1>
-        <p className="mt-3 text-[14px] text-navy/45">Last updated: 26 October 2026</p>
+        <p className="mt-3 text-[14px] text-ink/45">Last updated: [10/08/2026]</p>
 
-        <div className="mt-10 space-y-8 text-[15.5px] leading-[1.75] text-navy/70">
+        <div className="mt-10 space-y-8 text-[15.5px] leading-[1.75] text-ink/70">
           <p>
             This Privacy Policy explains how Advisorly (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;)
             collects, uses, and protects information when you visit
-            advisorly.tech (the &quot;Site&quot;). Advisorly acts as the data
+            [advisorly.tech] (the &quot;Site&quot;). Advisorly acts as the data
             controller for the information described below.
           </p>
 
           <div>
-            <h2 className="text-[19px] font-semibold text-navy mb-2">1. Information we collect</h2>
+            <h2 className="text-[19px] font-semibold text-ink mb-2">1. Information we collect</h2>
             <p>We collect information in the following ways:</p>
             <ul className="list-disc pl-5 mt-2 space-y-1">
               <li>
-                <span className="font-medium text-navy">Contact form data:</span>{" "}
+                <span className="font-medium text-ink">Contact form data:</span>{" "}
                 when you submit the contact form, we collect your name, email
-                address, company name (optional), and the content of your
-                message.
+                address, business name and phone number (both optional), the
+                type, size and location of your business, the main problem you
+                select, and the content of your message.
               </li>
               <li>
-                <span className="font-medium text-navy">Automatically collected data:</span>{" "}
+                <span className="font-medium text-ink">Automatically collected data:</span>{" "}
                 like most websites, our hosting provider automatically logs
                 basic technical information such as IP address, browser
                 type, and access times for security and reliability purposes.
               </li>
             </ul>
             <p className="mt-2">
-              We do not use tracking or advertising cookies on this Site. If
-              that changes, this policy will be updated and, where required, we
-              will ask for your consent.
+              We do not currently use tracking or advertising cookies on this
+              Site. If that changes, this policy will be updated and, where
+              required, we will ask for your consent.
             </p>
-            <p className="mt-2">
-              <span className="font-medium text-navy">Product demos:</span>{" "}
-              our demos run on invented sample data and do not collect personal
-              data. Anything you change in a demo stays in your own browser and
-              is not sent to or stored by us.
-            </p>
-            <p className="mt-2">
-              The Site only uses the following cookies and browser storage,
-              which are needed for it to work or to remember your choices. They
-              do not track you and are not shared with anyone:
-            </p>
-            <ul className="list-disc pl-5 mt-2 space-y-1">
-              <li><span className="font-medium text-navy">NEXT_LOCALE</span>: remembers the language you chose for the Site.</li>
-              <li><span className="font-medium text-navy">adv_demo, sc_demo</span>: keep you signed in to a demo after you enter the access code; expire after 7 days or when you leave the demo.</li>
-              <li><span className="font-medium text-navy">adv_lang, sc_lang</span>: remember the language you chose inside a demo; expire after 1 year.</li>
-              <li><span className="font-medium text-navy">adv_renewals</span>: holds the changes you make in the compliance demo during your visit; cleared when you reset or leave the demo.</li>
-              <li><span className="font-medium text-navy">Browser storage</span>: remembers small display choices in a demo, such as a notice you closed. It stays on your device.</li>
-            </ul>
           </div>
 
           <div>
-            <h2 className="text-[19px] font-semibold text-navy mb-2">2. How we use your information</h2>
+            <h2 className="text-[19px] font-semibold text-ink mb-2">2. How we use your information</h2>
             <p>We use the information collected to:</p>
             <ul className="list-disc pl-5 mt-2 space-y-1">
               <li>Respond to enquiries submitted through the contact form;</li>
@@ -72,7 +55,7 @@ export default function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="text-[19px] font-semibold text-navy mb-2">3. Legal basis for processing</h2>
+            <h2 className="text-[19px] font-semibold text-ink mb-2">3. Legal basis for processing</h2>
             <p>
               Where the GDPR applies, we process your contact form data based
               on our legitimate interest in responding to business enquiries,
@@ -83,7 +66,7 @@ export default function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="text-[19px] font-semibold text-navy mb-2">4. How we share your information</h2>
+            <h2 className="text-[19px] font-semibold text-ink mb-2">4. How we share your information</h2>
             <p>
               We do not sell or rent your personal information. We share
               contact form submissions only with:
@@ -95,7 +78,7 @@ export default function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="text-[19px] font-semibold text-navy mb-2">5. Data retention</h2>
+            <h2 className="text-[19px] font-semibold text-ink mb-2">5. Data retention</h2>
             <p>
               We retain contact form submissions for as long as necessary to
               respond to your enquiry and for a reasonable period afterward
@@ -106,7 +89,7 @@ export default function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="text-[19px] font-semibold text-navy mb-2">6. International transfers</h2>
+            <h2 className="text-[19px] font-semibold text-ink mb-2">6. International transfers</h2>
             <p>
               If your information is transferred outside your country of
               residence (for example, to our email provider&apos;s servers), we
@@ -116,7 +99,7 @@ export default function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="text-[19px] font-semibold text-navy mb-2">7. Your rights</h2>
+            <h2 className="text-[19px] font-semibold text-ink mb-2">7. Your rights</h2>
             <p>
               Depending on your location, you may have the right to:
             </p>
@@ -135,7 +118,7 @@ export default function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="text-[19px] font-semibold text-navy mb-2">8. Security</h2>
+            <h2 className="text-[19px] font-semibold text-ink mb-2">8. Security</h2>
             <p>
               We take reasonable technical and organizational measures to
               protect your information against unauthorized access, loss, or
@@ -145,7 +128,7 @@ export default function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="text-[19px] font-semibold text-navy mb-2">9. Children&apos;s privacy</h2>
+            <h2 className="text-[19px] font-semibold text-ink mb-2">9. Children&apos;s privacy</h2>
             <p>
               The Site is not directed at children under 16, and we do not
               knowingly collect personal information from them.
@@ -153,7 +136,7 @@ export default function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="text-[19px] font-semibold text-navy mb-2">10. Changes to this policy</h2>
+            <h2 className="text-[19px] font-semibold text-ink mb-2">10. Changes to this policy</h2>
             <p>
               We may update this Privacy Policy from time to time. Changes
               will be posted on this page with an updated &quot;Last updated&quot;
@@ -162,11 +145,11 @@ export default function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="text-[19px] font-semibold text-navy mb-2">11. Contact us</h2>
+            <h2 className="text-[19px] font-semibold text-ink mb-2">11. Contact us</h2>
             <p>
               For any questions about this Privacy Policy or to exercise your
               rights, contact us at{" "}
-              <a href="mailto:contact@advisorly.uk" className="underline hover:text-navy">
+              <a href="mailto:contact@advisorly.uk" className="underline hover:text-ink">
                 contact@advisorly.uk
               </a>.
             </p>

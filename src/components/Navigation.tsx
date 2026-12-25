@@ -3,14 +3,14 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useTranslations, useLocale } from "next-intl";
+import { ArrowUpRight } from "lucide-react";
 import { Logo } from "./Logo";
 import { Link, usePathname, useRouter } from "@/i18n/navigation";
-import { Globe, ChevronDown } from "lucide-react";
 
 const locales = [
-  { code: "en", label: "EN" },
-  { code: "ca", label: "CA" },
-  { code: "es", label: "ES" },
+  { code: "ca", label: "CA", name: "Català" },
+  { code: "es", label: "ES", name: "Español" },
+  { code: "en", label: "EN", name: "English" },
 ];
 
 export function Navigation() {
@@ -20,13 +20,22 @@ export function Navigation() {
   const router = useRouter();
 
   const [open, setOpen] = useState(false); // mobile menu
-  const [langOpen, setLangOpen] = useState(false); // globe dropdown
+  const [scrolled, setScrolled] = useState(false);
 
   const links = [
-    { label: t("industries"), href: "/#industries" },
-    { label: t("howItWorks"), href: "/#how-it-works" },
-    { label: t("company"), href: "/#company" },
+    { label: t("services"), href: "/#services" },
+    { label: t("sectors"), href: "/#sectors" },
+    { label: t("work"), href: "/#work" },
+    { label: t("howItWorks"), href: "/#process" },
+    { label: t("faq"), href: "/#faq" },
   ];
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   // Lock body scroll while the mobile menu is open
   useEffect(() => {
@@ -39,146 +48,132 @@ export function Navigation() {
   // Close the mobile menu on resize back to desktop
   useEffect(() => {
     const onResize = () => {
-      if (window.innerWidth >= 768) setOpen(false);
+      if (window.innerWidth >= 1280) setOpen(false);
     };
     window.addEventListener("resize", onResize);
     return () => window.removeEventListener("resize", onResize);
   }, []);
 
-return (
-  <header className="fixed top-4 inset-x-0 z-50 px-4">
-    <nav className="mx-auto max-w-[1100px] h-[64px] flex items-center justify-between rounded-full bg-white/90 backdrop-blur-md shadow-[0_8px_30px_-8px_rgba(7,27,58,0.15)] border border-navy/5 px-3 lg:px-5">
-      <Link href="/#top" className="flex items-center pl-2" onClick={() => setOpen(false)}>
-        <Logo />
-      </Link>
+  const switchTo = (code: string) => {
+    router.replace(pathname, { locale: code });
+  };
 
-      {/* Center links */}
-      <ul className="hidden lg:flex items-center gap-7">
-        {links.map((link) => (
-          <li key={link.label}>
-            <Link
-              href={link.href}
-              className="text-[14.5px] font-medium text-navy/70 hover:text-navy transition-colors"
-            >
-              {link.label}
-            </Link>
-          </li>
-        ))}
-      </ul>
-
-      <div className="hidden lg:flex items-center gap-3">
-        {/* language switcher */}
-        <div className="relative">
-          <button
-            onClick={() => setLangOpen((v) => !v)}
-            aria-label="Change language"
-            className="flex items-center justify-center h-9 w-9 rounded-full text-navy/60 hover:text-navy hover:bg-pale transition-colors"
-          >
-            <Globe className="h-[18px] w-[18px]" strokeWidth={1.75} />
-          </button>
-          <AnimatePresence>
-            {langOpen && (
-              <motion.div
-                initial={{ opacity: 0, y: -6 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -6 }}
-                transition={{ duration: 0.15 }}
-                className="absolute right-0 top-11 w-28 rounded-lg border border-navy/10 bg-white py-1.5 shadow-[0_12px_32px_-12px_rgba(7,27,58,0.25)]"
-              >
-                {locales.map((l) => (
-                  <button
-                    key={l.code}
-                    onClick={() => {
-                      router.replace(pathname, { locale: l.code });
-                      setLangOpen(false);
-                    }}
-                    className={`block w-full px-3.5 py-2 text-left text-[13.5px] font-medium transition-colors ${
-                      locale === l.code
-                        ? "text-navy bg-pale"
-                        : "text-navy/60 hover:text-navy hover:bg-pale/60"
-                    }`}
-                  >
-                    {l.label}
-                  </button>
-                ))}
-              </motion.div>
-            )}
-          </AnimatePresence>
-        </div>
-
-        {/* pill button, ghost "Sign in" + solid dark "Get all-access" style */}
-
-        <Link
-          href="/#contact"
-          className="inline-flex items-center justify-center rounded-full bg-navy px-5 py-2.5 text-[14px] font-semibold text-white hover:bg-navy/90 transition-colors"
-        >
-          {t("contact")}
+  return (
+    <header
+      className={`fixed inset-x-0 top-0 z-50 font-display transition-[background-color,border-color] duration-300 ${
+        scrolled || open ? "border-b border-ink/8 bg-white/85 backdrop-blur-md" : "border-b border-transparent bg-white/75 backdrop-blur-md"
+      }`}
+    >
+      <nav className="mx-auto flex h-[72px] max-w-[1320px] items-center justify-between px-5 sm:px-8 lg:px-10">
+        <Link href="/#top" className="-ml-[48px] md:-ml-[75px] flex items-center" onClick={() => setOpen(false)}>
+          <Logo />
         </Link>
-      </div>
 
-      <button
-        onClick={() => setOpen((v) => !v)}
-        className="lg:hidden text-navy relative z-10 pr-2"
-        aria-label={open ? "Close menu" : "Open menu"}
-        aria-expanded={open}
-      >
-        <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
-          {open ? (
-            <path d="M5 5L17 17M17 5L5 17" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-          ) : (
-            <path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-          )}
-        </svg>
-      </button>
-    </nav>
-
-    {/* mobile menu panel */}
-    <AnimatePresence>
-      {open && (
-        <motion.div
-          initial={{ opacity: 0, height: 0 }}
-          animate={{ opacity: 1, height: "auto" }}
-          exit={{ opacity: 0, height: 0 }}
-          transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
-          className="lg:hidden overflow-hidden mx-auto max-w-[1100px] mt-2 rounded-3xl bg-white shadow-[0_8px_30px_-8px_rgba(7,27,58,0.15)] border border-navy/5"
-        >
-          <div className="px-6 py-6 flex flex-col gap-1">
-            {links.map((link) => (
+        {/* Centre links */}
+        <ul className="hidden items-center gap-8 xl:flex">
+          {links.map((link) => (
+            <li key={link.href}>
               <Link
-                key={link.label}
                 href={link.href}
-                onClick={() => setOpen(false)}
-                className="py-3 text-[16px] font-semibold text-navy/80 border-b border-navy/5"
+                className="text-[14.5px] font-semibold text-ink/65 transition-colors hover:text-ink"
               >
                 {link.label}
               </Link>
+            </li>
+          ))}
+        </ul>
+
+        <div className="hidden items-center gap-6 xl:flex">
+          {/* language switcher */}
+          <div className="flex items-center gap-1 text-[13px] font-semibold" aria-label={t("language")}>
+            {locales.map((l, i) => (
+              <span key={l.code} className="flex items-center gap-1">
+                <button
+                  onClick={() => switchTo(l.code)}
+                  aria-label={l.name}
+                  aria-current={locale === l.code ? "true" : undefined}
+                  className={`px-1 py-1 transition-colors ${locale === l.code ? "text-ink" : "text-ink/35 hover:text-ink/70"}`}
+                >
+                  {l.name}
+                </button>
+                {i < locales.length - 1 && <span className="text-ink/15">/</span>}
+              </span>
             ))}
-
-            <div className="mt-4 flex items-center gap-1.5 text-[13px] font-medium text-navy/50">
-              {locales.map((l, i) => (
-                <span key={l.code} className="flex items-center">
-                  <button
-                    onClick={() => router.replace(pathname, { locale: l.code })}
-                    className={`px-1.5 ${locale === l.code ? "text-navy" : ""}`}
-                  >
-                    {l.label}
-                  </button>
-                  {i < locales.length - 1 && <span className="text-navy/20">/</span>}
-                </span>
-              ))}
-            </div>
-
-            <Link
-              href="/#contact"
-              onClick={() => setOpen(false)}
-              className="mt-5 inline-flex items-center justify-center rounded-full bg-navy px-5 py-3 text-[15px] font-semibold text-white"
-            >
-              {t("contact")}
-            </Link>
           </div>
-        </motion.div>
-      )}
-    </AnimatePresence>
-  </header>
-);
+
+          <Link
+            href="/#contact"
+            className="group inline-flex items-center justify-center gap-2 rounded-xl bg-navy px-4.5 py-2.5 text-[14px] font-semibold text-white transition-colors hover:bg-[#1c2650]"
+          >
+            {t("bookCall")}
+            <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" strokeWidth={2.25} />
+          </Link>
+        </div>
+
+        <button
+          onClick={() => setOpen((v) => !v)}
+          className="relative z-10 text-ink xl:hidden"
+          aria-label={open ? t("closeMenu") : t("openMenu")}
+          aria-expanded={open}
+        >
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            {open ? (
+              <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+            ) : (
+              <path d="M4 9h16M4 15h16" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+            )}
+          </svg>
+        </button>
+      </nav>
+
+      {/* mobile menu panel */}
+      <AnimatePresence>
+        {open && (
+          <motion.div
+            initial={{ opacity: 0, height: 0 }}
+            animate={{ opacity: 1, height: "auto" }}
+            exit={{ opacity: 0, height: 0 }}
+            transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+            className="max-h-[calc(100dvh-72px)] overflow-y-auto bg-white xl:hidden"
+          >
+            <div className="flex flex-col px-5 pb-8 pt-2 sm:px-8">
+              {links.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  onClick={() => setOpen(false)}
+                  className="border-b border-ink/8 py-4 text-[22px] font-bold tracking-[-0.02em] text-ink"
+                >
+                  {link.label}
+                </Link>
+              ))}
+
+              <div className="mt-6 flex items-center gap-1 text-[14px] font-semibold">
+                {locales.map((l, i) => (
+                  <span key={l.code} className="flex items-center gap-1">
+                    <button
+                      onClick={() => switchTo(l.code)}
+                      className={`px-1.5 py-1 ${locale === l.code ? "text-ink" : "text-ink/40"}`}
+                    >
+                      {l.name}
+                    </button>
+                    {i < locales.length - 1 && <span className="text-ink/15">/</span>}
+                  </span>
+                ))}
+              </div>
+
+              <Link
+                href="/#contact"
+                onClick={() => setOpen(false)}
+                className="mt-6 inline-flex items-center justify-center gap-2 rounded-xl bg-navy px-5 py-4 text-[15px] font-semibold text-white"
+              >
+                {t("bookCall")}
+                <ArrowUpRight className="h-4 w-4" strokeWidth={2.25} />
+              </Link>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </header>
+  );
 }

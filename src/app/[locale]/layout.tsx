@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
+import localFont from "next/font/local";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
+import { getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import "@/app/globals.css";
@@ -9,7 +11,23 @@ import "@/app/globals.css";
 const geistSans = GeistSans;
 const geistMono = GeistMono;
 
+// Inter (variable, 100–900), self-hosted so builds never depend on Google Fonts.
+// The Latin file covers Catalan and Spanish accents, ç, ñ and the l·l middle dot.
+const inter = localFont({
+  src: "../../fonts/inter-latin-wght-normal.woff2",
+  weight: "100 900",
+  style: "normal",
+  display: "swap",
+  variable: "--font-inter",
+});
+
 const BASE_URL = "https://www.advisorly.tech";
+
+// Default locale has no prefix ("as-needed"); the others live under /<locale>.
+const localeUrl = (locale: string) =>
+  locale === routing.defaultLocale ? BASE_URL : `${BASE_URL}/${locale}`;
+
+const ogLocale: Record<string, string> = { ca: "ca_AD", es: "es_ES", en: "en_GB" };
 
 export async function generateMetadata({
   params,
@@ -17,28 +35,19 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const url =
-  locale === routing.defaultLocale
-    ? BASE_URL
-    : `${BASE_URL}/${locale}`;
+  const t = await getTranslations({ locale, namespace: "meta" });
+  const url = localeUrl(locale);
+  const title = t("title");
+  const description = t("description");
 
   return {
     metadataBase: new URL(BASE_URL),
     title: {
-      default: "Advisorly",
+      default: title,
       template: "%s | Advisorly",
     },
-    description:
-      "We turn complex regulatory requirements into scalable software infrastructure for regulated industries.",
-    keywords: [
-      "compliance software",
-      "regtech",
-      "regulatory infrastructure",
-      "compliance automation",
-      "andorra",
-      "andorra tech",
-      "andorra startup",
-    ],
+    description,
+    keywords: t.raw("keywords") as string[],
     authors: [{ name: "Advisorly" }],
     // Tab icons are cropped tight to the logo mark so it fills the tab.
     // icon.svg stays sharp at any size, favicon.ico covers older browsers,
@@ -57,14 +66,14 @@ export async function generateMetadata({
     },
     alternates: {
       canonical: url,
-      languages: Object.fromEntries(
-        routing.locales.map((l) => [l, `${BASE_URL}/${l}`])
-      ),
+      languages: {
+        ...Object.fromEntries(routing.locales.map((l) => [l, localeUrl(l)])),
+        "x-default": BASE_URL,
+      },
     },
     openGraph: {
-      title: "Advisorly",
-      description:
-        "We turn complex regulatory requirements into scalable software infrastructure for regulated industries.",
+      title,
+      description,
       url,
       siteName: "Advisorly",
       images: [
@@ -75,14 +84,13 @@ export async function generateMetadata({
           alt: "Advisorly",
         },
       ],
-      locale,
+      locale: ogLocale[locale] ?? locale,
       type: "website",
     },
     twitter: {
       card: "summary_large_image",
-      title: "Advisorly",
-      description:
-        "We turn complex regulatory requirements into scalable software infrastructure for regulated industries.",
+      title,
+      description,
       images: ["/og-image.png"],
     },
     robots: {
@@ -98,8 +106,9 @@ const organizationSchema = {
   name: "Advisorly",
   url: "https://www.advisorly.tech",
   logo: "https://www.advisorly.tech/logo.png",
+  areaServed: ["Andorra", "Catalonia"],
   description:
-    "Advisorly builds compliance infrastructure that turns complex regulatory requirements into scalable software for regulated industries.",
+    "Advisorly is a hands-on tech and automation consultancy for small and mid-sized businesses in Andorra and Catalonia. We automate orders, bookings and admin, and run it every month.",
   contactPoint: {
     "@type": "ContactPoint",
     email: "contact@advisorly.uk",
@@ -123,7 +132,7 @@ export default async function RootLayout({
   return (
     <html
       lang={locale}
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${inter.variable} h-full antialiased`}
     >
       <head>
         <script
@@ -131,7 +140,7 @@ export default async function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
         />
       </head>
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col font-display">
         <NextIntlClientProvider>{children}</NextIntlClientProvider>
       </body>
     </html>
