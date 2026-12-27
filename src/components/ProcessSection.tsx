@@ -1,10 +1,9 @@
 import { useTranslations } from "next-intl";
-import { AssembleArt, ImproveArt, PlanArt, TalkArt } from "./illustrations";
 import { container, heading, sectionPadding } from "./styles";
 
 type Step = { time: string; title: string; text: string };
-const art = [TalkArt, PlanArt, AssembleArt, ImproveArt];
 
+/* A timeline: down the left on small screens, across the page on large ones */
 export function ProcessSection() {
   const t = useTranslations("process");
   const steps = t.raw("items") as Step[];
@@ -13,22 +12,20 @@ export function ProcessSection() {
       <div className={`${container} ${sectionPadding}`}>
         <h2 className={heading}>{t("title")}</h2>
         <p className="mt-4 text-[20px] leading-[1.5] text-soft">{t("text")}</p>
-        <ol className="mt-10 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:mt-14 xl:grid-cols-4">
-          {steps.map((s, i) => {
-            const Art = art[i];
-            return (
-              <li key={s.title}>
-                <div className="max-w-[420px]">
-                  <Art />
-                </div>
-                <h3 className="mt-6 border-t-[3px] border-blue pt-5 text-[26px] font-medium leading-[1.15] tracking-[-0.015em]">
-                  {i + 1}. {s.title}
-                </h3>
-                <p className="mt-1 text-[20px] font-semibold text-blue">{s.time}</p>
-                <p className="mt-3 text-[17px] leading-[1.55] text-soft">{s.text}</p>
-              </li>
-            );
-          })}
+        <ol className="mt-12 lg:mt-16 lg:grid lg:grid-cols-4">
+          {steps.map((s, i) => (
+            <li key={s.title} className="relative pb-12 pl-[72px] last:pb-0 lg:pb-0 lg:pl-0 lg:pr-8 lg:pt-[76px]">
+              {i < steps.length - 1 && (
+                <span aria-hidden className="absolute bottom-0 left-[22px] top-0 w-[3px] bg-blue lg:bottom-auto lg:left-0 lg:right-0 lg:top-[22px] lg:h-[3px] lg:w-auto" />
+              )}
+              <span aria-hidden className="absolute left-0 top-0 flex h-12 w-12 items-center justify-center rounded-full bg-blue text-[20px] font-semibold text-white">
+                {i + 1}
+              </span>
+              <h3 className="pt-2 text-[28px] font-medium leading-[1.15] tracking-[-0.015em] lg:pt-0 lg:text-[clamp(26px,2.3vw,34px)]">{s.title}</h3>
+              <p className="mt-2 text-[20px] font-semibold text-blue">{s.time}</p>
+              <p className="mt-3 max-w-[440px] text-[17px] leading-[1.55] text-soft">{s.text}</p>
+            </li>
+          ))}
         </ol>
       </div>
     </section>
