@@ -27,14 +27,14 @@ export function ExampleSection() {
   ];
 
   return (
-    <section id="example" className="bg-blue text-white">
+    <section id="example">
       <div className={`${container} ${sectionPadding}`}>
         <div className="flex flex-wrap items-end justify-between gap-x-16 gap-y-5">
           <h2 className={`${heading} max-w-[760px]`}>{t("title")}</h2>
-          <p className="max-w-[400px] text-[18px] leading-[1.55] text-[#dfe6fa]">{t("note")}</p>
+          <p className="max-w-[400px] text-[18px] leading-[1.55] text-soft">{t("note")}</p>
         </div>
 
-        <div className="mt-10 grid rounded-xl bg-white text-ink lg:mt-16 lg:grid-cols-3">
+        <div className="mt-10 grid rounded-xl border border-line lg:mt-16 lg:grid-cols-3">
           <Panel title={t("emailTitle")}>
             <div className="rounded-lg bg-mist p-[18px]">
               <div className="flex justify-between gap-3 text-[15px]">

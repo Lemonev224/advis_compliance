@@ -29,7 +29,7 @@ export function HeroArt() {
           setDone(false);
           assembly.current?.play();
         }}
-        className={`absolute bottom-0 right-0 flex h-11 w-11 items-center justify-center rounded-full text-soft transition-opacity duration-300 hover:text-blue lg:bottom-4 ${
+        className={`absolute bottom-0 right-0 flex h-11 w-11 items-center justify-center rounded-full text-white transition-opacity duration-300 hover:bg-white/15 lg:bottom-4 ${
           done ? "opacity-100" : "pointer-events-none opacity-0"
         }`}
       >

@@ -25,8 +25,10 @@ const BLUE = "#2f4ca8";
 const CYAN = "#26ced1";
 const INK = "#101830";
 const WHITE = "#ffffff";
-const PANEL = "#edf1f7";
-const PAPER = "#dbe4f8";
+// The hero is brand blue, so nothing loose may be blue: it would disappear
+const PANEL = WHITE;
+const INNER = "#e7ecf8";
+const PALE = "#b9c8f5";
 const IDLE = "#c7d0e4";
 const GREY = "#8f9bb8";
 
@@ -39,11 +41,11 @@ const END = 3.1;
 
 // Size (relative to one scrap), corner radius and colour of each kind of paper
 const LOOK: Record<Scrap, { w: number; h: number; r: number; color: string }> = {
-  paper: { w: 0.86, h: 1.08, r: 0.06, color: PAPER },
-  envelope: { w: 1, h: 0.72, r: 0.06, color: BLUE },
+  paper: { w: 0.86, h: 1.08, r: 0.06, color: WHITE },
+  envelope: { w: 1, h: 0.72, r: 0.06, color: CYAN },
   message: { w: 1, h: 0.7, r: 0.2, color: INK },
-  calendar: { w: 0.96, h: 0.92, r: 0.1, color: PAPER },
-  receipt: { w: 0.72, h: 1.02, r: 0.02, color: CYAN },
+  calendar: { w: 0.96, h: 0.92, r: 0.1, color: WHITE },
+  receipt: { w: 0.72, h: 1.02, r: 0.02, color: PALE },
 };
 
 const clamp = (t: number) => Math.max(0, Math.min(1, t));
@@ -99,7 +101,7 @@ function plan(width: number, height: number, names: PanelNames) {
 
   const rowH = (orders.h - head - margin * 1.2) / 3;
   for (let n = 0; n < 3; n++) {
-    add("paper", "row", n, { x: orders.x + margin, y: orders.y + head + n * rowH, w: orders.w - margin * 2, h: rowH - margin * 0.55 }, 8, WHITE);
+    add("paper", "row", n, { x: orders.x + margin, y: orders.y + head + n * rowH, w: orders.w - margin * 2, h: rowH - margin * 0.55 }, 8, INNER);
   }
 
   const cellW = (bookings.w - margin * 2) / 5;
@@ -122,10 +124,10 @@ function plan(width: number, height: number, names: PanelNames) {
 
   const px = phone.x + phone.w * 0.11;
   const pw = phone.w * 0.78;
-  ([[0, 0.2, 0.78, 0.12, WHITE], [0.22, 0.35, 0.78, 0.1, CYAN], [0, 0.48, 0.7, 0.15, WHITE]] as const).forEach(([x, y, w, h, color], n) =>
+  ([[0, 0.2, 0.78, 0.12, INNER], [0.22, 0.35, 0.78, 0.1, CYAN], [0, 0.48, 0.7, 0.15, INNER]] as const).forEach(([x, y, w, h, color], n) =>
     add("message", "bubble", n, { x: px + pw * x, y: phone.y + phone.h * y, w: pw * w, h: phone.h * h }, 12, color),
   );
-  add("paper", "person", 0, { x: px, y: phone.y + phone.h * 0.69, w: pw, h: phone.h * 0.11 }, 10, WHITE);
+  add("paper", "person", 0, { x: px, y: phone.y + phone.h * 0.69, w: pw, h: phone.h * 0.11 }, 10, INNER);
   add("envelope", "button", 0, { x: px, y: phone.y + phone.h * 0.835, w: pw, h: phone.h * 0.085 }, 8, BLUE);
 
   // The mess: one scrap per cell of a loose grid, so they never pile up
@@ -207,7 +209,7 @@ export function createAssembly(canvas: HTMLCanvasElement, names: PanelNames, onD
     } else {
       fill(p.x, p.y, p.w, p.h, 12, PANEL);
     }
-    if (p === bookings) cells.forEach((c) => fill(c.x, c.y, c.w, c.h, 5, WHITE));
+    if (p === bookings) cells.forEach((c) => fill(c.x, c.y, c.w, c.h, 5, INNER));
 
     const labelX = p.x + (p.phone ? p.w * 0.11 : margin);
     const labelY = p.y + (p.phone ? p.h * 0.115 : head * 0.52);
@@ -230,7 +232,7 @@ export function createAssembly(canvas: HTMLCanvasElement, names: PanelNames, onD
     const line = (x: number, y: number, w: number, color: string) => fill(x * s, y * s, w * s, s * 0.065, 9, color);
     if (kind === "paper") [0, 1, 2, 3].forEach((n) => line(-0.29, -0.3 + n * 0.2, n === 3 ? 0.34 : 0.58, BLUE));
     if (kind === "envelope") {
-      ctx.strokeStyle = WHITE;
+      ctx.strokeStyle = INK;
       ctx.lineWidth = s * 0.055;
       ctx.lineJoin = "round";
       ctx.beginPath();
@@ -288,7 +290,7 @@ export function createAssembly(canvas: HTMLCanvasElement, names: PanelNames, onD
     if (role === "bubble") {
       const lines = h > s * 0.62 ? 2 : 1;
       for (let n = 0; n < lines; n++) {
-        fill(-w * 0.38, (n - (lines - 1) / 2) * h * 0.32 - h * 0.07, w * (n ? 0.46 : 0.72), Math.max(3, h * 0.14), 9, color === WHITE ? "#6f7d9e" : INK);
+        fill(-w * 0.38, (n - (lines - 1) / 2) * h * 0.32 - h * 0.07, w * (n ? 0.46 : 0.72), Math.max(3, h * 0.14), 9, color === INNER ? "#6f7d9e" : INK);
       }
     }
     if (role === "button") fill(-w * 0.2, -h * 0.08, w * 0.4, h * 0.16, 9, WHITE);

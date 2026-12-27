@@ -7,7 +7,8 @@ export function ProcessSection() {
   const t = useTranslations("process");
   const steps = t.raw("items") as Step[];
   return (
-    <section id="process" className={`${container} ${sectionPadding}`}>
+    <section id="process" className="bg-mist">
+      <div className={`${container} ${sectionPadding}`}>
       <h2 className={`${heading} max-w-[1000px]`}>{t("title")}</h2>
       <ol className="mt-10 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:mt-16 xl:grid-cols-4">
         {steps.map((s) => (
@@ -18,6 +19,7 @@ export function ProcessSection() {
           </li>
         ))}
       </ol>
+      </div>
     </section>
   );
 }
