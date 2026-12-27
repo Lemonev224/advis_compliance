@@ -97,7 +97,8 @@
     "rule": "No es crea res fins que una persona resol el dubte. Les comandes sense dubtes passen directament."
   },
   "process": {
-    "title": "De la primera trucada a la primera versió, en setmanes",
+    "title": "El nostre procés",
+    "text": "De la primera trucada a la primera versió, en setmanes.",
     "items": [
       {
         "time": "1 hora",

@@ -1,7 +1,9 @@
 import { useTranslations } from "next-intl";
+import { AuditArt, BuildArt, ConnectArt, SupportArt } from "./illustrations";
 import { container, heading, sectionPadding } from "./styles";
 
 type Item = { title: string; text: string };
+const art = [AuditArt, ConnectArt, BuildArt, SupportArt];
 
 export function ServicesSection() {
   const t = useTranslations("services");
@@ -9,14 +11,20 @@ export function ServicesSection() {
   return (
     <section id="services" className="bg-mist">
       <div className={`${container} ${sectionPadding}`}>
-        <h2 className={`${heading} max-w-[900px]`}>{t("title")}</h2>
-        <ul className="mt-10 border-t border-line lg:mt-[60px]">
-          {items.map((it) => (
-            <li key={it.title} className="grid gap-x-12 gap-y-3 border-b border-line py-[34px] lg:grid-cols-2">
-              <h3 className="text-balance text-[clamp(27px,2.8vw,40px)] font-medium leading-[1.1] tracking-[-0.018em]">{it.title}</h3>
-              <p className="max-w-[600px] text-[18px] leading-[1.55] text-soft">{it.text}</p>
-            </li>
-          ))}
+        <h2 className={heading}>{t("title")}</h2>
+        <ul className="mt-10 grid gap-5 md:grid-cols-2 lg:mt-14 lg:gap-6">
+          {items.map((it, i) => {
+            const Art = art[i];
+            return (
+              <li key={it.title} className="flex flex-col rounded-xl bg-white p-6 sm:p-9">
+                <div className="mx-auto w-full max-w-[440px]">
+                  <Art />
+                </div>
+                <h3 className="mt-8 text-balance text-[26px] font-medium leading-[1.12] tracking-[-0.015em] lg:text-[32px]">{it.title}</h3>
+                <p className="mt-3 max-w-[520px] text-[18px] leading-[1.55] text-soft">{it.text}</p>
+              </li>
+            );
+          })}
         </ul>
       </div>
     </section>

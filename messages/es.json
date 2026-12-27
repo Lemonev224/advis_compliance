@@ -97,7 +97,8 @@
     "rule": "No se crea nada hasta que una persona resuelve la duda. Los pedidos sin dudas pasan directamente."
   },
   "process": {
-    "title": "De la primera llamada a la primera versión, en semanas",
+    "title": "Nuestro proceso",
+    "text": "De la primera llamada a la primera versión, en semanas.",
     "items": [
       {
         "time": "1 hora",

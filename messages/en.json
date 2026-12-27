@@ -97,7 +97,8 @@
     "rule": "Nothing is created until a person has cleared the question. Orders with nothing to query go straight through."
   },
   "process": {
-    "title": "From first call to first version in weeks",
+    "title": "Our process",
+    "text": "From first call to first version in weeks.",
     "items": [
       {
         "time": "1 hour",
