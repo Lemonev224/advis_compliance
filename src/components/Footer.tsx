@@ -5,17 +5,17 @@ import { container } from "./styles";
 
 export function Footer() {
   const t = useTranslations("footer");
-  const link = "py-3 transition-colors hover:text-cyan";
+  const link = "py-3 transition-colors hover:text-blue";
   return (
-    <footer className="flex min-h-[260px] items-center bg-night text-white">
+    <footer className="flex min-h-[260px] items-center border-t border-line">
       <div className={`${container} flex flex-wrap items-center justify-between gap-x-12 gap-y-7 py-12`}>
-        <Image src="/advisorly-light.png" alt="Advisorly" width={151} height={56} />
+        <Image src="/advisorly-dark.png" alt="Advisorly" width={151} height={56} />
         <div className="flex flex-wrap gap-x-8 text-[16px]">
           <a href="mailto:contact@advisorly.uk" className={link}>contact@advisorly.uk</a>
           <Link href="/terms" className={link}>{t("terms")}</Link>
           <Link href="/privacy" className={link}>{t("privacy")}</Link>
         </div>
-        <p className="text-[16px] leading-[1.6] text-night-soft">
+        <p className="text-[16px] leading-[1.6] text-soft">
           {t("location")}
           <br />© {new Date().getFullYear()} Advisorly. {t("rights")}
         </p>

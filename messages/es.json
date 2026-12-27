@@ -24,9 +24,15 @@
     "closeMenu": "Cerrar menú"
   },
   "hero": {
-    "lineOne": "El trabajo entra revuelto.",
-    "lineTwo": "Sale ordenado.",
-    "text": "Advisorly es una consultoría de tecnología y automatización en Andorra y Barcelona. Desenredamos cómo se mueven los pedidos, presupuestos, reservas y papeleo en vuestro negocio y construimos el software que los mantiene en orden.",
+    "title": "Tecnología que encaja con vuestra forma de trabajar.",
+    "text": "Somos una consultoría de tecnología en Andorra y Barcelona. Encontramos lo que frena vuestro negocio y conectamos, automatizamos o construimos lo que haga falta para arreglarlo.",
+    "replay": "Volver a ver la animación",
+    "panels": {
+      "orders": "Seguimiento de pedidos",
+      "bookings": "Reservas",
+      "dashboard": "Panel",
+      "portal": "Portal de clientes"
+    },
     "cta": "Reserva una auditoría gratuita"
   },
   "goals": {
@@ -47,7 +53,7 @@
     ]
   },
   "services": {
-    "title": "Empezamos por cómo trabajáis, no por un producto que vender.",
+    "title": "Cuatro formas de ayudaros.",
     "items": [
       {
         "title": "Auditoría y asesoramiento",

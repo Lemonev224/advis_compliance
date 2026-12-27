@@ -5,7 +5,7 @@ import { heading } from "./styles";
 export function AboutSection() {
   const t = useTranslations("about");
   return (
-    <section id="about" className="grid bg-cyan lg:grid-cols-2">
+    <section id="about" className="grid bg-mist lg:grid-cols-2">
       {/* The photo is greyed and laid over brand blue, so it reads as one colour */}
       <div className="relative isolate min-h-[300px] bg-blue lg:min-h-[580px]">
         <Image
@@ -18,7 +18,7 @@ export function AboutSection() {
       </div>
       <div className="flex flex-col justify-center gap-[26px] px-5 py-14 sm:px-10 lg:px-[72px] lg:py-[88px]">
         <h2 className={heading}>{t("title")}</h2>
-        <p className="max-w-[540px] text-[20px] leading-[1.5]">{t("text")}</p>
+        <p className="max-w-[540px] text-[20px] leading-[1.5] text-soft">{t("text")}</p>
       </div>
     </section>
   );

@@ -9,13 +9,6 @@
   --color-soft: #465069;
   --color-mist: #edf1f7;
   --color-line: #b9c3d6;
-
-  /* The dark example section */
-  --color-night: #0c1226;
-  --color-night-panel: #121a33;
-  --color-night-raised: #1a2445;
-  --color-night-line: #2c3757;
-  --color-night-soft: #b4bfd8;
 }
 
 @theme inline {
