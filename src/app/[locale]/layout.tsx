@@ -1,6 +1,4 @@
 import type { Metadata } from "next";
-import { GeistSans } from "geist/font/sans";
-import { GeistMono } from "geist/font/mono";
 import localFont from "next/font/local";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
@@ -8,17 +6,14 @@ import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import "@/app/globals.css";
 
-const geistSans = GeistSans;
-const geistMono = GeistMono;
-
-// Inter (variable, 100–900), self-hosted so builds never depend on Google Fonts.
+// Inter Tight (variable, 100–900), self-hosted so builds never depend on Google Fonts.
 // The Latin file covers Catalan and Spanish accents, ç, ñ and the l·l middle dot.
-const inter = localFont({
-  src: "../../fonts/inter-latin-wght-normal.woff2",
+const interTight = localFont({
+  src: "../../fonts/inter-tight-latin-wght-normal.woff2",
   weight: "100 900",
   style: "normal",
   display: "swap",
-  variable: "--font-inter",
+  variable: "--font-inter-tight",
 });
 
 const BASE_URL = "https://www.advisorly.tech";
@@ -132,7 +127,7 @@ export default async function RootLayout({
   return (
     <html
       lang={locale}
-      className={`${geistSans.variable} ${geistMono.variable} ${inter.variable} h-full antialiased`}
+      className={`${interTight.variable} h-full antialiased`}
     >
       <head>
         <script
@@ -140,7 +135,7 @@ export default async function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
         />
       </head>
-      <body className="min-h-full flex flex-col font-display">
+      <body className="min-h-full flex flex-col font-sans">
         <NextIntlClientProvider>{children}</NextIntlClientProvider>
       </body>
     </html>

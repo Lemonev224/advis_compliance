@@ -1,14 +1,13 @@
 "use client";
 
 import { useState } from "react";
-import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
-import { ArrowUpRight, Check, ChevronDown } from "lucide-react";
-import { Container, Reveal } from "./ui";
+import { ChevronDown } from "lucide-react";
+import { container } from "./styles";
 
 const field =
-  "w-full rounded-xl border border-white/12 bg-white/[0.04] px-4 py-3.5 text-[15px] font-medium text-white placeholder:text-white/30 outline-none transition-colors focus:border-white/50 focus:bg-white/[0.07]";
-const label = "mb-2 block text-[13px] font-semibold text-white/65";
+  "w-full min-h-[52px] rounded-md border border-[#8793ab] bg-white px-4 py-3 text-[17px] text-ink placeholder:text-[#6b7690] outline-none transition-colors focus:border-blue focus:ring-2 focus:ring-blue/25";
+const label = "mb-2 block text-[15px] font-medium text-ink";
 
 const emptyForm = {
   name: "",
@@ -25,7 +24,6 @@ type SelectKey = "size" | "problem" | "location";
 
 export function ContactSection() {
   const t = useTranslations("contact");
-  const points = t.raw("points") as string[];
   const selects: [SelectKey, string, string[]][] = [
     ["size", t("form.size"), t.raw("form.sizeOptions") as string[]],
     ["problem", t("form.problem"), t.raw("form.problemOptions") as string[]],
@@ -70,134 +68,78 @@ export function ContactSection() {
     }
   }
 
+  const text = (key: "name" | "email" | "company" | "phone", type: string, autoComplete: string, required = false) => (
+    <div>
+      <label className={label} htmlFor={key}>{t(`form.${key}`)}</label>
+      <input
+        id={key}
+        type={type}
+        required={required}
+        autoComplete={autoComplete}
+        value={form[key]}
+        onChange={(e) => set(key)(e.target.value)}
+        className={field}
+        placeholder={t(`form.${key}Placeholder`)}
+      />
+    </div>
+  );
+
   return (
-    <section id="contact" className="relative bg-white px-3 pb-3 pt-8 sm:px-5 sm:pb-5 lg:pt-12">
-      <div className="relative isolate overflow-hidden rounded-[28px] bg-navy py-20 lg:py-28">
-        {/* Glow and fine rays, like light spilling from the centre */}
-        <div
-          aria-hidden
-          className="absolute inset-0 -z-10"
-          style={{
-            background:
-              "radial-gradient(ellipse 60% 45% at 50% 0%, rgba(38,206,209,0.16), transparent 70%), radial-gradient(ellipse 50% 40% at 50% 100%, rgba(50,79,171,0.35), transparent 70%)",
-          }}
-        />
-        <svg aria-hidden viewBox="0 0 1200 600" preserveAspectRatio="none" className="absolute inset-0 -z-10 h-full w-full opacity-60">
-          {Array.from({ length: 36 }, (_, i) => {
-            const a = (Math.PI * (i + 0.5)) / 36;
-            return (
-              <line
-                key={i}
-                x1="600"
-                y1="640"
-                x2={Math.round(600 - Math.cos(a) * 900)}
-                y2={Math.round(640 - Math.sin(a) * 900)}
-                stroke="white"
-                strokeOpacity={0.035}
-              />
-            );
-          })}
-        </svg>
-
-      <Container>
-        <div className="mx-auto max-w-[720px] text-center">
-          <Reveal>
-            <h2 className="text-balance text-[32px] sm:text-[42px] lg:text-[52px] leading-[1.06] font-semibold tracking-[-0.035em] text-white">
-              {t("headline")}
-            </h2>
-          </Reveal>
-          <Reveal delay={0.05}>
-            <p className="mx-auto mt-6 max-w-[520px] text-[17px] leading-[1.65] font-medium text-white/65">{t("subtext")}</p>
-          </Reveal>
-          <Reveal delay={0.08}>
-            <ul className="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2">
-              {points.map((p) => (
-                <li key={p} className="flex items-center gap-2 text-[14px] font-semibold text-white/70">
-                  <Check className="h-4 w-4 text-cyan" strokeWidth={2.5} />
-                  {p}
-                </li>
-              ))}
-            </ul>
-          </Reveal>
+    <section id="contact" className={`${container} py-20 lg:py-[140px]`}>
+      <h2 className="max-w-[1180px] text-balance text-[clamp(42px,7.2vw,104px)] font-medium leading-[0.98] tracking-[-0.022em]">
+        {t("title")}
+      </h2>
+      <div className="mt-10 grid gap-10 lg:mt-16 lg:grid-cols-[1fr_1.6fr] lg:gap-20">
+        <div className="text-[20px] leading-[1.5] text-soft">
+          <p className="max-w-[420px]">{t("text")}</p>
+          <a href="mailto:contact@advisorly.uk" className="mt-5 inline-block font-semibold text-blue underline decoration-blue/30 underline-offset-4 hover:decoration-blue">
+            contact@advisorly.uk
+          </a>
         </div>
 
-        <div className="mx-auto mt-12 max-w-[680px] lg:mt-14">
-          <Reveal delay={0.1}>
-            <form
-              onSubmit={handleSubmit}
-              className="rounded-2xl border border-white/10 bg-white/[0.04] p-6 backdrop-blur-sm sm:p-9"
-            >
-              <div className="grid gap-4 sm:grid-cols-2">
-                <div>
-                  <label className={label} htmlFor="name">{t("form.name")}</label>
-                  <input id="name" required autoComplete="name" value={form.name} onChange={(e) => set("name")(e.target.value)} className={field} placeholder={t("form.namePlaceholder")} />
-                </div>
-                <div>
-                  <label className={label} htmlFor="email">{t("form.email")}</label>
-                  <input id="email" type="email" required autoComplete="email" value={form.email} onChange={(e) => set("email")(e.target.value)} className={field} placeholder={t("form.emailPlaceholder")} />
-                </div>
-              </div>
-
-              <div className="mt-4 grid gap-4 sm:grid-cols-2">
-                <div>
-                  <label className={label} htmlFor="company">{t("form.company")}</label>
-                  <input id="company" autoComplete="organization" value={form.company} onChange={(e) => set("company")(e.target.value)} className={field} placeholder={t("form.companyPlaceholder")} />
-                </div>
-                <div>
-                  <label className={label} htmlFor="phone">{t("form.phone")}</label>
-                  <input id="phone" type="tel" autoComplete="tel" value={form.phone} onChange={(e) => set("phone")(e.target.value)} className={field} placeholder={t("form.phonePlaceholder")} />
+        <form onSubmit={handleSubmit}>
+          <div className="grid gap-5 sm:grid-cols-2">
+            {text("name", "text", "name", true)}
+            {text("email", "email", "email", true)}
+            {text("company", "text", "organization")}
+            {text("phone", "tel", "tel")}
+            {selects.map(([key, name, options], i) => (
+              <div key={key} className={i === selects.length - 1 ? "sm:col-span-2" : ""}>
+                <label className={label} htmlFor={key}>{name}</label>
+                <div className="relative">
+                  <select
+                    id={key}
+                    required
+                    value={form[key]}
+                    onChange={(e) => set(key)(e.target.value)}
+                    className={`${field} appearance-none pr-11 ${form[key] ? "" : "text-[#6b7690]"}`}
+                  >
+                    <option value="" disabled>{t("form.select")}</option>
+                    {options.map((o) => (
+                      <option key={o} value={o}>{o}</option>
+                    ))}
+                  </select>
+                  <ChevronDown aria-hidden className="pointer-events-none absolute right-4 top-1/2 h-5 w-5 -translate-y-1/2 text-soft" />
                 </div>
               </div>
-
-              <div className="mt-4 grid gap-4 sm:grid-cols-2">
-                {selects.map(([key, text, options], i) => (
-                  <div key={key} className={i === selects.length - 1 && selects.length % 2 === 1 ? "sm:col-span-2" : ""}>
-                    <label className={label} htmlFor={key}>{text}</label>
-                    <div className="relative">
-                      <select
-                        id={key}
-                        required
-                        value={form[key]}
-                        onChange={(e) => set(key)(e.target.value)}
-                        className={`${field} appearance-none pr-10 ${form[key] ? "" : "text-white/40"}`}
-                      >
-                        <option value="" disabled className="text-ink">{t("form.select")}</option>
-                        {options.map((o) => (
-                          <option key={o} value={o} className="text-ink">{o}</option>
-                        ))}
-                      </select>
-                      <ChevronDown className="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-white/50" />
-                    </div>
-                  </div>
-                ))}
-              </div>
-
-              <div className="mt-4">
-                <label className={label} htmlFor="message">{t("form.message")}</label>
-                <textarea id="message" rows={3} value={form.message} onChange={(e) => set("message")(e.target.value)} className={`${field} resize-none`} placeholder={t("form.messagePlaceholder")} />
-              </div>
-              <input type="checkbox" name="botcheck" className="hidden" style={{ display: "none" }} />
-
-              <motion.button
-                type="submit"
-                disabled={status === "loading"}
-                whileTap={{ scale: 0.98 }}
-                className="group mt-7 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-white px-6 py-4 text-[15.5px] font-semibold text-navy transition-colors hover:bg-white/90 disabled:opacity-60"
-              >
-                {status === "loading" ? t("form.submitting") : t("form.submit")}
-                {status !== "loading" && (
-                  <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" strokeWidth={2.25} />
-                )}
-              </motion.button>
-
-              <div aria-live="polite">
-                {status === "success" && <p className="mt-4 text-[14.5px] font-semibold text-white">{t("form.success")}</p>}
-                {status === "error" && <p className="mt-4 text-[14.5px] font-semibold text-[#FF8A8A]">{errorMsg}</p>}
-              </div>
-            </form>
-          </Reveal>
-        </div>
-      </Container>
+            ))}
+            <div className="sm:col-span-2">
+              <label className={label} htmlFor="message">{t("form.message")}</label>
+              <textarea id="message" rows={4} value={form.message} onChange={(e) => set("message")(e.target.value)} className={field} placeholder={t("form.messagePlaceholder")} />
+            </div>
+          </div>
+          <button
+            type="submit"
+            disabled={status === "loading"}
+            className="mt-7 min-h-[62px] w-full rounded-md bg-blue px-[34px] text-[19px] font-semibold text-white transition-colors hover:bg-ink disabled:opacity-60 sm:w-auto"
+          >
+            {status === "loading" ? t("form.submitting") : t("form.submit")}
+          </button>
+          <div aria-live="polite" className="text-[17px] font-medium">
+            {status === "success" && <p className="mt-5 text-[#13714b]">{t("form.success")}</p>}
+            {status === "error" && <p className="mt-5 text-[#b3261e]">{errorMsg}</p>}
+          </div>
+        </form>
       </div>
     </section>
   );

@@ -1,46 +1,25 @@
-"use client";
-
 import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { Check } from "lucide-react";
-import { Container, Reveal } from "./ui";
+import { heading } from "./styles";
 
-/* One wide story card: the photo fills the left half, the story the right. */
 export function AboutSection() {
   const t = useTranslations("about");
-  const markers = t.raw("markers") as string[];
-
   return (
-    <section id="company" className="relative bg-paper py-24 lg:py-32">
-      <Container>
-        <Reveal>
-          <div className="grid overflow-hidden rounded-[24px] border border-ink/8 bg-white lg:grid-cols-2">
-            <div className="relative min-h-[280px] lg:min-h-[520px]">
-              <Image
-                src="/andorra.png"
-                alt={t("imageAlt")}
-                fill
-                className="object-cover"
-                sizes="(min-width: 1024px) 50vw, 100vw"
-              />
-            </div>
-            <div className="flex flex-col justify-center p-8 sm:p-12 lg:p-16">
-              <h2 className="text-balance text-[28px] sm:text-[34px] lg:text-[40px] leading-[1.1] font-semibold tracking-[-0.03em] text-ink">
-                {t("headline")}
-              </h2>
-              <p className="mt-6 text-[16.5px] leading-[1.7] font-medium text-ink/65">{t("subtext")}</p>
-              <ul className="mt-10 grid gap-3">
-                {markers.map((m) => (
-                  <li key={m} className="flex items-center gap-3 text-[15px] font-semibold text-ink/75">
-                    <Check className="h-4 w-4 shrink-0 text-teal" strokeWidth={2.5} />
-                    {m}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </Reveal>
-      </Container>
+    <section id="about" className="grid bg-cyan lg:grid-cols-2">
+      {/* The photo is greyed and laid over brand blue, so it reads as one colour */}
+      <div className="relative isolate min-h-[300px] bg-blue lg:min-h-[580px]">
+        <Image
+          src="/andorra2.jpeg"
+          alt={t("imageAlt")}
+          fill
+          sizes="(min-width: 1024px) 50vw, 100vw"
+          className="object-cover opacity-80 mix-blend-screen contrast-110 grayscale"
+        />
+      </div>
+      <div className="flex flex-col justify-center gap-[26px] px-5 py-14 sm:px-10 lg:px-[72px] lg:py-[88px]">
+        <h2 className={heading}>{t("title")}</h2>
+        <p className="max-w-[540px] text-[20px] leading-[1.5]">{t("text")}</p>
+      </div>
     </section>
   );
 }

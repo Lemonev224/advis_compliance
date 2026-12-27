@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Advisorly: automatización de procesos y software a medida para empresas en crecimiento",
+    "title": "Advisorly: consultoría de tecnología y automatización en Andorra y Barcelona",
     "description": "Automatizamos los pedidos, presupuestos, reservas y papeleo que frenan a las empresas, y desarrollamos software a medida cuando las herramientas estándar no encajan. Cerca de Barcelona y en Andorra. Auditoría de procesos gratuita.",
     "keywords": [
       "automatización de procesos",
@@ -15,442 +15,114 @@
   },
   "nav": {
     "services": "Servicios",
-    "howItWorks": "Proceso",
-    "faq": "Preguntas",
+    "example": "Ejemplo",
+    "process": "Proceso",
+    "about": "Quiénes somos",
     "bookCall": "Reserva una auditoría gratuita",
     "language": "Cambiar idioma",
     "openMenu": "Abrir menú",
-    "closeMenu": "Cerrar menú",
-    "work": "Ejemplos",
-    "sectors": "A quién ayudamos"
+    "closeMenu": "Cerrar menú"
   },
   "hero": {
-    "headlineLead": "Mejores procesos.",
-    "headlineHighlight": "Pensados para vuestro negocio.",
-    "subtext": "Automatizamos los pedidos, presupuestos, reservas y papeleo que frenan vuestro negocio, y desarrollamos software a medida cuando las herramientas estándar no encajan. Todo sobre las herramientas que ya usáis.",
-    "ctaPrimary": "Reserva una auditoría gratuita",
-    "ctaSecondary": "Cómo trabajamos",
-    "dashboard": {
-      "url": "app.advisorly.tech",
-      "workspace": "Empresa",
-      "nav": [
-        "Resumen",
-        "Pedidos",
-        "Reservas",
-        "Documentos",
-        "Ajustes"
-      ],
-      "title": "Resumen",
-      "subtitle": "Actualizado hace 2 minutos",
-      "search": "Buscar",
-      "range": "Últimos 30 días",
-      "chartTitle": "Solicitudes procesadas",
-      "chartLegend": "Diario",
-      "channelsTitle": "Por origen",
-      "activityTitle": "Actividad reciente",
-      "viewAll": "Ver todo",
-      "stats": [
-        {
-          "label": "Pedidos introducidos automáticamente",
-          "value": "342",
-          "delta": "+9%"
-        },
-        {
-          "label": "Reservas confirmadas",
-          "value": "128",
-          "delta": "+21"
-        },
-        {
-          "label": "Gestionado automáticamente",
-          "value": "94%",
-          "delta": "+3 pts"
-        },
-        {
-          "label": "Horas ahorradas",
-          "value": "74 h",
-          "delta": "+11 h"
-        }
-      ],
-      "channels": [
-        {
-          "label": "Correo",
-          "value": 46
-        },
-        {
-          "label": "WhatsApp",
-          "value": 31
-        },
-        {
-          "label": "Teléfono",
-          "value": 13
-        },
-        {
-          "label": "Formulario web",
-          "value": 10
-        }
-      ],
-      "rows": [
-        {
-          "item": "Pedido de compra PO-4821",
-          "party": "Grup Serra",
-          "route": "Correo → ERP",
-          "time": "09:42",
-          "status": "Sincronizado",
-          "tone": "ok"
-        },
-        {
-          "item": "Solicitud de presupuesto",
-          "party": "Vidal & Associats",
-          "route": "Formulario web → Borrador",
-          "time": "09:38",
-          "status": "Borrador listo",
-          "tone": "info"
-        },
-        {
-          "item": "Reserva, sábado 11:00",
-          "party": "Cliente",
-          "route": "WhatsApp → Calendario",
-          "time": "09:31",
-          "status": "Confirmada",
-          "tone": "ok"
-        },
-        {
-          "item": "Factura INV-2207",
-          "party": "Mas Ribes S.L.",
-          "route": "PDF → Contabilidad",
-          "time": "09:24",
-          "status": "Revisar",
-          "tone": "warn"
-        },
-        {
-          "item": "Pedido semanal a proveedor",
-          "party": "Proveedor",
-          "route": "Correo → Proveedor",
-          "time": "09:15",
-          "status": "Enviado",
-          "tone": "ok"
-        }
-      ]
-    },
-    "label": "Consultoría de tecnología y automatización · Andorra · Barcelona",
-    "facts": [
-      "Auditoría de procesos gratuita",
-      "Soluciones a medida cuando las necesitéis",
-      "En castellano e inglés"
-    ],
-    "flow": {
-      "inputsLabel": "Entra",
-      "outputsLabel": "Sale",
-      "inputs": [
-        {
-          "title": "Correo",
-          "text": "Pedido de compra adjunto (PDF)"
-        },
-        {
-          "title": "WhatsApp",
-          "text": "¿Puedo reservar para el sábado?"
-        },
-        {
-          "title": "Formulario web",
-          "text": "Solicitud de presupuesto, 3 artículos"
-        },
-        {
-          "title": "Teléfono",
-          "text": "Un cliente pregunta por el pedido #4821"
-        }
-      ],
-      "hub": {
-        "title": "Advisorly",
-        "text": "Lee, revisa, reparte"
-      },
-      "outputs": [
-        {
-          "title": "ERP",
-          "text": "Pedido #4821 creado"
-        },
-        {
-          "title": "Calendario",
-          "text": "Reserva confirmada"
-        },
-        {
-          "title": "Presupuestos",
-          "text": "Borrador Q-318 listo para revisar"
-        },
-        {
-          "title": "Panel",
-          "text": "Cifras de hoy actualizadas"
-        }
-      ]
-    },
-    "dashboardNote": "Panel de ejemplo. Todos los nombres y cifras son ilustrativos."
-  },
-  "problem": {
-    "titleLead": "Los negocios funcionan con mensajes y papeleo.",
-    "titleHighlight": "Y los dos lo frenan todo.",
-    "subtext": "Pedidos, presupuestos, reservas y documentos llegan por correo, WhatsApp, teléfono y papel. Alguien los vuelve a teclear, los persigue y corrige los errores. Es tiempo que no vuelve.",
-    "items": [
-      {
-        "title": "Pedidos tecleados a mano",
-        "text": "Los pedidos de clientes y a proveedores llegan en PDF, correo y llamadas, y alguien vuelve a escribir cada línea."
-      },
-      {
-        "title": "Solicitudes esperando",
-        "text": "Las peticiones de presupuesto pasan días en la bandeja. Los mensajes de clientes a las once de la noche se quedan sin respuesta."
-      },
-      {
-        "title": "Nadie sabe en qué punto está",
-        "text": "Dónde está un pedido, qué está reservado, qué va con retraso: vive en una pizarra o en la cabeza de una persona."
-      },
-      {
-        "title": "Documentos por todas partes",
-        "text": "Facturas, albaranes y certificados repartidos entre carpetas y correos."
-      }
-    ],
-    "exampleLabel": "Por ejemplo",
-    "exampleValue": "10 horas a la semana",
-    "exampleText": "Un equipo que dedica 3 minutos a volver a teclear cada uno de 40 pedidos al día pierde unas 10 horas a la semana en introducir datos.",
-    "handledTag": "Lo gestiona Advisorly",
-    "finalTitle": "El trabajo en el que sois buenos de verdad",
-    "finalText": "Vuestros clientes, vuestro producto, vuestro equipo.",
-    "finalTag": "Vuelve a ser vuestro"
-  },
-  "services": {
-    "titleLead": "Software que se adapta",
-    "titleHighlight": "a cómo funciona vuestro negocio.",
-    "subtext": "Empezamos por las herramientas que ya tenéis y las conectamos. Cuando nada estándar encaja, desarrollamos una solución a medida alrededor de cómo trabajáis.",
-    "items": [
-      {
-        "title": "Soluciones a medida",
-        "text": "Cuando las herramientas estándar no encajan, construimos software alrededor de vuestro proceso: seguimiento de pedidos, checklists, aprobaciones, portales de clientes y herramientas internas que el equipo usa de verdad."
-      },
-      {
-        "title": "Presupuestos y pedidos",
-        "text": "Solicitudes y pedidos leídos automáticamente, borradores de presupuesto en horas y pedidos limpios directos a vuestro sistema."
-      },
-      {
-        "title": "Mensajes de clientes y reservas",
-        "text": "Un asistente que responde en WhatsApp, Instagram y la web, gestiona reservas y citas, y envía recordatorios, de día y de noche."
-      },
-      {
-        "title": "Paneles",
-        "text": "Pedidos, reservas, trabajos con retraso y facturas pendientes en una sola pantalla, actualizados cada día."
-      }
-    ],
-    "visual": {
-      "appTitle": "Pedido de cliente #1042",
-      "appSub": "Grup Serra · 24 artículos",
-      "steps": [
-        "Recibido",
-        "Preparado",
-        "Revisado",
-        "Entregado"
-      ],
-      "appButton": "Marcar paso hecho",
-      "appProgress": "2 de 4 pasos hechos",
-      "orderFile": "PO-4821.pdf",
-      "orderFrom": "De Grup Serra",
-      "orderLabel": "Pedido #4821",
-      "qty": "Unidades",
-      "delivery": "Entrega",
-      "deliveryVal": "12 dic",
-      "orderStatus": "Creado en vuestro ERP",
-      "cert": "Certificado de material 3.1",
-      "certSub": "Chapa de acero · Lote 7741",
-      "certStatus": "Revisado y archivado",
-      "cae": "Seguro de la contrata",
-      "caeStatus": "Caduca en 14 días",
-      "dashTitle": "Pedidos esta semana",
-      "onTime": "A tiempo",
-      "late": "Con retraso",
-      "days": [
-        "lu",
-        "ma",
-        "mi",
-        "ju",
-        "vi",
-        "sá",
-        "do"
-      ],
-      "chatIn": "Hola, ¿tenéis algo libre el sábado?",
-      "chatOut": "Sí, a las 11:00 o a las 17:30. ¿Qué os va mejor?",
-      "chatStatus": "Cita reservada"
-    },
+    "lineOne": "El trabajo entra revuelto.",
+    "lineTwo": "Sale ordenado.",
+    "text": "Advisorly es una consultoría de tecnología y automatización en Andorra y Barcelona. Desenredamos cómo se mueven los pedidos, presupuestos, reservas y papeleo en vuestro negocio y construimos el software que los mantiene en orden.",
     "cta": "Reserva una auditoría gratuita"
   },
-  "work": {
-    "titleLead": "Lo que construimos,",
-    "titleHighlight": "con datos de ejemplo.",
-    "subtext": "Cómo los pedidos, presupuestos y reservas pasan de donde llegan a los sistemas que ya usáis. Los nombres y cifras son inventados.",
-    "figure": "Fig.",
-    "captions": {
-      "flow": "De cualquier origen a vuestros sistemas"
-    }
-  },
-  "why": {
-    "titleLead": "Por qué trabajar",
-    "titleHighlight": "con Advisorly.",
-    "subtext": "Advisorly está dirigida por sus fundadores. Trabajáis directamente con quienes diseñan y construyen vuestro software, desde la primera llamada hasta cada mejora.",
-    "note": "Construimos y mantenemos el software. Para cuestiones legales, fiscales o contables, seguid con vuestra gestoría o asesor.",
-    "compare": {
-      "us": "Advisorly",
-      "them": "Proyecto informático típico",
-      "rows": [
-        {
-          "label": "Quién lo construye",
-          "us": "Los fundadores con quienes habláis",
-          "them": "Un equipo que no conocéis"
-        },
-        {
-          "label": "Encaje",
-          "us": "Hecho alrededor de vuestro proceso",
-          "them": "Os adaptáis al software"
-        },
-        {
-          "label": "Vuestros sistemas",
-          "us": "Se mantienen y se conectan",
-          "them": "A menudo se sustituyen"
-        },
-        {
-          "label": "Primera versión",
-          "us": "Dos o tres semanas",
-          "them": "Meses"
-        },
-        {
-          "label": "Tras el lanzamiento",
-          "us": "Mejorado cada mes",
-          "them": "Tiques de soporte"
-        },
-        {
-          "label": "Precio",
-          "us": "Cerrado antes de empezar",
-          "them": "Facturado por horas"
-        }
-      ]
-    }
-  },
-  "howItWorks": {
-    "titleLead": "De un proceso caótico",
-    "titleHighlight": "a software que lo hace funcionar.",
-    "subtext": "Cuatro pasos. Vosotros seguís con vuestro negocio mientras construimos.",
-    "steps": [
-      {
-        "title": "Auditoría",
-        "text": "Pasamos una hora con vosotros para ver cómo se mueven hoy los pedidos, presupuestos, reservas y el trabajo de oficina."
-      },
-      {
-        "title": "Plan",
-        "text": "Recibís un plan de una página: qué proceso arreglar primero, qué ahorra y qué cuesta."
-      },
-      {
-        "title": "Desarrollo",
-        "text": "Construimos el software sobre vuestros sistemas actuales. La primera versión suele funcionar en dos o tres semanas."
-      },
-      {
-        "title": "Funcionamiento y mejora",
-        "text": "Lo supervisamos, lo corregimos y lo mejoramos cada mes, con un breve informe con las cifras."
-      }
-    ],
-    "visual": {
-      "auditTitle": "Auditoría de procesos gratuita",
-      "auditTime": "Martes 10:00 · 1 hora",
-      "auditStatus": "Confirmada",
-      "planTitle": "Vuestro plan de una página",
-      "planItems": [
-        "Pedidos a vuestro sistema",
-        "Borradores de presupuesto automáticos",
-        "Panel semanal"
-      ],
-      "buildLabel": "Conectado",
-      "runTitle": "Informe mensual",
-      "runMonth": "Este mes",
-      "runLabel": "Horas ahorradas"
-    }
-  },
-  "tools": {
-    "titleLead": "Funciona con",
-    "titleHighlight": "las herramientas que ya usáis.",
-    "subtext": "Conectamos lo que tenéis en lugar de pediros que cambiéis. Si algo hay que sustituirlo, os decimos antes por qué y cuánto cuesta.",
-    "flow": {
-      "customers": "Vuestros clientes",
-      "customersNote": "WhatsApp, correo, llamadas",
-      "app": "Advisorly",
-      "appNote": "Recoge, revisa, ordena",
-      "systems": "Vuestros sistemas",
-      "systemsNote": "ERP, hojas de cálculo, contabilidad"
-    },
+  "goals": {
+    "title": "¿Queréis…",
     "items": [
       {
-        "title": "Correo, WhatsApp y PDF",
-        "text": "Pedidos, presupuestos y reservas leídos donde ya llegan."
+        "title": "dejar de teclear pedidos dos veces?",
+        "text": "Los pedidos, las solicitudes de presupuesto y las facturas pasan del correo a vuestro sistema sin que nadie los vuelva a escribir."
       },
       {
-        "title": "Vuestro ERP o sistema de reservas",
-        "text": "Datos limpios, sin volver a teclear. Vuestros sistemas se quedan donde están."
+        "title": "responder antes a los clientes?",
+        "text": "Los mensajes de WhatsApp, Instagram y la web reciben respuesta a cualquier hora. Las reservas van directas a vuestro calendario."
       },
       {
-        "title": "Vuestro equipo",
-        "text": "Pantallas sencillas en tableta o móvil en lugar de papel y pizarras."
+        "title": "ver en qué punto está todo?",
+        "text": "Pedidos, reservas, trabajos con retraso y facturas pendientes en una sola pantalla, sin tener que ir preguntando."
       }
     ]
   },
-  "faq": {
-    "titleLead": "Preguntas,",
-    "titleHighlight": "respuestas.",
+  "services": {
+    "title": "Empezamos por cómo trabajáis, no por un producto que vender.",
     "items": [
       {
-        "q": "¿Qué pasa en la auditoría gratuita?",
-        "a": "Pasamos una hora con vosotros viendo cómo se mueven hoy los pedidos, presupuestos, reservas y el trabajo de oficina. Recibís un plan de una página con qué arreglar primero, qué ahorra y qué cuesta. Sin compromiso."
+        "title": "Auditoría y asesoramiento",
+        "text": "Analizamos cómo se mueve hoy el trabajo y os decimos qué arreglar primero. Si algo no hace falta arreglarlo, también os lo decimos."
       },
       {
-        "q": "¿Trabajáis con mi tipo de negocio?",
-        "a": "Probablemente. La industria y la hostelería son donde más experiencia tenemos, pero trabajamos con cualquier negocio en el que los pedidos, las solicitudes y el papeleo ocupan demasiado tiempo. Si no podemos ayudar, os lo diremos con sinceridad."
+        "title": "Automatización e integración",
+        "text": "Conectamos las herramientas que ya usáis, desde el correo y WhatsApp hasta el ERP, el calendario y la contabilidad."
       },
       {
-        "q": "¿Desarrolláis software a medida o usáis herramientas existentes?",
-        "a": "Las dos cosas. Empezamos por las herramientas que ya tenéis y las conectamos. Cuando nada estándar encaja, desarrollamos una solución a medida para vuestro negocio."
+        "title": "Software a medida",
+        "text": "Cuando nada estándar encaja, lo construimos: seguimiento de pedidos, aprobaciones, portales de clientes y herramientas internas."
       },
       {
-        "q": "¿Tenemos que cambiar de ERP o de sistema de reservas?",
-        "a": "No. Construimos sobre lo que tenéis. Si algo realmente hay que sustituirlo, os lo decimos antes de empezar."
-      },
-      {
-        "q": "¿Cuánto tarda en funcionar?",
-        "a": "La primera versión suele funcionar en dos o tres semanas, y después mejora mes a mes."
-      },
-      {
-        "q": "¿Y si la IA se equivoca?",
-        "a": "Todo lo que no esté claro se marca para que lo revise una persona antes de llegar a vuestros sistemas. Vosotros mantenéis el control."
-      },
-      {
-        "q": "¿Están seguros nuestros datos?",
-        "a": "Solo los ve quien vosotros decidáis, y todo se configura pensando en la protección de datos desde el primer día. En la llamada os explicamos exactamente dónde se guardan."
-      },
-      {
-        "q": "¿Dónde trabajáis y en qué idiomas?",
-        "a": "En persona en Barcelona, el Vallès y Andorra, y a distancia en cualquier otro sitio. En castellano o inglés."
+        "title": "Acompañamiento continuo",
+        "text": "Seguimos con vosotros tras el lanzamiento para supervisar, corregir y mejorar lo que hemos construido, cada mes."
       }
-    ],
-    "intro": "Lo que hay que saber antes de reservar. Para cualquier otra cosa,",
-    "introLink": "preguntadnos directamente."
+    ]
+  },
+  "example": {
+    "title": "Un pedido, del correo al ERP. La última palabra sigue siendo vuestra.",
+    "note": "Un ejemplo de lo que construiríamos para un fabricante. Los nombres y las cifras son inventados.",
+    "emailTitle": "Llega el correo",
+    "emailText": "Buenos días, adjunto el pedido. Lo necesitamos para el día 12, si es posible. Gracias, Marta",
+    "checkTitle": "Cada línea se lee y se comprueba",
+    "customer": "Cliente",
+    "quantity": "Cantidad",
+    "quantityValue": "400 unidades",
+    "delivery": "Entrega",
+    "deliveryValue": "12 de diciembre",
+    "price": "Precio unitario",
+    "priceValue": "4,20 €",
+    "question": "El precio unitario es más bajo que en su último pedido. ¿Es correcto?",
+    "confirm": "Sí, confirmar el precio",
+    "confirmed": "Precio confirmado por vosotros.",
+    "undo": "Deshacer",
+    "erpTitle": "El ERP está al día",
+    "order": "Pedido 4821",
+    "waiting": "A la espera de vuestra respuesta",
+    "created": "Creado en el ERP, sin teclear nada",
+    "rule": "No se crea nada hasta que una persona resuelve la duda. Los pedidos sin dudas pasan directamente."
+  },
+  "process": {
+    "title": "De la primera llamada a la primera versión, en semanas",
+    "items": [
+      {
+        "time": "1 hora",
+        "title": "Auditoría",
+        "text": "Nos sentamos con vosotros y analizamos cómo se mueve hoy el trabajo. Es gratis."
+      },
+      {
+        "time": "1 página",
+        "title": "Plan",
+        "text": "Qué arreglar primero, qué ahorra y un precio cerrado antes de empezar."
+      },
+      {
+        "time": "2–3 semanas",
+        "title": "Desarrollo",
+        "text": "El plazo habitual para una primera versión que funciona, sobre los sistemas que ya tenéis."
+      },
+      {
+        "time": "Cada mes",
+        "title": "Mejora",
+        "text": "Correcciones, mejoras y un breve informe con las cifras."
+      }
+    ]
   },
   "about": {
-    "headline": "Fundadores que construyen, no solo aconsejan.",
-    "subtext": "Advisorly tiene su sede en Andorra y también da servicio en toda la zona de Barcelona. Trabajamos con negocios de todo tipo para encontrar dónde se pierde el tiempo entre pedidos, presupuestos, reservas y papeleo, lo automatizamos, desarrollamos software a medida donde hace falta y lo seguimos mejorando.",
-    "markers": [
-      "Andorra y zona de Barcelona",
-      "En castellano e inglés",
-      "Software hecho alrededor de vuestro proceso"
-    ],
-    "imageAlt": "Andorra la Vella, Andorra"
+    "title": "Habláis con quienes lo construyen.",
+    "text": "Advisorly está dirigida por sus fundadores. Las personas de vuestra primera llamada son las que diseñan, construyen y cuidan vuestro software. Tenemos la sede en Andorra y trabajamos en toda la zona de Barcelona, en castellano e inglés.",
+    "imageAlt": "Andorra la Vella vista desde arriba"
   },
   "contact": {
-    "headline": "Reserva una auditoría de procesos gratuita",
-    "subtext": "Contadnos un poco sobre vuestro negocio. Veremos cómo se mueven hoy los pedidos, presupuestos, reservas y el trabajo de oficina, y os diremos qué arreglaríamos primero.",
-    "points": [
-      "Sin compromiso",
-      "En castellano o inglés",
-      "En persona o en línea"
-    ],
+    "title": "¿Cuál es la parte más caótica de vuestra semana?",
+    "text": "Contádnosla. La primera hora es gratis, en persona o en línea, y sin compromiso.",
     "form": {
       "name": "Nombre",
       "namePlaceholder": "Tu nombre",
@@ -492,89 +164,9 @@
     }
   },
   "footer": {
-    "tagline": "Automatización de procesos y software a medida para empresas en crecimiento.",
-    "location": "Barcelona · Andorra",
-    "links": {
-      "services": "Servicios",
-      "howItWorks": "Proceso",
-      "faq": "Preguntas",
-      "contact": "Reserva una auditoría gratuita",
-      "terms": "Condiciones de uso",
-      "privacy": "Política de privacidad",
-      "work": "Ejemplos",
-      "sectors": "A quién ayudamos"
-    },
+    "terms": "Condiciones de uso",
+    "privacy": "Política de privacidad",
+    "location": "Andorra y Barcelona",
     "rights": "Todos los derechos reservados."
-  },
-  "labels": {
-    "problem": "El problema",
-    "services": "Servicios",
-    "work": "Ejemplos",
-    "howItWorks": "Proceso",
-    "packages": "Paquetes",
-    "why": "Principios",
-    "about": "Quiénes somos",
-    "faq": "Preguntas",
-    "contact": "Contacto"
-  },
-  "stats": {
-    "titleLead": "Fácil de empezar.",
-    "titleHighlight": "Fácil de medir.",
-    "items": [
-      {
-        "value": "1 hora",
-        "label": "Auditoría de procesos gratuita"
-      },
-      {
-        "value": "2–3 semanas",
-        "label": "Hasta una primera versión funcionando"
-      },
-      {
-        "value": "Directo",
-        "label": "Trabajáis con los fundadores que lo construyen"
-      },
-      {
-        "value": "Cada mes",
-        "label": "Mejoras y un informe con las cifras"
-      }
-    ]
-  },
-  "sectors": {
-    "titleLead": "Cualquier negocio con demasiado papeleo.",
-    "titleHighlight": "Algunos que conocemos especialmente bien.",
-    "subtext": "Trabajamos con negocios de todo tipo, en Andorra, en la zona de Barcelona y más allá. La industria y la hostelería son donde más experiencia tenemos, pero si los pedidos, las solicitudes y el papeleo os frenan, podemos ayudar.",
-    "cta": "Reserva una auditoría gratuita",
-    "items": [
-      {
-        "name": "Fabricantes",
-        "text": "Talleres y fábricas de cualquier tamaño.",
-        "items": [
-          "Borradores de presupuesto a partir de solicitudes y planos",
-          "Pedidos de compra leídos directamente al ERP",
-          "Panel de producción y pedidos con retraso",
-          "Documentación de proveedores y calidad"
-        ]
-      },
-      {
-        "name": "Hostelería",
-        "text": "Hoteles, restaurantes, bares y cafeterías.",
-        "items": [
-          "Asistente de reservas y clientes en WhatsApp, Instagram y la web",
-          "Confirmaciones y recordatorios que reducen los plantones",
-          "Pedidos a proveedores sin llamadas",
-          "Peticiones de reseña y un informe mensual"
-        ]
-      },
-      {
-        "name": "Vuestro negocio",
-        "text": "Comercios, servicios, oficinas y más.",
-        "items": [
-          "Pedidos, consultas y reservas recogidos automáticamente",
-          "Facturas, cobros y documentos sin perseguir a nadie",
-          "Paneles con las cifras que importan",
-          "Una solución a medida cuando nada más encaja"
-        ]
-      }
-    ]
   }
 }

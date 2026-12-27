@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Advisorly: workflow automation and custom software for growing businesses",
+    "title": "Advisorly: tech and automation consultancy in Andorra and Barcelona",
     "description": "We automate the orders, quotes, bookings and paperwork that slow businesses down, and develop custom software when off-the-shelf tools don't fit. Based near Barcelona and in Andorra. Free workflow audit.",
     "keywords": [
       "workflow automation",
@@ -15,442 +15,114 @@
   },
   "nav": {
     "services": "Services",
-    "howItWorks": "Process",
-    "faq": "FAQ",
+    "example": "Example",
+    "process": "Process",
+    "about": "About",
     "bookCall": "Book a free audit",
     "language": "Change language",
     "openMenu": "Open menu",
-    "closeMenu": "Close menu",
-    "work": "Examples",
-    "sectors": "Who we help"
+    "closeMenu": "Close menu"
   },
   "hero": {
-    "headlineLead": "Better workflows.",
-    "headlineHighlight": "Built around your business.",
-    "subtext": "We automate the orders, quotes, bookings and paperwork that slow your business down, and develop custom software when off-the-shelf tools don't fit. All on top of the tools you already use.",
-    "ctaPrimary": "Book a free audit",
-    "ctaSecondary": "How we work",
-    "dashboard": {
-      "url": "app.advisorly.tech",
-      "workspace": "Workspace",
-      "nav": [
-        "Overview",
-        "Orders",
-        "Bookings",
-        "Documents",
-        "Settings"
-      ],
-      "title": "Overview",
-      "subtitle": "Updated 2 minutes ago",
-      "search": "Search",
-      "range": "Last 30 days",
-      "chartTitle": "Requests processed",
-      "chartLegend": "Daily",
-      "channelsTitle": "By source",
-      "activityTitle": "Recent activity",
-      "viewAll": "View all",
-      "stats": [
-        {
-          "label": "Orders entered automatically",
-          "value": "342",
-          "delta": "+9%"
-        },
-        {
-          "label": "Bookings confirmed",
-          "value": "128",
-          "delta": "+21"
-        },
-        {
-          "label": "Handled automatically",
-          "value": "94%",
-          "delta": "+3 pts"
-        },
-        {
-          "label": "Hours saved",
-          "value": "74 h",
-          "delta": "+11 h"
-        }
-      ],
-      "channels": [
-        {
-          "label": "Email",
-          "value": 46
-        },
-        {
-          "label": "WhatsApp",
-          "value": 31
-        },
-        {
-          "label": "Phone",
-          "value": 13
-        },
-        {
-          "label": "Web form",
-          "value": 10
-        }
-      ],
-      "rows": [
-        {
-          "item": "Purchase order PO-4821",
-          "party": "Grup Serra",
-          "route": "Email → ERP",
-          "time": "09:42",
-          "status": "Synced",
-          "tone": "ok"
-        },
-        {
-          "item": "Quote request",
-          "party": "Vidal & Associats",
-          "route": "Web form → Quote draft",
-          "time": "09:38",
-          "status": "Draft ready",
-          "tone": "info"
-        },
-        {
-          "item": "Booking, Saturday 11:00",
-          "party": "Customer",
-          "route": "WhatsApp → Calendar",
-          "time": "09:31",
-          "status": "Confirmed",
-          "tone": "ok"
-        },
-        {
-          "item": "Invoice INV-2207",
-          "party": "Mas Ribes S.L.",
-          "route": "PDF → Accounting",
-          "time": "09:24",
-          "status": "Needs review",
-          "tone": "warn"
-        },
-        {
-          "item": "Weekly supplier order",
-          "party": "Supplier",
-          "route": "Email → Supplier",
-          "time": "09:15",
-          "status": "Sent",
-          "tone": "ok"
-        }
-      ]
-    },
-    "label": "Tech and automation consultancy · Andorra · Barcelona",
-    "facts": [
-      "Free workflow audit",
-      "Custom solutions when you need them",
-      "Spanish and English"
-    ],
-    "flow": {
-      "inputsLabel": "Comes in",
-      "outputsLabel": "Goes out",
-      "inputs": [
-        {
-          "title": "Email",
-          "text": "Purchase order attached (PDF)"
-        },
-        {
-          "title": "WhatsApp",
-          "text": "Can I book for Saturday?"
-        },
-        {
-          "title": "Web form",
-          "text": "Quote request, 3 items"
-        },
-        {
-          "title": "Phone",
-          "text": "Customer asks about order #4821"
-        }
-      ],
-      "hub": {
-        "title": "Advisorly",
-        "text": "Reads, checks, routes"
-      },
-      "outputs": [
-        {
-          "title": "ERP",
-          "text": "Order #4821 created"
-        },
-        {
-          "title": "Calendar",
-          "text": "Booking confirmed"
-        },
-        {
-          "title": "Quotes",
-          "text": "Draft Q-318 ready to review"
-        },
-        {
-          "title": "Dashboard",
-          "text": "Today's numbers updated"
-        }
-      ]
-    },
-    "dashboardNote": "Example dashboard. All names and figures are illustrative."
+    "lineOne": "Work arrives messy.",
+    "lineTwo": "It leaves sorted.",
+    "text": "Advisorly is a tech and automation consultancy in Andorra and Barcelona. We untangle how orders, quotes, bookings and paperwork move through your business, then build the software that keeps them in line.",
+    "cta": "Book a free audit"
   },
-  "problem": {
-    "titleLead": "Businesses run on messages and paperwork.",
-    "titleHighlight": "And both slow everything down.",
-    "subtext": "Orders, quotes, bookings and documents arrive by email, WhatsApp, phone and paper. Someone retypes them, chases them and fixes the mistakes. That's time you never get back.",
+  "goals": {
+    "title": "Are you trying to…",
     "items": [
       {
-        "title": "Orders typed in by hand",
-        "text": "Orders from customers and to suppliers arrive as PDFs, emails and calls, and someone types every line again."
+        "title": "stop typing orders twice?",
+        "text": "Purchase orders, quote requests and invoices go from your inbox into your system without anyone retyping them."
       },
       {
-        "title": "Requests left waiting",
-        "text": "Quote requests sit in an inbox for days. Customer messages at 11pm go unanswered."
+        "title": "answer customers sooner?",
+        "text": "WhatsApp, Instagram and web messages get a reply at any hour. Bookings go straight into your calendar."
       },
       {
-        "title": "Nobody knows the status",
-        "text": "Where an order is, what's booked, what's late: it lives on a whiteboard or in one person's head."
-      },
-      {
-        "title": "Documents everywhere",
-        "text": "Invoices, delivery notes and certificates scattered across folders and inboxes."
-      }
-    ],
-    "exampleLabel": "For example",
-    "exampleValue": "10 hours a week",
-    "exampleText": "A team that spends 3 minutes retyping each of 40 orders a day loses about 10 hours a week to data entry.",
-    "handledTag": "Handled by Advisorly",
-    "finalTitle": "The work you're actually good at",
-    "finalText": "Your customers, your product, your team.",
-    "finalTag": "Yours again"
-  },
-  "services": {
-    "titleLead": "Software that fits",
-    "titleHighlight": "how your business works.",
-    "subtext": "We start with the tools you already have and connect them. When nothing off the shelf fits, we develop a custom solution around the way you work.",
-    "items": [
-      {
-        "title": "Custom solutions",
-        "text": "When standard tools don't fit, we build software around your process: order tracking, checklists, approvals, customer portals and internal tools your team actually uses."
-      },
-      {
-        "title": "Quotes and orders",
-        "text": "Requests and orders read automatically, first-draft quotes in hours, and clean orders straight into your system."
-      },
-      {
-        "title": "Customer messages and bookings",
-        "text": "An assistant that answers on WhatsApp, Instagram and the web, handles bookings and appointments, and sends reminders, day and night."
-      },
-      {
-        "title": "Dashboards",
-        "text": "Orders, bookings, late jobs and unpaid invoices on one screen, updated every day."
-      }
-    ],
-    "visual": {
-      "appTitle": "Customer order #1042",
-      "appSub": "Grup Serra · 24 items",
-      "steps": [
-        "Received",
-        "Prepared",
-        "Checked",
-        "Delivered"
-      ],
-      "appButton": "Mark step done",
-      "appProgress": "2 of 4 steps done",
-      "orderFile": "PO-4821.pdf",
-      "orderFrom": "From Grup Serra",
-      "orderLabel": "Order #4821",
-      "qty": "Units",
-      "delivery": "Delivery",
-      "deliveryVal": "12 Dec",
-      "orderStatus": "Created in your ERP",
-      "cert": "Material certificate 3.1",
-      "certSub": "Steel sheet · Batch 7741",
-      "certStatus": "Checked and filed",
-      "cae": "Contractor insurance",
-      "caeStatus": "Expires in 14 days",
-      "dashTitle": "Orders this week",
-      "onTime": "On time",
-      "late": "Late",
-      "days": [
-        "Mon",
-        "Tue",
-        "Wed",
-        "Thu",
-        "Fri",
-        "Sat",
-        "Sun"
-      ],
-      "chatIn": "Hi, do you have anything free on Saturday?",
-      "chatOut": "Yes, 11:00 or 17:30. Which works best?",
-      "chatStatus": "Appointment booked"
-    },
-    "cta": "Book a free workflow audit"
-  },
-  "work": {
-    "titleLead": "What we build,",
-    "titleHighlight": "shown with example data.",
-    "subtext": "How orders, quotes and bookings move from wherever they arrive into the systems you already use. Names and figures are invented.",
-    "figure": "Fig.",
-    "captions": {
-      "flow": "From every source into your systems"
-    }
-  },
-  "why": {
-    "titleLead": "Why work",
-    "titleHighlight": "with Advisorly.",
-    "subtext": "Advisorly is founder-led. You work directly with the people who design and build your software, from the first call to every improvement.",
-    "note": "We build and run the software. For legal, tax or accounting questions, keep working with your gestoria or advisor.",
-    "compare": {
-      "us": "Advisorly",
-      "them": "Typical IT project",
-      "rows": [
-        {
-          "label": "Who builds it",
-          "us": "The founders you talk to",
-          "them": "A team you never meet"
-        },
-        {
-          "label": "Fit",
-          "us": "Built around your workflow",
-          "them": "You adapt to the software"
-        },
-        {
-          "label": "Your systems",
-          "us": "Kept and connected",
-          "them": "Often replaced"
-        },
-        {
-          "label": "First version",
-          "us": "Two to three weeks",
-          "them": "Months"
-        },
-        {
-          "label": "After launch",
-          "us": "Improved every month",
-          "them": "Support tickets"
-        },
-        {
-          "label": "Price",
-          "us": "Fixed before work starts",
-          "them": "Billed by the hour"
-        }
-      ]
-    }
-  },
-  "howItWorks": {
-    "titleLead": "From messy workflow",
-    "titleHighlight": "to software that runs it.",
-    "subtext": "Four steps. You keep running your business while we build.",
-    "steps": [
-      {
-        "title": "Audit",
-        "text": "We spend an hour with you mapping how orders, quotes, bookings and admin move today."
-      },
-      {
-        "title": "Plan",
-        "text": "You get a one-page plan: which workflow to fix first, what it saves and what it costs."
-      },
-      {
-        "title": "Build",
-        "text": "We build the software on top of your existing systems. The first version usually runs within two to three weeks."
-      },
-      {
-        "title": "Run and improve",
-        "text": "We monitor it, fix it and improve it every month, with a short report on the numbers."
-      }
-    ],
-    "visual": {
-      "auditTitle": "Free workflow audit",
-      "auditTime": "Tuesday 10:00 · 1 hour",
-      "auditStatus": "Confirmed",
-      "planTitle": "Your one-page plan",
-      "planItems": [
-        "Orders into your system",
-        "Automatic quote drafts",
-        "Weekly dashboard"
-      ],
-      "buildLabel": "Connected",
-      "runTitle": "Monthly report",
-      "runMonth": "This month",
-      "runLabel": "Hours saved"
-    }
-  },
-  "tools": {
-    "titleLead": "Works with",
-    "titleHighlight": "the tools you already use.",
-    "subtext": "We connect what you have instead of asking you to switch. If something needs replacing, we tell you why and what it costs first.",
-    "flow": {
-      "customers": "Your customers",
-      "customersNote": "WhatsApp, email, calls",
-      "app": "Advisorly",
-      "appNote": "Captures, checks, sorts",
-      "systems": "Your systems",
-      "systemsNote": "ERP, spreadsheets, accounting"
-    },
-    "items": [
-      {
-        "title": "Email, WhatsApp and PDFs",
-        "text": "Orders, quotes and bookings read where they already arrive."
-      },
-      {
-        "title": "Your ERP or booking system",
-        "text": "Clean data in, no retyping. Your systems stay where they are."
-      },
-      {
-        "title": "Your team",
-        "text": "Simple screens on a tablet or phone instead of paper and whiteboards."
+        "title": "see where everything is?",
+        "text": "Orders, bookings, late jobs and unpaid invoices on one screen, so nobody has to ask around."
       }
     ]
   },
-  "faq": {
-    "titleLead": "Questions,",
-    "titleHighlight": "answered.",
+  "services": {
+    "title": "We start with how you work, not with a product to sell.",
     "items": [
       {
-        "q": "What happens in the free audit?",
-        "a": "We spend an hour with you looking at how orders, quotes, bookings and admin move today. You get a one-page plan of what to fix first, what it saves and what it costs. No obligation."
+        "title": "Audit and advice",
+        "text": "We map how work moves today and tell you what to fix first. If something doesn't need fixing, we say so."
       },
       {
-        "q": "Do you work with my kind of business?",
-        "a": "Probably. Manufacturing and hospitality are where we have the most experience, but we work with any business where orders, requests and paperwork take up too much time. If we can't help, we'll tell you honestly."
+        "title": "Automation and integration",
+        "text": "We connect the tools you already use, from email and WhatsApp to your ERP, calendar and accounting."
       },
       {
-        "q": "Do you build custom software or use existing tools?",
-        "a": "Both. We start with the tools you already have and connect them. When nothing off the shelf fits, we develop a custom solution for your business."
+        "title": "Custom software",
+        "text": "When nothing off the shelf fits, we build it: order tracking, approvals, customer portals and internal tools."
       },
       {
-        "q": "Do we need to replace our ERP or booking system?",
-        "a": "No. We build on top of what you have. If something really needs replacing, we tell you before we start."
-      },
-      {
-        "q": "How long until it's running?",
-        "a": "The first version usually runs within two to three weeks, then it gets better month by month."
-      },
-      {
-        "q": "What if the AI gets something wrong?",
-        "a": "Anything unclear is flagged for a person to check before it reaches your systems. You stay in control."
-      },
-      {
-        "q": "Is my data safe?",
-        "a": "Only the people you choose can see it, and everything is set up with data protection in mind from day one. We go through exactly where data is stored on the call."
-      },
-      {
-        "q": "Where do you work, and in which languages?",
-        "a": "In person around Barcelona, the Vallès and Andorra, and remotely anywhere else. In Spanish or English."
+        "title": "Ongoing support",
+        "text": "We stay after launch to monitor, fix and improve what we built, every month."
       }
-    ],
-    "intro": "What to know before you book. Anything else,",
-    "introLink": "ask us directly."
+    ]
+  },
+  "example": {
+    "title": "One order, from inbox to ERP. You still have the last word.",
+    "note": "An example of something we'd build for a manufacturer. The names and figures are made up.",
+    "emailTitle": "The email arrives",
+    "emailText": "Good morning, order attached. We need it by the 12th if possible. Thanks, Marta",
+    "checkTitle": "Every line is read and checked",
+    "customer": "Customer",
+    "quantity": "Quantity",
+    "quantityValue": "400 units",
+    "delivery": "Delivery",
+    "deliveryValue": "12 December",
+    "price": "Unit price",
+    "priceValue": "€4.20",
+    "question": "The unit price is lower than on their last order. Is that right?",
+    "confirm": "Yes, confirm the price",
+    "confirmed": "Price confirmed by you.",
+    "undo": "Undo",
+    "erpTitle": "The ERP is up to date",
+    "order": "Order 4821",
+    "waiting": "Waiting for your answer",
+    "created": "Created in the ERP, nothing retyped",
+    "rule": "Nothing is created until a person has cleared the question. Orders with nothing to query go straight through."
+  },
+  "process": {
+    "title": "From first call to first version in weeks",
+    "items": [
+      {
+        "time": "1 hour",
+        "title": "Audit",
+        "text": "We sit down with you and map how work moves today. It's free."
+      },
+      {
+        "time": "1 page",
+        "title": "Plan",
+        "text": "What to fix first, what it saves and a price that's fixed before we start."
+      },
+      {
+        "time": "2–3 weeks",
+        "title": "Build",
+        "text": "The usual time to a first working version, on top of the systems you have."
+      },
+      {
+        "time": "Monthly",
+        "title": "Improve",
+        "text": "Fixes, improvements and a short report on the numbers."
+      }
+    ]
   },
   "about": {
-    "headline": "Founders who build, not just advise.",
-    "subtext": "Advisorly is based in Andorra and also serves clients across the Barcelona area. We work with businesses of every kind to find where time gets lost between orders, quotes, bookings and paperwork, then automate it, build custom software where it's needed, and keep improving it.",
-    "markers": [
-      "Andorra and the Barcelona area",
-      "Spanish and English",
-      "Software built around your workflow"
-    ],
-    "imageAlt": "Andorra la Vella, Andorra"
+    "title": "You talk to the people who build it.",
+    "text": "Advisorly is led by its founders. The people on your first call are the ones who design, build and look after your software. We're based in Andorra and work across the Barcelona area, in Spanish and English.",
+    "imageAlt": "Andorra la Vella seen from above"
   },
   "contact": {
-    "headline": "Book a free workflow audit",
-    "subtext": "Tell us a little about your business. We'll look at how orders, quotes, bookings and admin move today and show you what we'd fix first.",
-    "points": [
-      "No commitment",
-      "In Spanish or English",
-      "In person or online"
-    ],
+    "title": "What's the messiest part of your week?",
+    "text": "Tell us about it. The first hour is free, in person or online, and there's no obligation.",
     "form": {
       "name": "Name",
       "namePlaceholder": "Your name",
@@ -492,89 +164,9 @@
     }
   },
   "footer": {
-    "tagline": "Workflow automation and custom software for growing businesses.",
-    "location": "Barcelona · Andorra",
-    "links": {
-      "services": "Services",
-      "howItWorks": "Process",
-      "faq": "FAQ",
-      "contact": "Book a free audit",
-      "terms": "Terms of use",
-      "privacy": "Privacy policy",
-      "work": "Examples",
-      "sectors": "Who we help"
-    },
+    "terms": "Terms of use",
+    "privacy": "Privacy policy",
+    "location": "Andorra and Barcelona",
     "rights": "All rights reserved."
-  },
-  "labels": {
-    "problem": "The problem",
-    "services": "Services",
-    "work": "Examples",
-    "howItWorks": "Process",
-    "packages": "Packages",
-    "why": "Principles",
-    "about": "About",
-    "faq": "FAQ",
-    "contact": "Contact"
-  },
-  "stats": {
-    "titleLead": "Simple to start.",
-    "titleHighlight": "Easy to measure.",
-    "items": [
-      {
-        "value": "1 hour",
-        "label": "Free workflow audit"
-      },
-      {
-        "value": "2–3 weeks",
-        "label": "To a first working version"
-      },
-      {
-        "value": "Direct",
-        "label": "You work with the founders who build it"
-      },
-      {
-        "value": "Monthly",
-        "label": "Improvements and a report with the numbers"
-      }
-    ]
-  },
-  "sectors": {
-    "titleLead": "Any business with too much admin.",
-    "titleHighlight": "A few we know especially well.",
-    "subtext": "We work with businesses of every kind, in Andorra, around Barcelona and beyond. Manufacturing and hospitality are where we have the most experience, but if orders, requests and paperwork slow you down, we can help.",
-    "cta": "Book a free workflow audit",
-    "items": [
-      {
-        "name": "Manufacturers",
-        "text": "Workshops and factories of any size.",
-        "items": [
-          "First-draft quotes from requests and drawings",
-          "Purchase orders read straight into the ERP",
-          "Production and late-order dashboard",
-          "Supplier and quality documents"
-        ]
-      },
-      {
-        "name": "Hospitality",
-        "text": "Hotels, restaurants, bars and cafés.",
-        "items": [
-          "Guest and booking assistant on WhatsApp, Instagram and the web",
-          "Confirmations and reminders that cut no-shows",
-          "Supplier ordering without the phone calls",
-          "Review requests and a monthly report"
-        ]
-      },
-      {
-        "name": "Your business",
-        "text": "Shops, services, offices and more.",
-        "items": [
-          "Orders, enquiries and bookings captured automatically",
-          "Invoices, payments and documents without chasing",
-          "Dashboards with the numbers that matter",
-          "A custom solution when nothing else fits"
-        ]
-      }
-    ]
   }
 }

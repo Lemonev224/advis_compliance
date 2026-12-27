@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Advisorly: automatització de processos i programari a mida per a empreses que creixen",
+    "title": "Advisorly: consultoria de tecnologia i automatització a Andorra i Barcelona",
     "description": "Automatitzem les comandes, els pressupostos, les reserves i la paperassa que frenen les empreses, i desenvolupem programari a mida quan les eines estàndard no encaixen. A prop de Barcelona i a Andorra. Auditoria de processos gratuïta.",
     "keywords": [
       "automatització de processos",
@@ -15,442 +15,114 @@
   },
   "nav": {
     "services": "Serveis",
-    "howItWorks": "Procés",
-    "faq": "Preguntes",
+    "example": "Exemple",
+    "process": "Procés",
+    "about": "Qui som",
     "bookCall": "Reserva una auditoria gratuïta",
     "language": "Canvia l'idioma",
     "openMenu": "Obre el menú",
-    "closeMenu": "Tanca el menú",
-    "work": "Exemples",
-    "sectors": "A qui ajudem"
+    "closeMenu": "Tanca el menú"
   },
   "hero": {
-    "headlineLead": "Millors processos.",
-    "headlineHighlight": "Pensats per al vostre negoci.",
-    "subtext": "Automatitzem les comandes, els pressupostos, les reserves i la paperassa que frenen el vostre negoci, i desenvolupem programari a mida quan les eines estàndard no encaixen. Tot sobre les eines que ja feu servir.",
-    "ctaPrimary": "Reserva una auditoria gratuïta",
-    "ctaSecondary": "Com treballem",
-    "dashboard": {
-      "url": "app.advisorly.tech",
-      "workspace": "Empresa",
-      "nav": [
-        "Resum",
-        "Comandes",
-        "Reserves",
-        "Documents",
-        "Configuració"
-      ],
-      "title": "Resum",
-      "subtitle": "Actualitzat fa 2 minuts",
-      "search": "Cerca",
-      "range": "Últims 30 dies",
-      "chartTitle": "Sol·licituds processades",
-      "chartLegend": "Diari",
-      "channelsTitle": "Per origen",
-      "activityTitle": "Activitat recent",
-      "viewAll": "Veure-ho tot",
-      "stats": [
-        {
-          "label": "Comandes introduïdes automàticament",
-          "value": "342",
-          "delta": "+9%"
-        },
-        {
-          "label": "Reserves confirmades",
-          "value": "128",
-          "delta": "+21"
-        },
-        {
-          "label": "Gestionat automàticament",
-          "value": "94%",
-          "delta": "+3 pts"
-        },
-        {
-          "label": "Hores estalviades",
-          "value": "74 h",
-          "delta": "+11 h"
-        }
-      ],
-      "channels": [
-        {
-          "label": "Correu",
-          "value": 46
-        },
-        {
-          "label": "WhatsApp",
-          "value": 31
-        },
-        {
-          "label": "Telèfon",
-          "value": 13
-        },
-        {
-          "label": "Formulari web",
-          "value": 10
-        }
-      ],
-      "rows": [
-        {
-          "item": "Comanda de compra PO-4821",
-          "party": "Grup Serra",
-          "route": "Correu → ERP",
-          "time": "09:42",
-          "status": "Sincronitzada",
-          "tone": "ok"
-        },
-        {
-          "item": "Sol·licitud de pressupost",
-          "party": "Vidal & Associats",
-          "route": "Formulari web → Esborrany",
-          "time": "09:38",
-          "status": "Esborrany llest",
-          "tone": "info"
-        },
-        {
-          "item": "Reserva, dissabte 11:00",
-          "party": "Client",
-          "route": "WhatsApp → Calendari",
-          "time": "09:31",
-          "status": "Confirmada",
-          "tone": "ok"
-        },
-        {
-          "item": "Factura INV-2207",
-          "party": "Mas Ribes S.L.",
-          "route": "PDF → Comptabilitat",
-          "time": "09:24",
-          "status": "Cal revisar",
-          "tone": "warn"
-        },
-        {
-          "item": "Comanda setmanal a proveïdor",
-          "party": "Proveïdor",
-          "route": "Correu → Proveïdor",
-          "time": "09:15",
-          "status": "Enviada",
-          "tone": "ok"
-        }
-      ]
-    },
-    "label": "Consultoria de tecnologia i automatització · Andorra · Barcelona",
-    "facts": [
-      "Auditoria de processos gratuïta",
-      "Solucions a mida quan les necessiteu",
-      "En castellà i anglès"
-    ],
-    "flow": {
-      "inputsLabel": "Entra",
-      "outputsLabel": "Surt",
-      "inputs": [
-        {
-          "title": "Correu",
-          "text": "Comanda de compra adjunta (PDF)"
-        },
-        {
-          "title": "WhatsApp",
-          "text": "Puc reservar per dissabte?"
-        },
-        {
-          "title": "Formulari web",
-          "text": "Sol·licitud de pressupost, 3 articles"
-        },
-        {
-          "title": "Telèfon",
-          "text": "Un client pregunta per la comanda #4821"
-        }
-      ],
-      "hub": {
-        "title": "Advisorly",
-        "text": "Llegeix, revisa, reparteix"
-      },
-      "outputs": [
-        {
-          "title": "ERP",
-          "text": "Comanda #4821 creada"
-        },
-        {
-          "title": "Calendari",
-          "text": "Reserva confirmada"
-        },
-        {
-          "title": "Pressupostos",
-          "text": "Esborrany Q-318 llest per revisar"
-        },
-        {
-          "title": "Tauler",
-          "text": "Xifres d'avui actualitzades"
-        }
-      ]
-    },
-    "dashboardNote": "Tauler d'exemple. Tots els noms i xifres són il·lustratius."
-  },
-  "problem": {
-    "titleLead": "Els negocis funcionen amb missatges i paperassa.",
-    "titleHighlight": "I tots dos ho alenteixen tot.",
-    "subtext": "Comandes, pressupostos, reserves i documents arriben per correu, WhatsApp, telèfon i paper. Algú els torna a teclejar, els persegueix i n'arregla els errors. És temps que no torna.",
-    "items": [
-      {
-        "title": "Comandes teclejades a mà",
-        "text": "Les comandes de clients i a proveïdors arriben en PDF, correu i trucades, i algú torna a escriure cada línia."
-      },
-      {
-        "title": "Sol·licituds esperant",
-        "text": "Les peticions de pressupost passen dies a la safata. Els missatges de clients a les onze de la nit es queden sense resposta."
-      },
-      {
-        "title": "Ningú sap en quin punt és",
-        "text": "On és una comanda, què està reservat, què va endarrerit: viu en una pissarra o al cap d'una persona."
-      },
-      {
-        "title": "Documents arreu",
-        "text": "Factures, albarans i certificats repartits entre carpetes i correus."
-      }
-    ],
-    "exampleLabel": "Per exemple",
-    "exampleValue": "10 hores a la setmana",
-    "exampleText": "Un equip que dedica 3 minuts a tornar a teclejar cadascuna de 40 comandes al dia perd unes 10 hores a la setmana en entrada de dades.",
-    "handledTag": "Ho gestiona Advisorly",
-    "finalTitle": "La feina en què sou bons de debò",
-    "finalText": "Els vostres clients, el vostre producte, el vostre equip.",
-    "finalTag": "Torna a ser vostra"
-  },
-  "services": {
-    "titleLead": "Programari que s'adapta",
-    "titleHighlight": "a com funciona el vostre negoci.",
-    "subtext": "Comencem per les eines que ja teniu i les connectem. Quan res estàndard no encaixa, desenvolupem una solució a mida al voltant de com treballeu.",
-    "items": [
-      {
-        "title": "Solucions a mida",
-        "text": "Quan les eines estàndard no encaixen, construïm programari al voltant del vostre procés: seguiment de comandes, llistes de control, aprovacions, portals de clients i eines internes que l'equip fa servir de debò."
-      },
-      {
-        "title": "Pressupostos i comandes",
-        "text": "Sol·licituds i comandes llegides automàticament, esborranys de pressupost en hores i comandes netes directes al vostre sistema."
-      },
-      {
-        "title": "Missatges de clients i reserves",
-        "text": "Un assistent que respon a WhatsApp, Instagram i el web, gestiona reserves i cites, i envia recordatoris, de dia i de nit."
-      },
-      {
-        "title": "Taulers",
-        "text": "Comandes, reserves, feines endarrerides i factures pendents en una sola pantalla, actualitzades cada dia."
-      }
-    ],
-    "visual": {
-      "appTitle": "Comanda de client #1042",
-      "appSub": "Grup Serra · 24 articles",
-      "steps": [
-        "Rebuda",
-        "Preparada",
-        "Revisada",
-        "Lliurada"
-      ],
-      "appButton": "Marcar pas fet",
-      "appProgress": "2 de 4 passos fets",
-      "orderFile": "PO-4821.pdf",
-      "orderFrom": "De Grup Serra",
-      "orderLabel": "Comanda #4821",
-      "qty": "Unitats",
-      "delivery": "Lliurament",
-      "deliveryVal": "12 des.",
-      "orderStatus": "Creada al vostre ERP",
-      "cert": "Certificat de material 3.1",
-      "certSub": "Xapa d'acer · Lot 7741",
-      "certStatus": "Revisat i arxivat",
-      "cae": "Assegurança del contractista",
-      "caeStatus": "Caduca d'aquí a 14 dies",
-      "dashTitle": "Comandes aquesta setmana",
-      "onTime": "A temps",
-      "late": "Endarrerides",
-      "days": [
-        "dl",
-        "dt",
-        "dc",
-        "dj",
-        "dv",
-        "ds",
-        "dg"
-      ],
-      "chatIn": "Hola, teniu res lliure dissabte?",
-      "chatOut": "Sí, a les 11:00 o a les 17:30. Què us va millor?",
-      "chatStatus": "Cita reservada"
-    },
+    "lineOne": "La feina entra desordenada.",
+    "lineTwo": "Surt endreçada.",
+    "text": "Advisorly és una consultoria de tecnologia i automatització a Andorra i Barcelona. Desemboliquem com es mouen les comandes, els pressupostos, les reserves i la paperassa al vostre negoci i construïm el programari que ho manté tot en ordre.",
     "cta": "Reserva una auditoria gratuïta"
   },
-  "work": {
-    "titleLead": "El que construïm,",
-    "titleHighlight": "amb dades d'exemple.",
-    "subtext": "Com les comandes, els pressupostos i les reserves passen d'on arriben als sistemes que ja feu servir. Els noms i les xifres són inventats.",
-    "figure": "Fig.",
-    "captions": {
-      "flow": "De qualsevol origen als vostres sistemes"
-    }
-  },
-  "why": {
-    "titleLead": "Per què treballar",
-    "titleHighlight": "amb Advisorly.",
-    "subtext": "Advisorly està dirigida pels seus fundadors. Treballeu directament amb qui dissenya i construeix el vostre programari, des de la primera trucada fins a cada millora.",
-    "note": "Construïm i mantenim el programari. Per a qüestions legals, fiscals o comptables, continueu amb la vostra gestoria o assessor.",
-    "compare": {
-      "us": "Advisorly",
-      "them": "Projecte informàtic típic",
-      "rows": [
-        {
-          "label": "Qui ho construeix",
-          "us": "Els fundadors amb qui parleu",
-          "them": "Un equip que no coneixeu"
-        },
-        {
-          "label": "Encaix",
-          "us": "Fet al voltant del vostre procés",
-          "them": "Us adapteu al programari"
-        },
-        {
-          "label": "Els vostres sistemes",
-          "us": "Es mantenen i es connecten",
-          "them": "Sovint se substitueixen"
-        },
-        {
-          "label": "Primera versió",
-          "us": "Dues o tres setmanes",
-          "them": "Mesos"
-        },
-        {
-          "label": "Després del llançament",
-          "us": "Millorat cada mes",
-          "them": "Tiquets de suport"
-        },
-        {
-          "label": "Preu",
-          "us": "Tancat abans de començar",
-          "them": "Facturat per hores"
-        }
-      ]
-    }
-  },
-  "howItWorks": {
-    "titleLead": "D'un procés caòtic",
-    "titleHighlight": "a programari que el fa funcionar.",
-    "subtext": "Quatre passos. Vosaltres seguiu amb el vostre negoci mentre construïm.",
-    "steps": [
-      {
-        "title": "Auditoria",
-        "text": "Passem una hora amb vosaltres per veure com es mouen avui les comandes, els pressupostos, les reserves i la feina d'oficina."
-      },
-      {
-        "title": "Pla",
-        "text": "Rebeu un pla d'una pàgina: quin procés arreglar primer, què estalvia i què costa."
-      },
-      {
-        "title": "Desenvolupament",
-        "text": "Construïm el programari sobre els vostres sistemes actuals. La primera versió sol funcionar en dues o tres setmanes."
-      },
-      {
-        "title": "Funcionament i millora",
-        "text": "El supervisem, el corregim i el millorem cada mes, amb un breu informe amb les xifres."
-      }
-    ],
-    "visual": {
-      "auditTitle": "Auditoria de processos gratuïta",
-      "auditTime": "Dimarts 10:00 · 1 hora",
-      "auditStatus": "Confirmada",
-      "planTitle": "El vostre pla d'una pàgina",
-      "planItems": [
-        "Comandes al vostre sistema",
-        "Esborranys de pressupost automàtics",
-        "Tauler setmanal"
-      ],
-      "buildLabel": "Connectat",
-      "runTitle": "Informe mensual",
-      "runMonth": "Aquest mes",
-      "runLabel": "Hores estalviades"
-    }
-  },
-  "tools": {
-    "titleLead": "Funciona amb",
-    "titleHighlight": "les eines que ja feu servir.",
-    "subtext": "Connectem el que teniu en lloc de demanar-vos que canvieu. Si cal substituir alguna cosa, us diem abans per què i quant costa.",
-    "flow": {
-      "customers": "Els vostres clients",
-      "customersNote": "WhatsApp, correu, trucades",
-      "app": "Advisorly",
-      "appNote": "Recull, revisa, ordena",
-      "systems": "Els vostres sistemes",
-      "systemsNote": "ERP, fulls de càlcul, comptabilitat"
-    },
+  "goals": {
+    "title": "Voleu…",
     "items": [
       {
-        "title": "Correu, WhatsApp i PDF",
-        "text": "Comandes, pressupostos i reserves llegits on ja arriben."
+        "title": "deixar de teclejar comandes dues vegades?",
+        "text": "Les comandes, les sol·licituds de pressupost i les factures passen del correu al vostre sistema sense que ningú les torni a escriure."
       },
       {
-        "title": "El vostre ERP o sistema de reserves",
-        "text": "Dades netes, sense tornar a teclejar. Els vostres sistemes es queden on són."
+        "title": "respondre abans als clients?",
+        "text": "Els missatges de WhatsApp, Instagram i el web reben resposta a qualsevol hora. Les reserves van directes al vostre calendari."
       },
       {
-        "title": "El vostre equip",
-        "text": "Pantalles senzilles en tauleta o mòbil en lloc de paper i pissarres."
+        "title": "veure en quin punt és tot?",
+        "text": "Comandes, reserves, feines endarrerides i factures pendents en una sola pantalla, sense haver d'anar preguntant."
       }
     ]
   },
-  "faq": {
-    "titleLead": "Preguntes,",
-    "titleHighlight": "respostes.",
+  "services": {
+    "title": "Comencem per com treballeu, no per un producte per vendre.",
     "items": [
       {
-        "q": "Què passa a l'auditoria gratuïta?",
-        "a": "Passem una hora amb vosaltres mirant com es mouen avui les comandes, els pressupostos, les reserves i la feina d'oficina. Rebeu un pla d'una pàgina amb què arreglar primer, què estalvia i què costa. Sense compromís."
+        "title": "Auditoria i assessorament",
+        "text": "Analitzem com es mou avui la feina i us diem què cal arreglar primer. Si alguna cosa no cal arreglar-la, també us ho diem."
       },
       {
-        "q": "Treballeu amb el meu tipus de negoci?",
-        "a": "Probablement. La indústria i l'hostaleria són on tenim més experiència, però treballem amb qualsevol negoci on les comandes, les sol·licituds i la paperassa ocupen massa temps. Si no us podem ajudar, us ho direm amb sinceritat."
+        "title": "Automatització i integració",
+        "text": "Connectem les eines que ja feu servir, des del correu i WhatsApp fins a l'ERP, el calendari i la comptabilitat."
       },
       {
-        "q": "Desenvolupeu programari a mida o feu servir eines existents?",
-        "a": "Totes dues coses. Comencem per les eines que ja teniu i les connectem. Quan res estàndard no encaixa, desenvolupem una solució a mida per al vostre negoci."
+        "title": "Programari a mida",
+        "text": "Quan res estàndard no encaixa, ho construïm: seguiment de comandes, aprovacions, portals de clients i eines internes."
       },
       {
-        "q": "Hem de canviar d'ERP o de sistema de reserves?",
-        "a": "No. Construïm sobre el que teniu. Si de debò cal substituir alguna cosa, us ho diem abans de començar."
-      },
-      {
-        "q": "Quant triga a funcionar?",
-        "a": "La primera versió sol funcionar en dues o tres setmanes, i després millora mes a mes."
-      },
-      {
-        "q": "I si la IA s'equivoca?",
-        "a": "Tot el que no estigui clar es marca perquè ho revisi una persona abans d'arribar als vostres sistemes. Vosaltres manteniu el control."
-      },
-      {
-        "q": "Les nostres dades estan segures?",
-        "a": "Només les veu qui vosaltres decidiu, i tot es configura pensant en la protecció de dades des del primer dia. A la trucada us expliquem exactament on es desen."
-      },
-      {
-        "q": "On treballeu i en quins idiomes?",
-        "a": "En persona a Barcelona, el Vallès i Andorra, i a distància a qualsevol altre lloc. En castellà o anglès."
+        "title": "Acompanyament continu",
+        "text": "Continuem amb vosaltres després del llançament per supervisar, corregir i millorar el que hem construït, cada mes."
       }
-    ],
-    "intro": "El que cal saber abans de reservar. Per a qualsevol altra cosa,",
-    "introLink": "pregunteu-nos directament."
+    ]
+  },
+  "example": {
+    "title": "Una comanda, del correu a l'ERP. L'última paraula continua sent vostra.",
+    "note": "Un exemple del que construiríem per a un fabricant. Els noms i les xifres són inventats.",
+    "emailTitle": "Arriba el correu",
+    "emailText": "Bon dia, adjunto la comanda. La necessitem per al dia 12, si és possible. Gràcies, Marta",
+    "checkTitle": "Cada línia es llegeix i es comprova",
+    "customer": "Client",
+    "quantity": "Quantitat",
+    "quantityValue": "400 unitats",
+    "delivery": "Lliurament",
+    "deliveryValue": "12 de desembre",
+    "price": "Preu unitari",
+    "priceValue": "4,20 €",
+    "question": "El preu unitari és més baix que a la seva última comanda. És correcte?",
+    "confirm": "Sí, confirma el preu",
+    "confirmed": "Preu confirmat per vosaltres.",
+    "undo": "Desfés",
+    "erpTitle": "L'ERP està al dia",
+    "order": "Comanda 4821",
+    "waiting": "A l'espera de la vostra resposta",
+    "created": "Creada a l'ERP, sense teclejar res",
+    "rule": "No es crea res fins que una persona resol el dubte. Les comandes sense dubtes passen directament."
+  },
+  "process": {
+    "title": "De la primera trucada a la primera versió, en setmanes",
+    "items": [
+      {
+        "time": "1 hora",
+        "title": "Auditoria",
+        "text": "Seiem amb vosaltres i analitzem com es mou avui la feina. És gratis."
+      },
+      {
+        "time": "1 pàgina",
+        "title": "Pla",
+        "text": "Què cal arreglar primer, què estalvia i un preu tancat abans de començar."
+      },
+      {
+        "time": "2–3 setmanes",
+        "title": "Desenvolupament",
+        "text": "El termini habitual per a una primera versió que funciona, sobre els sistemes que ja teniu."
+      },
+      {
+        "time": "Cada mes",
+        "title": "Millora",
+        "text": "Correccions, millores i un breu informe amb les xifres."
+      }
+    ]
   },
   "about": {
-    "headline": "Fundadors que construeixen, no només aconsellen.",
-    "subtext": "Advisorly té la seu a Andorra i també dona servei a tota la zona de Barcelona. Treballem amb negocis de tota mena per trobar on es perd el temps entre comandes, pressupostos, reserves i paperassa, ho automatitzem, desenvolupem programari a mida on cal i el continuem millorant.",
-    "markers": [
-      "Andorra i zona de Barcelona",
-      "En castellà i anglès",
-      "Programari fet al voltant del vostre procés"
-    ],
-    "imageAlt": "Andorra la Vella, Andorra"
+    "title": "Parleu amb qui ho construeix.",
+    "text": "Advisorly està dirigida pels seus fundadors. Les persones de la vostra primera trucada són les que dissenyen, construeixen i cuiden el vostre programari. Tenim la seu a Andorra i treballem a tota la zona de Barcelona, en castellà i anglès.",
+    "imageAlt": "Andorra la Vella vista des de dalt"
   },
   "contact": {
-    "headline": "Reserva una auditoria de processos gratuïta",
-    "subtext": "Expliqueu-nos una mica el vostre negoci. Mirarem com es mouen avui les comandes, els pressupostos, les reserves i la feina d'oficina, i us direm què arreglaríem primer.",
-    "points": [
-      "Sense compromís",
-      "En castellà o anglès",
-      "En persona o en línia"
-    ],
+    "title": "Quina és la part més caòtica de la vostra setmana?",
+    "text": "Expliqueu-nos-la. La primera hora és gratis, en persona o en línia, i sense compromís.",
     "form": {
       "name": "Nom",
       "namePlaceholder": "El vostre nom",
@@ -492,89 +164,9 @@
     }
   },
   "footer": {
-    "tagline": "Automatització de processos i programari a mida per a empreses que creixen.",
-    "location": "Barcelona · Andorra",
-    "links": {
-      "services": "Serveis",
-      "howItWorks": "Procés",
-      "faq": "Preguntes",
-      "contact": "Reserva una auditoria gratuïta",
-      "terms": "Condicions d'ús",
-      "privacy": "Política de privadesa",
-      "work": "Exemples",
-      "sectors": "A qui ajudem"
-    },
+    "terms": "Condicions d'ús",
+    "privacy": "Política de privadesa",
+    "location": "Andorra i Barcelona",
     "rights": "Tots els drets reservats."
-  },
-  "labels": {
-    "problem": "El problema",
-    "services": "Serveis",
-    "work": "Exemples",
-    "howItWorks": "Procés",
-    "packages": "Paquets",
-    "why": "Principis",
-    "about": "Qui som",
-    "faq": "Preguntes",
-    "contact": "Contacte"
-  },
-  "stats": {
-    "titleLead": "Fàcil de començar.",
-    "titleHighlight": "Fàcil de mesurar.",
-    "items": [
-      {
-        "value": "1 hora",
-        "label": "Auditoria de processos gratuïta"
-      },
-      {
-        "value": "2–3 setmanes",
-        "label": "Fins a una primera versió funcionant"
-      },
-      {
-        "value": "Directe",
-        "label": "Treballeu amb els fundadors que ho construeixen"
-      },
-      {
-        "value": "Cada mes",
-        "label": "Millores i un informe amb les xifres"
-      }
-    ]
-  },
-  "sectors": {
-    "titleLead": "Qualsevol negoci amb massa paperassa.",
-    "titleHighlight": "Alguns que coneixem especialment bé.",
-    "subtext": "Treballem amb negocis de tota mena, a Andorra, a la zona de Barcelona i més enllà. La indústria i l'hostaleria són on tenim més experiència, però si les comandes, les sol·licituds i la paperassa us frenen, us podem ajudar.",
-    "cta": "Reserva una auditoria gratuïta",
-    "items": [
-      {
-        "name": "Fabricants",
-        "text": "Tallers i fàbriques de qualsevol mida.",
-        "items": [
-          "Esborranys de pressupost a partir de sol·licituds i plànols",
-          "Comandes de compra llegides directament a l'ERP",
-          "Tauler de producció i comandes endarrerides",
-          "Documentació de proveïdors i qualitat"
-        ]
-      },
-      {
-        "name": "Hostaleria",
-        "text": "Hotels, restaurants, bars i cafeteries.",
-        "items": [
-          "Assistent de reserves i clients a WhatsApp, Instagram i el web",
-          "Confirmacions i recordatoris que redueixen les absències",
-          "Comandes a proveïdors sense trucades",
-          "Peticions de ressenya i un informe mensual"
-        ]
-      },
-      {
-        "name": "El vostre negoci",
-        "text": "Botigues, serveis, oficines i més.",
-        "items": [
-          "Comandes, consultes i reserves recollides automàticament",
-          "Factures, cobraments i documents sense perseguir ningú",
-          "Taulers amb les xifres que importen",
-          "Una solució a mida quan res més no encaixa"
-        ]
-      }
-    ]
   }
 }
