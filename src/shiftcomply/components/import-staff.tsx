@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { CircleAlert, Download, FileSpreadsheet } from "lucide-react";
+import posthog from "posthog-js";
 import { Button, cx } from "./ui";
 import { useStore, type NewEmployee } from "@/shiftcomply/lib/store";
 import { roomStatus } from "@/shiftcomply/lib/derive";
@@ -357,7 +358,9 @@ export function ImportStaff({ onDone }: { onDone?: () => void }) {
               disabled={!valid.length || busy}
               onClick={async () => {
                 setBusy(true);
-                setResult(await importEmployees(valid.map((r) => r.data!)));
+                const res = await importEmployees(valid.map((r) => r.data!));
+                posthog.capture("shiftcomply_staff_imported", { added_count: res.added, failed_count: res.failed.length });
+                setResult(res);
                 setBusy(false);
               }}
             >

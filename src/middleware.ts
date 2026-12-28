@@ -6,5 +6,5 @@ export default createMiddleware(routing);
 export const config = {
   // shiftcomply-demo is the ShiftComply demo app. It has its own layout and its own translations (src/shiftcomply/lib/i18n.tsx).
   // compliance-demo is the Advisorly compliance demo app (English only, src/compliance).
-  matcher: ["/((?!api|_next|_vercel|shiftcomply-demo|compliance-demo|.*\\..*).*)"],
+  matcher: ["/((?!api|ingest|_next|_vercel|shiftcomply-demo|compliance-demo|.*\\..*).*)"],
 };

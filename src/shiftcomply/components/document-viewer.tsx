@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import posthog from "posthog-js";
 import { Download, FileText, Trash2, Upload } from "lucide-react";
 import { Button, ConfirmModal, Modal } from "./ui";
 import { useStore, type DocumentVersion } from "@/shiftcomply/lib/store";
@@ -51,7 +52,10 @@ export function DocumentViewer({
 
   const download = async () => {
     const u = await documentUrl(doc, { version: version ?? undefined, download: true });
-    if (u) window.location.href = u;
+    if (u) {
+      posthog.capture("shiftcomply_document_downloaded", { document_type: doc.type });
+      window.location.href = u;
+    }
   };
 
   return (

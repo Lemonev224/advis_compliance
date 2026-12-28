@@ -1,10 +1,11 @@
 "use client";
 
 import { useEffect } from "react";
+import posthog from "posthog-js";
 import { AlertTriangle, RotateCcw } from "lucide-react";
 
 export default function ErrorPage({ error, reset }: { error: Error & { digest?: string }; reset: () => void }) {
-  useEffect(() => { console.error(error); }, [error]);
+  useEffect(() => { console.error(error); posthog.captureException(error); }, [error]);
   return (
     <div className="card mx-auto mt-10 flex max-w-lg flex-col items-center gap-3 px-6 py-10 text-center">
       <span className="inline-flex size-12 items-center justify-center rounded-full bg-bad-bg text-bad-fg"><AlertTriangle className="size-6" aria-hidden /></span>

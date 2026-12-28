@@ -1,4 +1,5 @@
-import { NextResponse, type NextRequest } from "next/server";
+import { NextResponse, after, type NextRequest } from "next/server";
+import { flushServerLogs, serverLog } from "@/lib/posthog-logs";
 import { DEFAULT_DEMO_CODE, DEMO_COOKIE, DEMO_DAYS } from "@/shiftcomply/lib/demo";
 import { LANG_COOKIE, toLang } from "@/shiftcomply/lib/lang";
 
@@ -12,9 +13,13 @@ export async function POST(request: NextRequest) {
   // A short pause makes guessing codes slow.
   await new Promise((r) => setTimeout(r, 400));
   if (code.toLowerCase() !== expected.toLowerCase()) {
+    serverLog("warn", "Demo access code rejected", { demo: "shiftcomply", route: "/api/shiftcomply-demo" });
+    after(flushServerLogs);
     return NextResponse.json({ ok: false }, { status: 401 });
   }
 
+  serverLog("info", "Demo access granted", { demo: "shiftcomply", route: "/api/shiftcomply-demo" });
+  after(flushServerLogs);
   const res = NextResponse.json({ ok: true });
   res.cookies.set(DEMO_COOKIE, "1", {
     httpOnly: true,

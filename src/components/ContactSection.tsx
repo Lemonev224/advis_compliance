@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
+import posthog from "posthog-js";
 
 const ease = [0.16, 1, 0.3, 1] as const;
 
@@ -40,12 +41,14 @@ export function ContactSection() {
         throw new Error(data.message || t("form.genericError"));
       }
 
+      posthog.capture("contact_form_submitted", { has_company: Boolean(company.trim()), has_message: Boolean(message.trim()) });
       setStatus("success");
       setName("");
       setEmail("");
       setCompany("");
       setMessage("");
     } catch (err) {
+      posthog.capture("contact_form_failed");
       setStatus("error");
       setErrorMsg(err instanceof Error ? err.message : t("form.genericError"));
     }

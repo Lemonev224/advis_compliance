@@ -1,6 +1,7 @@
 "use client";
 
 import { Download } from "lucide-react";
+import posthog from "posthog-js";
 import { useToast } from "@/compliance/components/Toast";
 
 export function toCsv(rows: Record<string, string | number | null | undefined>[]): string {
@@ -14,6 +15,7 @@ export function toCsv(rows: Record<string, string | number | null | undefined>[]
 }
 
 export function downloadCsv(filename: string, rows: Record<string, string | number | null | undefined>[]) {
+  posthog.capture("demo_csv_exported", { demo: "compliance", filename, row_count: rows.length });
   const blob = new Blob(["﻿" + toCsv(rows)], { type: "text/csv;charset=utf-8" }); // BOM so Excel reads accents
   const url = URL.createObjectURL(blob);
   const a = Object.assign(document.createElement("a"), { href: url, download: filename });

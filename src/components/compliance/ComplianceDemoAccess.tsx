@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { ArrowLeft, ArrowRight, FileCheck2, HardHat, Users } from "lucide-react";
 import { Link } from "@/i18n/navigation";
+import posthog from "posthog-js";
 
 /** The access-code form for the Advisorly compliance demo. A correct code opens /compliance-demo. */
 export function ComplianceDemoAccess() {
@@ -22,10 +23,12 @@ export function ComplianceDemoAccess() {
       body: JSON.stringify({ code }),
     }).catch(() => null);
     if (res?.ok) {
+      posthog.capture("demo_access_granted", { demo: "compliance" });
       // Full page load: the demo app has its own layout.
       window.location.assign("/compliance-demo");
       return;
     }
+    posthog.capture("demo_access_failed", { demo: "compliance", reason: res?.status === 401 ? "wrong_code" : "error" });
     setError(res?.status === 401 ? t("wrong") : t("failed"));
     setBusy(false);
   };
