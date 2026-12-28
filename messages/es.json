@@ -1,14 +1,14 @@
 {
   "meta": {
-    "title": "Advisorly: consultoría de tecnología y automatización en Andorra y Barcelona",
-    "description": "Automatizamos los pedidos, presupuestos, reservas y papeleo que frenan a las empresas, y desarrollamos software a medida cuando las herramientas estándar no encajan. Cerca de Barcelona y en Andorra. Auditoría de procesos gratuita.",
+    "title": "Advisorly: consultoría de tecnología y automatización en Andorra",
+    "description": "Consultoría de tecnología con sede en Andorra. Conectamos vuestras herramientas, automatizamos tareas repetitivas y creamos software a medida. Auditoría gratuita.",
     "keywords": [
       "automatización de procesos",
       "software a medida para empresas",
       "automatización para pymes",
-      "consultoría de automatización Barcelona",
+      "consultoría de automatización Andorra",
       "automatización Andorra",
-      "automatizar pedidos en el ERP",
+      "integración de sistemas para empresas",
       "automatización de reservas",
       "desarrollo de software a medida Andorra"
     ]
@@ -18,37 +18,40 @@
     "example": "Ejemplo",
     "process": "Proceso",
     "about": "Quiénes somos",
-    "bookCall": "Reserva una auditoría gratuita",
+    "bookCall": "Reservad una auditoría gratuita",
     "language": "Cambiar idioma",
     "openMenu": "Abrir menú",
     "closeMenu": "Cerrar menú"
   },
   "hero": {
     "title": "Tecnología que encaja con vuestra forma de trabajar.",
-    "text": "Somos una consultoría de tecnología en Andorra y Barcelona. Encontramos lo que frena vuestro negocio y conectamos, automatizamos o construimos lo que haga falta para arreglarlo.",
-    "replay": "Volver a ver la animación",
+    "text": "Somos una consultoría de tecnología con sede en Andorra. Quitamos a vuestro equipo el trabajo repetitivo, de las reservas y los mensajes a las facturas y los informes: conectamos las herramientas que tenéis o construimos lo que falta.",
     "panels": {
       "orders": "Seguimiento de pedidos",
       "bookings": "Reservas",
       "dashboard": "Panel",
       "portal": "Portal de clientes"
     },
-    "cta": "Reserva una auditoría gratuita"
+    "cta": "Reservad una auditoría gratuita"
   },
   "goals": {
     "title": "¿Queréis…",
     "items": [
       {
-        "title": "dejar de teclear pedidos dos veces?",
-        "text": "Los pedidos, las solicitudes de presupuesto y las facturas pasan del correo a vuestro sistema sin que nadie los vuelva a escribir."
+        "title": "dejar de teclear lo mismo dos veces?",
+        "text": "Las reservas, los pedidos y las facturas entran en vuestro sistema una sola vez, sin que nadie tenga que copiarlos."
       },
       {
         "title": "responder antes a los clientes?",
         "text": "Los mensajes de WhatsApp, Instagram y la web reciben respuesta a cualquier hora. Las reservas van directas a vuestro calendario."
       },
       {
-        "title": "ver en qué punto está todo?",
-        "text": "Pedidos, reservas, trabajos con retraso y facturas pendientes en una sola pantalla, sin tener que ir preguntando."
+        "title": "ver cómo va el negocio?",
+        "text": "Ventas, reservas y facturas pendientes en una sola pantalla, sin tener que ir preguntando."
+      },
+      {
+        "title": "que vuestras herramientas se entiendan entre sí?",
+        "text": "Reservas, pagos y contabilidad van siempre a la par, aunque sean de proveedores distintos."
       }
     ]
   },
@@ -57,25 +60,30 @@
     "items": [
       {
         "title": "Auditoría y asesoramiento",
-        "text": "Analizamos cómo se mueve hoy el trabajo y os decimos qué arreglar primero. Si algo no hace falta arreglarlo, también os lo decimos."
+        "text": "Analizamos cómo se mueve hoy el trabajo y os decimos qué arreglar primero. Si hay algo que no hace falta arreglar, también os lo decimos.",
+        "example": "Descubrís que las mismas cifras se escriben en tres sitios."
       },
       {
         "title": "Automatización e integración",
-        "text": "Conectamos las herramientas que ya usáis, desde el correo y WhatsApp hasta el ERP, el calendario y la contabilidad."
+        "text": "Conectamos las herramientas que ya usáis, desde el correo y WhatsApp hasta los sistemas de reservas, cobros y contabilidad.",
+        "example": "Entra una reserva, se actualiza el calendario y el cliente recibe la confirmación."
       },
       {
         "title": "Software a medida",
-        "text": "Cuando nada estándar encaja, lo construimos: seguimiento de pedidos, aprobaciones, portales de clientes y herramientas internas."
+        "text": "Cuando las herramientas ya hechas no encajan, construimos una que sí: portales de clientes, aprobaciones, paneles y herramientas internas.",
+        "example": "El equipo pide, aprueba y consulta los turnos desde el móvil."
       },
       {
         "title": "Acompañamiento continuo",
-        "text": "Seguimos con vosotros tras el lanzamiento para supervisar, corregir y mejorar lo que hemos construido, cada mes."
+        "text": "Seguimos con vosotros tras el lanzamiento para supervisar, corregir y mejorar lo que hemos construido, cada mes.",
+        "example": "Un proveedor cambia el formato de sus facturas y adaptamos la herramienta."
       }
-    ]
+    ],
+    "exampleLabel": "Por ejemplo"
   },
   "example": {
-    "title": "Un pedido, del correo al ERP. La última palabra sigue siendo vuestra.",
-    "note": "Un ejemplo de lo que construiríamos para un fabricante. Los nombres y las cifras son inventados.",
+    "title": "Un pedido, del correo a vuestro sistema. La última palabra sigue siendo vuestra.",
+    "note": "Un ejemplo de lo que construiríamos. Los nombres y las cifras son inventados.",
     "emailTitle": "Llega el correo",
     "emailText": "Buenos días, adjunto el pedido. Lo necesitamos para el día 12, si es posible. Gracias, Marta",
     "checkTitle": "Cada línea se lee y se comprueba",
@@ -90,11 +98,22 @@
     "confirm": "Sí, confirmar el precio",
     "confirmed": "Precio confirmado por vosotros.",
     "undo": "Deshacer",
-    "erpTitle": "El ERP está al día",
+    "systemTitle": "Vuestro sistema está al día",
     "order": "Pedido 4821",
     "waiting": "A la espera de vuestra respuesta",
-    "created": "Creado en el ERP, sin teclear nada",
+    "created": "Creado en vuestro sistema, sin teclear nada",
     "rule": "No se crea nada hasta que una persona resuelve la duda. Los pedidos sin dudas pasan directamente."
+  },
+  "who": {
+    "title": "Para negocios con días intensos y papeleo que se acumula.",
+    "text": "Trabajamos con hoteles, restaurantes y otros negocios de todo tipo. Lo que importa no es el sector, sino cómo se hace el trabajo.",
+    "listTitle": "Seguramente podemos ayudaros si…",
+    "items": [
+      "las reservas o los pedidos os llegan por varios canales",
+      "alguien copia las mismas cifras de una herramienta a otra",
+      "los mensajes se quedan sin respuesta en las horas punta",
+      "cerrar el mes lleva días"
+    ]
   },
   "process": {
     "title": "Nuestro proceso",
@@ -108,7 +127,7 @@
       {
         "time": "1 página",
         "title": "Plan",
-        "text": "Qué arreglar primero, qué ahorra y un precio cerrado antes de empezar."
+        "text": "Qué arreglar primero, cuánto ahorra y un precio cerrado antes de empezar."
       },
       {
         "time": "2–3 semanas",
@@ -124,56 +143,82 @@
   },
   "about": {
     "title": "Habláis con quienes lo construyen.",
-    "text": "Advisorly está dirigida por sus fundadores. Las personas de vuestra primera llamada son las que diseñan, construyen y cuidan vuestro software. Tenemos la sede en Andorra y trabajamos en toda la zona de Barcelona, en castellano e inglés.",
+    "text": "Advisorly está dirigida por sus fundadores. Las personas de vuestra primera llamada son las que diseñan, construyen y cuidan vuestro software. Tenemos la sede en Andorra y trabajamos en castellano e inglés.",
     "imageAlt": "Andorra la Vella vista desde arriba"
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "title": "¿Cuánto cuesta?",
+        "text": "Depende de lo que haya que hacer. La auditoría es gratis y tenéis un precio cerrado antes de empezar."
+      },
+      {
+        "title": "¿Tenemos que cambiar las herramientas que usamos?",
+        "text": "Normalmente no. Empezamos por conectar lo que ya tenéis y solo construimos algo nuevo cuando nada de lo que existe encaja."
+      },
+      {
+        "title": "¿Cuánto se tarda?",
+        "text": "La auditoría dura una hora. A partir de ahí, una primera versión que funciona suele tardar entre dos y tres semanas."
+      },
+      {
+        "title": "¿Qué pasa si algo falla?",
+        "text": "Con el acompañamiento continuo supervisamos lo que hemos construido, lo corregimos y lo mejoramos cada mes. Habláis con quienes lo han hecho."
+      }
+    ]
   },
   "contact": {
     "title": "¿Cuál es la parte más caótica de vuestra semana?",
     "text": "Contádnosla. La primera hora es gratis, en persona o en línea, y sin compromiso.",
     "form": {
       "name": "Nombre",
-      "namePlaceholder": "Tu nombre",
+      "namePlaceholder": "Vuestro nombre",
       "email": "Correo electrónico",
-      "emailPlaceholder": "tu@negocio.com",
+      "emailPlaceholder": "nombre@negocio.com",
       "company": "Nombre del negocio",
       "companyPlaceholder": "Vuestro negocio",
       "phone": "Teléfono",
       "phonePlaceholder": "Opcional",
-      "size": "Número de trabajadores",
-      "sizeOptions": [
-        "1–10",
-        "11–50",
-        "51–150",
-        "Más de 150"
-      ],
-      "problem": "Problema principal",
+      "problem": "Problema principal (opcional)",
       "problemOptions": [
-        "Pedidos y presupuestos",
         "Reservas y mensajes de clientes",
         "Facturas y documentos",
-        "Una solución a medida",
-        "Aún no lo sé"
-      ],
-      "location": "Ubicación",
-      "locationOptions": [
-        "Zona de Barcelona",
-        "Andorra",
-        "Resto de España",
-        "Otro lugar"
+        "Pedidos y existencias",
+        "Informes y cifras",
+        "Herramientas que no se entienden entre sí",
+        "Otra cosa, o aún no lo sé"
       ],
       "message": "¿Qué proceso os frena más?",
       "messagePlaceholder": "Opcional",
-      "select": "Elige una",
-      "submit": "Reservar mi auditoría gratuita",
+      "select": "Elegid una",
+      "submit": "Reservar la auditoría gratuita",
       "submitting": "Enviando…",
-      "success": "Gracias. Nos pondremos en contacto en un día laborable para buscar un momento.",
-      "genericError": "Algo ha fallado. Inténtalo de nuevo."
+      "success": "Gracias. Nos pondremos en contacto con vosotros en el plazo de un día laborable para acordar una hora.",
+      "genericError": "No se ha enviado el mensaje. Volved a intentarlo o escribidnos a {email}.",
+      "privacyNote": "Usamos vuestros datos para responderos. Consultad la <link>política de privacidad</link>."
     }
   },
   "footer": {
-    "terms": "Condiciones de uso",
+    "terms": "Aviso legal y condiciones",
     "privacy": "Política de privacidad",
-    "location": "Andorra y Barcelona",
+    "location": "Andorra",
     "rights": "Todos los derechos reservados."
+  },
+  "legal": {
+    "updated": "Última actualización: {date}",
+    "missing": "Pendiente de añadir",
+    "legalName": "Denominación social",
+    "address": "Domicilio social",
+    "companyRegister": "Número del Registro de Sociedades",
+    "tradeRegister": "Número del Registro de Comercio e Industria",
+    "taxId": "Número de registro tributario (NRT)",
+    "contents": "En esta página",
+    "summary": "En resumen",
+    "registerEntry": "{number} (libro {book}, folio {folio})"
+  },
+  "notFound": {
+    "title": "No encontramos esa página.",
+    "text": "Puede que la dirección sea incorrecta o que la página haya cambiado de sitio.",
+    "home": "Ir a la página de inicio"
   }
 }

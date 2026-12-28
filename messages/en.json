@@ -1,14 +1,14 @@
 {
   "meta": {
-    "title": "Advisorly: tech and automation consultancy in Andorra and Barcelona",
-    "description": "We automate the orders, quotes, bookings and paperwork that slow businesses down, and develop custom software when off-the-shelf tools don't fit. Based near Barcelona and in Andorra. Free workflow audit.",
+    "title": "Advisorly: tech and automation consultancy in Andorra",
+    "description": "Tech consultancy based in Andorra. We connect the tools you use, automate repetitive work and build custom software when nothing ready-made fits. Free audit.",
     "keywords": [
       "workflow automation",
       "custom business software",
       "process automation for SMEs",
-      "automation consultancy Barcelona",
+      "automation consultancy Andorra",
       "automation Andorra",
-      "ERP order entry automation",
+      "business system integration",
       "booking automation",
       "custom software development Andorra"
     ]
@@ -25,8 +25,7 @@
   },
   "hero": {
     "title": "Technology that fits the way you work.",
-    "text": "We're a tech consultancy in Andorra and Barcelona. We find what slows your business down, then connect, automate or build what's needed to fix it.",
-    "replay": "Play the animation again",
+    "text": "We're a tech consultancy based in Andorra. We take the repetitive work off your team, from bookings and messages to invoices and reports, by connecting the tools you have or building what's missing.",
     "panels": {
       "orders": "Order tracking",
       "bookings": "Bookings",
@@ -39,16 +38,20 @@
     "title": "Are you trying to…",
     "items": [
       {
-        "title": "stop typing orders twice?",
-        "text": "Purchase orders, quote requests and invoices go from your inbox into your system without anyone retyping them."
+        "title": "stop typing the same thing twice?",
+        "text": "Bookings, orders and invoices go into your system once, without anyone copying them across."
       },
       {
         "title": "answer customers sooner?",
         "text": "WhatsApp, Instagram and web messages get a reply at any hour. Bookings go straight into your calendar."
       },
       {
-        "title": "see where everything is?",
-        "text": "Orders, bookings, late jobs and unpaid invoices on one screen, so nobody has to ask around."
+        "title": "see how the business is doing?",
+        "text": "Sales, bookings and unpaid invoices on one screen, so nobody has to ask around."
+      },
+      {
+        "title": "get your tools to talk to each other?",
+        "text": "Bookings, payments and accounting stay in step, even when they come from different suppliers."
       }
     ]
   },
@@ -57,25 +60,30 @@
     "items": [
       {
         "title": "Audit and advice",
-        "text": "We map how work moves today and tell you what to fix first. If something doesn't need fixing, we say so."
+        "text": "We map how work moves today and tell you what to fix first. If something doesn't need fixing, we say so.",
+        "example": "You find out the same figures are typed into three places."
       },
       {
         "title": "Automation and integration",
-        "text": "We connect the tools you already use, from email and WhatsApp to your ERP, calendar and accounting."
+        "text": "We connect the tools you already use, from email and WhatsApp to your booking, payment and accounting systems.",
+        "example": "A booking comes in, the calendar updates and the customer gets a confirmation."
       },
       {
         "title": "Custom software",
-        "text": "When nothing off the shelf fits, we build it: order tracking, approvals, customer portals and internal tools."
+        "text": "When ready-made tools don't fit, we build one that does: customer portals, approvals, dashboards and internal tools.",
+        "example": "Staff request, approve and check shifts from their phone."
       },
       {
         "title": "Ongoing support",
-        "text": "We stay after launch to monitor, fix and improve what we built, every month."
+        "text": "We stay after launch to monitor, fix and improve what we built, every month.",
+        "example": "A supplier changes its invoice layout and we adjust the tool."
       }
-    ]
+    ],
+    "exampleLabel": "For example"
   },
   "example": {
-    "title": "One order, from inbox to ERP. You still have the last word.",
-    "note": "An example of something we'd build for a manufacturer. The names and figures are made up.",
+    "title": "One order, from inbox to your system. You still have the last word.",
+    "note": "An example of something we'd build. The names and figures are made up.",
     "emailTitle": "The email arrives",
     "emailText": "Good morning, order attached. We need it by the 12th if possible. Thanks, Marta",
     "checkTitle": "Every line is read and checked",
@@ -90,11 +98,22 @@
     "confirm": "Yes, confirm the price",
     "confirmed": "Price confirmed by you.",
     "undo": "Undo",
-    "erpTitle": "The ERP is up to date",
+    "systemTitle": "Your system is up to date",
     "order": "Order 4821",
     "waiting": "Waiting for your answer",
-    "created": "Created in the ERP, nothing retyped",
+    "created": "Created in your system, nothing retyped",
     "rule": "Nothing is created until a person has cleared the question. Orders with nothing to query go straight through."
+  },
+  "who": {
+    "title": "For businesses where the day is busy and the admin piles up.",
+    "text": "We work with hotels, restaurants and other businesses of all kinds. What matters is not the sector but how the work gets done.",
+    "listTitle": "We can probably help if…",
+    "items": [
+      "bookings or orders reach you from several places",
+      "someone copies the same figures from one tool to another",
+      "messages go unanswered when you're at your busiest",
+      "closing the month takes days"
+    ]
   },
   "process": {
     "title": "Our process",
@@ -124,8 +143,29 @@
   },
   "about": {
     "title": "You talk to the people who build it.",
-    "text": "Advisorly is led by its founders. The people on your first call are the ones who design, build and look after your software. We're based in Andorra and work across the Barcelona area, in Spanish and English.",
+    "text": "Advisorly is led by its founders. The people on your first call are the ones who design, build and look after your software. We're based in Andorra and work in Spanish and English.",
     "imageAlt": "Andorra la Vella seen from above"
+  },
+  "faq": {
+    "title": "Common questions",
+    "items": [
+      {
+        "title": "How much does it cost?",
+        "text": "It depends on what needs doing. The audit is free, and you get a fixed price before any work starts."
+      },
+      {
+        "title": "Do we have to change the tools we use?",
+        "text": "Usually not. We start by connecting what you already have, and only build something new when nothing ready-made fits."
+      },
+      {
+        "title": "How long does it take?",
+        "text": "The audit takes an hour. A first working version usually takes two to three weeks from there."
+      },
+      {
+        "title": "What happens if something breaks?",
+        "text": "With ongoing support, we monitor what we built, fix it and keep improving it every month. You talk to the people who made it."
+      }
+    ]
   },
   "contact": {
     "title": "What's the messiest part of your week?",
@@ -139,41 +179,46 @@
       "companyPlaceholder": "Your business",
       "phone": "Phone",
       "phonePlaceholder": "Optional",
-      "size": "Number of staff",
-      "sizeOptions": [
-        "1–10",
-        "11–50",
-        "51–150",
-        "More than 150"
-      ],
-      "problem": "Main problem",
+      "problem": "Main problem (optional)",
       "problemOptions": [
-        "Orders and quotes",
         "Bookings and customer messages",
         "Invoices and documents",
-        "A custom solution",
-        "Not sure yet"
+        "Orders and stock",
+        "Reports and figures",
+        "Tools that don't work together",
+        "Something else, or not sure yet"
       ],
-      "location": "Location",
-      "locationOptions": [
-        "Barcelona area",
-        "Andorra",
-        "Rest of Spain",
-        "Elsewhere"
-      ],
-      "message": "Which workflow slows you down most?",
+      "message": "Which task slows you down most?",
       "messagePlaceholder": "Optional",
       "select": "Choose one",
       "submit": "Book my free audit",
       "submitting": "Sending…",
       "success": "Thanks. We'll be in touch within one working day to find a time.",
-      "genericError": "Something went wrong. Please try again."
+      "genericError": "Your message wasn't sent. Please try again, or email us at {email}.",
+      "privacyNote": "We use your details to reply to you. Read our <link>privacy policy</link>."
     }
   },
   "footer": {
-    "terms": "Terms of use",
+    "terms": "Legal notice and terms",
     "privacy": "Privacy policy",
-    "location": "Andorra and Barcelona",
+    "location": "Andorra",
     "rights": "All rights reserved."
+  },
+  "legal": {
+    "updated": "Last updated: {date}",
+    "missing": "To be added",
+    "legalName": "Registered name",
+    "address": "Registered address",
+    "companyRegister": "Companies Register number",
+    "tradeRegister": "Trade and Industry Register number",
+    "taxId": "Tax number (NRT)",
+    "contents": "On this page",
+    "summary": "In short",
+    "registerEntry": "{number} (book {book}, folio {folio})"
+  },
+  "notFound": {
+    "title": "We can't find that page.",
+    "text": "The address may be wrong, or the page may have moved.",
+    "home": "Go to the homepage"
   }
 }

@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { delay } from "./styles";
 
 /* Flat drawings for the services, in the same language as the hero: papers, envelopes, messages,
    calendars and finished screens, in the logo colours. All are decoration, so
@@ -71,11 +72,13 @@ export const AuditArt = () => (
         <Box x={x + 12} y={y + 29} w={22} h={6} r={3} c={GREY} />
       </g>
     ))}
+    <g className="art-search">
     <path d="M221 193l42 38" stroke={INK} strokeWidth="16" strokeLinecap="round" />
     <circle cx="180" cy="156" r="56" fill={WHITE} stroke={INK} strokeWidth="9" />
     <Box x={146} y={128} w={68} h={58} r={9} c={CYAN} />
     <Box x={160} y={144} w={40} h={7} r={3.5} c={INK} />
     <Box x={160} y={161} w={25} h={7} r={3.5} c={INK} />
+    </g>
     </Move>
   </Art>
 );
@@ -83,7 +86,7 @@ export const AuditArt = () => (
 /* Everything that comes in, joined to one place */
 export const ConnectArt = () => (
   <Art>
-    <path d="M100 47h54a24 24 0 0 1 24 24v25a24 24 0 0 0 24 24h30M100 120h132M100 194h54a24 24 0 0 0 24-24v-26a24 24 0 0 1 24-24h30" fill="none" stroke={BLUE} strokeWidth="5" />
+    <path className="art-wire" pathLength={1} d="M100 47h54a24 24 0 0 1 24 24v25a24 24 0 0 0 24 24h30M100 120h132M100 194h54a24 24 0 0 0 24-24v-26a24 24 0 0 1 24-24h30" fill="none" stroke={BLUE} strokeWidth="5" />
     <Envelope x={34} y={24} />
     <Message x={34} y={94} />
     <Calendar x={35} y={166} />
@@ -94,7 +97,7 @@ export const ConnectArt = () => (
       <g key={y}>
         <Box x={250} y={y} w={106} h={30} r={6} c={WHITE} />
         <Box x={260} y={y + 11} w={[46, 34, 52][n]} h={8} r={4} c={INK} />
-        <Tick x={330} y={y + 6} size={18} />
+        <g className="art-pop" style={delay(6 + n * 2)}><Tick x={330} y={y + 6} size={18} /></g>
       </g>
     ))}
   </Art>
@@ -110,7 +113,7 @@ export const BuildArt = () => (
     {[98, 120, 142, 164].map((y, n) => <Box key={y} x={58} y={y} w={[70, 54, 64, 40][n]} h={9} r={4.5} c={n ? MID : BLUE} />)}
     <Box x={156} y={82} w={104} h={50} r={6} c={BLUE} />
     <rect x="157.5" y="145.5" width="101" height="45" rx="6" fill="none" stroke={BLUE} strokeWidth="3" strokeDasharray="7 7" />
-    <Move x={188} y={134} turn={-9}><Box x={0} y={0} w={102} h={46} r={6} c={CYAN} /><Box x={14} y={15} w={50} h={8} r={4} c={INK} /><Box x={14} y={28} w={32} h={6} r={3} c={INK} /></Move>
+    <g className="art-slot"><Move x={188} y={134} turn={-9}><Box x={0} y={0} w={102} h={46} r={6} c={CYAN} /><Box x={14} y={15} w={50} h={8} r={4} c={INK} /><Box x={14} y={28} w={32} h={6} r={3} c={INK} /></Move></g>
     <Box x={302} y={48} w={78} h={156} r={14} c={INK} />
     <Box x={308} y={54} w={66} h={144} r={9} c={WHITE} />
     <circle cx="341" cy="84" r="15" fill={CYAN} />
@@ -124,10 +127,12 @@ export const SupportArt = () => (
   <Art>
     <Box x={40} y={30} w={270} h={180} r={12} c={PALE} />
     <Box x={60} y={50} w={82} h={10} r={5} c={INK} />
-    {[46, 62, 58, 82, 98, 118].map((h, n) => <Box key={n} x={62 + n * 38} y={192 - h} w={26} h={h} r={4} c={n === 5 ? CYAN : BLUE} />)}
+    {[46, 62, 58, 82, 98, 118].map((h, n) => <g key={n} className="art-bar" style={delay(n)}><Box x={62 + n * 38} y={192 - h} w={26} h={h} r={4} c={n === 5 ? CYAN : BLUE} /></g>)}
     <circle cx="308" cy="82" r="54" fill={WHITE} />
+    <g className="art-turn">
     <path d="M308 44a38 38 0 1 1-35 23" fill="none" stroke={TEAL} strokeWidth="10" strokeLinecap="round" />
     <path d="M261 78l8-24 20 15z" fill={TEAL} />
+    </g>
     <path d="M292 83l12 12 22-24" fill="none" stroke={INK} strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
   </Art>
 );

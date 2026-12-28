@@ -3,7 +3,10 @@ import localFont from "next/font/local";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
+import { company } from "@/content/company";
+import { contactEmail } from "@/content/contact";
 import { routing } from "@/i18n/routing";
+import { BASE_URL, alternates, localeUrl } from "@/i18n/urls";
 import "@/app/globals.css";
 
 // Inter Tight (variable, 100–900), self-hosted so builds never depend on Google Fonts.
@@ -15,12 +18,6 @@ const interTight = localFont({
   display: "swap",
   variable: "--font-inter-tight",
 });
-
-const BASE_URL = "https://www.advisorly.tech";
-
-// Default locale has no prefix ("as-needed"); the others live under /<locale>.
-const localeUrl = (locale: string) =>
-  locale === routing.defaultLocale ? BASE_URL : `${BASE_URL}/${locale}`;
 
 const ogLocale: Record<string, string> = { ca: "ca_AD", es: "es_ES", en: "en_GB" };
 
@@ -59,13 +56,7 @@ export async function generateMetadata({
       shortcut: "/favicon.ico?v=2",
       apple: [{ url: "/apple-icon.png?v=2", type: "image/png", sizes: "180x180" }],
     },
-    alternates: {
-      canonical: url,
-      languages: {
-        ...Object.fromEntries(routing.locales.map((l) => [l, localeUrl(l)])),
-        "x-default": BASE_URL,
-      },
-    },
+    alternates: alternates(locale),
     openGraph: {
       title,
       description,
@@ -99,14 +90,16 @@ const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: "Advisorly",
+  legalName: company.legalName,
+  taxID: company.taxId,
   url: "https://www.advisorly.tech",
   logo: "https://www.advisorly.tech/logo.png",
-  areaServed: ["Andorra", "Catalonia"],
+  areaServed: "Andorra",
   description:
-    "Advisorly is a hands-on tech and automation consultancy for small and mid-sized businesses in Andorra and Catalonia. We automate orders, bookings and admin, and run it every month.",
+    "Advisorly is a hands-on tech and automation consultancy for small and mid-sized businesses in Andorra. We automate orders, bookings and admin, and support it every month.",
   contactPoint: {
     "@type": "ContactPoint",
-    email: "contact@advisorly.uk",
+    email: contactEmail,
     contactType: "customer service",
   },
 };

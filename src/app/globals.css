@@ -39,12 +39,146 @@ button {
   color: #ffffff;
 }
 
+/* ---------- Animations ----------
+   Each plays once. ScrollMotion.tsx sets data-state to "wait" while an element is
+   below the screen and "in" when it arrives; --beat staggers neighbours. */
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(26px); }
+}
+@keyframes grow-x {
+  from { transform: scaleX(0); }
+}
+@keyframes grow-y {
+  from { transform: scaleY(0); }
+}
+@keyframes pop {
+  from { opacity: 0; transform: scale(0.3); }
+  65% { opacity: 1; transform: scale(1.12); }
+}
+@keyframes photo {
+  from { transform: scale(1.12); }
+}
+@keyframes wire {
+  from { stroke-dasharray: 1; stroke-dashoffset: 1; }
+  to { stroke-dasharray: 1; stroke-dashoffset: 0; }
+}
+@keyframes search {
+  from { transform: translate(-96px, -72px); }
+  45% { transform: translate(64px, -72px); }
+}
+@keyframes slot {
+  from { opacity: 0; transform: translate(70px, -80px) rotate(24deg); }
+}
+@keyframes turn {
+  from { transform: rotate(-300deg); }
+}
+
+:root {
+  --settle: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* The hero text is on screen from the start */
+.enter {
+  animation: rise 0.7s var(--settle) calc(var(--beat, 0) * 0.1s) backwards;
+}
+
+[data-animate="rise"][data-state="wait"],
+[data-animate="steps"][data-state="wait"] .step,
+[data-animate="line"][data-state="wait"] {
+  opacity: 0;
+}
+[data-animate="rise"][data-state="in"] {
+  animation: rise 0.7s var(--settle) calc(var(--beat, 0) * 0.1s) backwards;
+}
+[data-state="in"] .grow-x {
+  transform-origin: left;
+  animation: grow-x 0.8s var(--settle) calc(var(--beat, 0) * 0.1s + 0.15s) backwards;
+}
+[data-state="in"] .pop {
+  animation: pop 0.45s ease-out calc(var(--beat, 0) * 0.1s + 0.15s) backwards;
+}
+.pop-now {
+  animation: pop 0.4s ease-out backwards;
+}
+
+/* Example: email, then checks line by line, then the result */
+[data-animate="steps"][data-state="in"] .step {
+  animation: rise 0.5s var(--settle) calc(var(--beat, 0) * 0.09s) backwards;
+}
+
+/* Process: number, text, then the line to the next step */
+[data-animate="line"][data-state="in"] .rise-in {
+  animation: rise 0.6s var(--settle) calc(var(--beat, 0) * 0.1s + 0.2s) backwards;
+}
+[data-animate="line"][data-state="in"] .draw {
+  transform-origin: top;
+  animation: grow-y 0.5s ease-in-out calc(var(--beat, 0) * 0.1s + 0.25s) backwards;
+}
+@media (min-width: 1024px) {
+  [data-animate="line"][data-state="in"] .draw {
+    transform-origin: left;
+    animation-name: grow-x;
+  }
+}
+
+[data-animate="photo"][data-state="in"] img {
+  animation: photo 1.6s var(--settle) backwards;
+}
+
+/* Service drawings */
+[data-state="in"] .art-search {
+  animation: search 1.8s ease-in-out 0.4s backwards;
+}
+[data-state="in"] .art-wire {
+  animation: wire 1s ease-in-out 0.4s backwards;
+}
+[data-state="in"] :is(.art-pop, .art-bar, .art-slot, .art-turn) {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+[data-state="in"] .art-pop {
+  animation: pop 0.4s ease-out calc(var(--beat, 0) * 0.1s + 0.6s) backwards;
+}
+[data-state="in"] .art-slot {
+  animation: slot 0.9s var(--settle) 0.6s backwards;
+}
+[data-state="in"] .art-bar {
+  transform-origin: bottom;
+  animation: grow-y 0.6s var(--settle) calc(var(--beat, 0) * 0.08s + 0.4s) backwards;
+}
+[data-state="in"] .art-turn {
+  transform-box: view-box;
+  transform-origin: 308px 82px;
+  animation: turn 1.2s var(--settle) 0.7s backwards;
+}
+
+/* Questions open smoothly where the browser supports it, instantly elsewhere */
+.faq {
+  interpolate-size: allow-keywords;
+}
+.faq::details-content {
+  height: 0;
+  overflow: clip;
+  transition: height 0.3s ease, content-visibility 0.3s allow-discrete;
+}
+.faq[open]::details-content {
+  height: auto;
+}
+.faq-icon {
+  transition: transform 0.3s ease;
+}
+.faq[open] .faq-icon {
+  transform: rotate(45deg);
+}
+
 /* Respect reduced-motion preference globally */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
     animation-duration: 0.001ms !important;
+    animation-delay: 0s !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
     scroll-behavior: auto !important;

@@ -1,14 +1,14 @@
 {
   "meta": {
-    "title": "Advisorly: consultoria de tecnologia i automatització a Andorra i Barcelona",
-    "description": "Automatitzem les comandes, els pressupostos, les reserves i la paperassa que frenen les empreses, i desenvolupem programari a mida quan les eines estàndard no encaixen. A prop de Barcelona i a Andorra. Auditoria de processos gratuïta.",
+    "title": "Advisorly: consultoria de tecnologia i automatització a Andorra",
+    "description": "Consultoria de tecnologia amb seu a Andorra. Connectem les vostres eines, automatitzem tasques repetitives i creem programari a mida. Auditoria gratuïta.",
     "keywords": [
       "automatització de processos",
       "programari a mida per a empreses",
       "automatització per a pimes",
-      "consultoria d'automatització Barcelona",
+      "consultoria d'automatització Andorra",
       "automatització Andorra",
-      "automatitzar comandes a l'ERP",
+      "integració de sistemes per a empreses",
       "automatització de reserves",
       "desenvolupament de programari a mida Andorra"
     ]
@@ -18,37 +18,40 @@
     "example": "Exemple",
     "process": "Procés",
     "about": "Qui som",
-    "bookCall": "Reserva una auditoria gratuïta",
+    "bookCall": "Reserveu una auditoria gratuïta",
     "language": "Canvia l'idioma",
     "openMenu": "Obre el menú",
     "closeMenu": "Tanca el menú"
   },
   "hero": {
     "title": "Tecnologia que encaixa amb la vostra manera de treballar.",
-    "text": "Som una consultoria de tecnologia a Andorra i Barcelona. Trobem el que frena el vostre negoci i connectem, automatitzem o construïm el que calgui per arreglar-ho.",
-    "replay": "Torna a veure l'animació",
+    "text": "Som una consultoria de tecnologia amb seu a Andorra. Traiem al vostre equip la feina repetitiva, de les reserves i els missatges a les factures i els informes: connectem les eines que teniu o construïm el que falta.",
     "panels": {
       "orders": "Seguiment de comandes",
       "bookings": "Reserves",
       "dashboard": "Tauler",
       "portal": "Portal de clients"
     },
-    "cta": "Reserva una auditoria gratuïta"
+    "cta": "Reserveu una auditoria gratuïta"
   },
   "goals": {
     "title": "Voleu…",
     "items": [
       {
-        "title": "deixar de teclejar comandes dues vegades?",
-        "text": "Les comandes, les sol·licituds de pressupost i les factures passen del correu al vostre sistema sense que ningú les torni a escriure."
+        "title": "deixar de teclejar el mateix dues vegades?",
+        "text": "Les reserves, les comandes i les factures entren al vostre sistema una sola vegada, sense que ningú les hagi de copiar."
       },
       {
         "title": "respondre abans als clients?",
         "text": "Els missatges de WhatsApp, Instagram i el web reben resposta a qualsevol hora. Les reserves van directes al vostre calendari."
       },
       {
-        "title": "veure en quin punt és tot?",
-        "text": "Comandes, reserves, feines endarrerides i factures pendents en una sola pantalla, sense haver d'anar preguntant."
+        "title": "veure com va el negoci?",
+        "text": "Vendes, reserves i factures pendents en una sola pantalla, sense haver d'anar preguntant."
+      },
+      {
+        "title": "que les vostres eines s'entenguin entre elles?",
+        "text": "Reserves, pagaments i comptabilitat van sempre a l'una, encara que siguin de proveïdors diferents."
       }
     ]
   },
@@ -57,25 +60,30 @@
     "items": [
       {
         "title": "Auditoria i assessorament",
-        "text": "Analitzem com es mou avui la feina i us diem què cal arreglar primer. Si alguna cosa no cal arreglar-la, també us ho diem."
+        "text": "Analitzem com es mou avui la feina i us diem què cal arreglar primer. Si hi ha alguna cosa que no cal arreglar, també us ho diem.",
+        "example": "Descobriu que les mateixes xifres s'escriuen en tres llocs."
       },
       {
         "title": "Automatització i integració",
-        "text": "Connectem les eines que ja feu servir, des del correu i WhatsApp fins a l'ERP, el calendari i la comptabilitat."
+        "text": "Connectem les eines que ja feu servir, des del correu i WhatsApp fins als sistemes de reserves, cobraments i comptabilitat.",
+        "example": "Entra una reserva, s'actualitza el calendari i el client rep la confirmació."
       },
       {
         "title": "Programari a mida",
-        "text": "Quan res estàndard no encaixa, ho construïm: seguiment de comandes, aprovacions, portals de clients i eines internes."
+        "text": "Quan les eines ja fetes no encaixen, en construïm una que sí: portals de clients, aprovacions, taulers i eines internes.",
+        "example": "L'equip demana, aprova i consulta els torns des del mòbil."
       },
       {
         "title": "Acompanyament continu",
-        "text": "Continuem amb vosaltres després del llançament per supervisar, corregir i millorar el que hem construït, cada mes."
+        "text": "Continuem amb vosaltres després del llançament per supervisar, corregir i millorar el que hem construït, cada mes.",
+        "example": "Un proveïdor canvia el format de les factures i adaptem l'eina."
       }
-    ]
+    ],
+    "exampleLabel": "Per exemple"
   },
   "example": {
-    "title": "Una comanda, del correu a l'ERP. L'última paraula continua sent vostra.",
-    "note": "Un exemple del que construiríem per a un fabricant. Els noms i les xifres són inventats.",
+    "title": "Una comanda, del correu al vostre sistema. L'última paraula continua sent vostra.",
+    "note": "Un exemple del que construiríem. Els noms i les xifres són inventats.",
     "emailTitle": "Arriba el correu",
     "emailText": "Bon dia, adjunto la comanda. La necessitem per al dia 12, si és possible. Gràcies, Marta",
     "checkTitle": "Cada línia es llegeix i es comprova",
@@ -90,11 +98,22 @@
     "confirm": "Sí, confirma el preu",
     "confirmed": "Preu confirmat per vosaltres.",
     "undo": "Desfés",
-    "erpTitle": "L'ERP està al dia",
+    "systemTitle": "El vostre sistema està al dia",
     "order": "Comanda 4821",
     "waiting": "A l'espera de la vostra resposta",
-    "created": "Creada a l'ERP, sense teclejar res",
+    "created": "Creada al vostre sistema, sense teclejar res",
     "rule": "No es crea res fins que una persona resol el dubte. Les comandes sense dubtes passen directament."
+  },
+  "who": {
+    "title": "Per a negocis amb dies intensos i paperassa que s'acumula.",
+    "text": "Treballem amb hotels, restaurants i altres negocis de tota mena. El que importa no és el sector, sinó com es fa la feina.",
+    "listTitle": "Segurament us podem ajudar si…",
+    "items": [
+      "les reserves o les comandes us arriben per diversos canals",
+      "algú copia les mateixes xifres d'una eina a una altra",
+      "els missatges es queden sense resposta a les hores punta",
+      "tancar el mes requereix dies"
+    ]
   },
   "process": {
     "title": "El nostre procés",
@@ -108,7 +127,7 @@
       {
         "time": "1 pàgina",
         "title": "Pla",
-        "text": "Què cal arreglar primer, què estalvia i un preu tancat abans de començar."
+        "text": "Què cal arreglar primer, quant estalvia i un preu tancat abans de començar."
       },
       {
         "time": "2–3 setmanes",
@@ -124,8 +143,29 @@
   },
   "about": {
     "title": "Parleu amb qui ho construeix.",
-    "text": "Advisorly està dirigida pels seus fundadors. Les persones de la vostra primera trucada són les que dissenyen, construeixen i cuiden el vostre programari. Tenim la seu a Andorra i treballem a tota la zona de Barcelona, en castellà i anglès.",
+    "text": "Advisorly està dirigida pels seus fundadors. Les persones de la vostra primera trucada són les que dissenyen, construeixen i mantenen el vostre programari. Tenim la seu a Andorra i treballem en castellà i anglès.",
     "imageAlt": "Andorra la Vella vista des de dalt"
+  },
+  "faq": {
+    "title": "Preguntes freqüents",
+    "items": [
+      {
+        "title": "Quant costa?",
+        "text": "Depèn del que calgui fer. L'auditoria és gratis i teniu un preu tancat abans de començar."
+      },
+      {
+        "title": "Hem de canviar les eines que fem servir?",
+        "text": "Normalment no. Comencem per connectar el que ja teniu i només construïm una cosa nova quan res del que existeix no encaixa."
+      },
+      {
+        "title": "Quant de temps es triga?",
+        "text": "L'auditoria dura una hora. A partir d'aquí, una primera versió que funciona sol trigar entre dues i tres setmanes."
+      },
+      {
+        "title": "Què passa si alguna cosa falla?",
+        "text": "Amb l'acompanyament continu supervisem el que hem construït, ho corregim i ho millorem cada mes. Parleu amb qui ho ha fet."
+      }
+    ]
   },
   "contact": {
     "title": "Quina és la part més caòtica de la vostra setmana?",
@@ -134,46 +174,51 @@
       "name": "Nom",
       "namePlaceholder": "El vostre nom",
       "email": "Correu electrònic",
-      "emailPlaceholder": "vosaltres@negoci.com",
+      "emailPlaceholder": "nom@negoci.com",
       "company": "Nom del negoci",
       "companyPlaceholder": "El vostre negoci",
       "phone": "Telèfon",
       "phonePlaceholder": "Opcional",
-      "size": "Nombre de treballadors",
-      "sizeOptions": [
-        "1–10",
-        "11–50",
-        "51–150",
-        "Més de 150"
-      ],
-      "problem": "Problema principal",
+      "problem": "Problema principal (opcional)",
       "problemOptions": [
-        "Comandes i pressupostos",
         "Reserves i missatges de clients",
         "Factures i documents",
-        "Una solució a mida",
-        "Encara no ho sé"
-      ],
-      "location": "Ubicació",
-      "locationOptions": [
-        "Zona de Barcelona",
-        "Andorra",
-        "Resta d'Espanya",
-        "Un altre lloc"
+        "Comandes i existències",
+        "Informes i xifres",
+        "Eines que no s'entenen entre elles",
+        "Una altra cosa, o encara no ho sé"
       ],
       "message": "Quin procés us frena més?",
       "messagePlaceholder": "Opcional",
       "select": "Trieu-ne una",
-      "submit": "Reserva la meva auditoria gratuïta",
+      "submit": "Reserva l'auditoria gratuïta",
       "submitting": "Enviant…",
-      "success": "Gràcies. Ens posarem en contacte en un dia laborable per trobar un moment.",
-      "genericError": "Alguna cosa no ha funcionat. Torneu-ho a provar."
+      "success": "Gràcies. Ens posarem en contacte amb vosaltres en el termini d'un dia laborable per acordar una hora.",
+      "genericError": "No s'ha enviat el missatge. Torneu-ho a provar o escriviu-nos a {email}.",
+      "privacyNote": "Fem servir les vostres dades per respondre-us. Consulteu la <link>política de privacitat</link>."
     }
   },
   "footer": {
-    "terms": "Condicions d'ús",
-    "privacy": "Política de privadesa",
-    "location": "Andorra i Barcelona",
+    "terms": "Avís legal i condicions",
+    "privacy": "Política de privacitat",
+    "location": "Andorra",
     "rights": "Tots els drets reservats."
+  },
+  "legal": {
+    "updated": "Última actualització: {date}",
+    "missing": "Pendent d'afegir",
+    "legalName": "Denominació social",
+    "address": "Domicili social",
+    "companyRegister": "Número del Registre de Societats",
+    "tradeRegister": "Número del Registre de Comerç i Indústria",
+    "taxId": "Número de registre tributari (NRT)",
+    "contents": "En aquesta pàgina",
+    "summary": "En resum",
+    "registerEntry": "{number} (llibre {book}, foli {folio})"
+  },
+  "notFound": {
+    "title": "No trobem aquesta pàgina.",
+    "text": "Pot ser que l'adreça sigui incorrecta o que la pàgina hagi canviat de lloc.",
+    "home": "Anar a la pàgina d'inici"
   }
 }

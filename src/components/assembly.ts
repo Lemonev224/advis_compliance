@@ -167,9 +167,9 @@ function plan(width: number, height: number, names: PanelNames) {
   return { panels: [orders, bookings, dashboard, phone], bookings, parts, cells, size, margin, head, artW };
 }
 
-export function createAssembly(canvas: HTMLCanvasElement, names: PanelNames, onDone: () => void) {
+export function createAssembly(canvas: HTMLCanvasElement, names: PanelNames) {
   const context = canvas.getContext("2d");
-  if (!context) return { play() {}, destroy() {} };
+  if (!context) return { destroy() {} };
   const ctx = context;
 
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -325,7 +325,6 @@ export function createAssembly(canvas: HTMLCanvasElement, names: PanelNames, onD
     last = now;
     draw();
     if (clock < END) frame = requestAnimationFrame(tick);
-    else onDone();
   }
 
   function play() {
@@ -366,7 +365,6 @@ export function createAssembly(canvas: HTMLCanvasElement, names: PanelNames, onD
   watch.observe(canvas);
 
   return {
-    play,
     destroy() {
       cancelAnimationFrame(frame);
       resize.disconnect();

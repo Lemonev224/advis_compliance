@@ -1,8 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { ChevronDown } from "lucide-react";
+import { Link } from "@/i18n/navigation";
+import { contactEmail } from "@/content/contact";
+import { track } from "@/lib/analytics";
 import { container } from "./styles";
 
 const field =
@@ -14,32 +17,23 @@ const emptyForm = {
   email: "",
   company: "",
   phone: "",
-  size: "",
   problem: "",
-  location: "",
   message: "",
 };
 
-type SelectKey = "size" | "problem" | "location";
-
 export function ContactSection() {
   const t = useTranslations("contact");
-  const selects: [SelectKey, string, string[]][] = [
-    ["size", t("form.size"), t.raw("form.sizeOptions") as string[]],
-    ["problem", t("form.problem"), t.raw("form.problemOptions") as string[]],
-    ["location", t("form.location"), t.raw("form.locationOptions") as string[]],
-  ];
+  const language = useLocale();
+  const problems = t.raw("form.problemOptions") as string[];
 
   const [form, setForm] = useState(emptyForm);
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
-  const [errorMsg, setErrorMsg] = useState("");
 
   const set = (k: keyof typeof form) => (v: string) => setForm((f) => ({ ...f, [k]: v }));
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setStatus("loading");
-    setErrorMsg("");
 
     try {
       const res = await fetch("https://api.web3forms.com/submit", {
@@ -52,19 +46,20 @@ export function ContactSection() {
           email: form.email,
           company: form.company,
           phone: form.phone,
-          company_size: form.size,
           main_problem: form.problem,
-          location: form.location,
           message: form.message,
         }),
       });
       const data = await res.json();
-      if (!data.success) throw new Error(data.message || t("form.genericError"));
+      if (!data.success) throw new Error(data.message);
       setStatus("success");
+      track("audit_requested", { language });
       setForm(emptyForm);
     } catch (err) {
+      // The service's own message is in English and technical, so it only goes to the console
+      console.error("Contact form:", err);
       setStatus("error");
-      setErrorMsg(err instanceof Error ? err.message : t("form.genericError"));
+      track("audit_request_failed", { language });
     }
   }
 
@@ -86,14 +81,14 @@ export function ContactSection() {
 
   return (
     <section id="contact" className={`${container} py-20 lg:py-[140px]`}>
-      <h2 className="max-w-[1180px] text-balance text-[clamp(42px,7.2vw,104px)] font-medium leading-[0.98] tracking-[-0.022em]">
+      <h2 data-animate="rise" className="max-w-[1000px] text-balance text-[clamp(38px,5.6vw,80px)] font-medium leading-none tracking-[-0.022em]">
         {t("title")}
       </h2>
       <div className="mt-10 grid gap-10 lg:mt-16 lg:grid-cols-[1fr_1.6fr] lg:gap-20">
         <div className="text-[20px] leading-[1.5] text-soft">
           <p className="max-w-[420px]">{t("text")}</p>
-          <a href="mailto:contact@advisorly.uk" className="mt-5 inline-block font-semibold text-blue underline decoration-blue/30 underline-offset-4 hover:decoration-blue">
-            contact@advisorly.uk
+          <a href={`mailto:${contactEmail}`} className="mt-5 inline-block font-semibold text-blue underline decoration-blue/30 underline-offset-4 hover:decoration-blue">
+            {contactEmail}
           </a>
         </div>
 
@@ -103,26 +98,23 @@ export function ContactSection() {
             {text("email", "email", "email", true)}
             {text("company", "text", "organization")}
             {text("phone", "tel", "tel")}
-            {selects.map(([key, name, options], i) => (
-              <div key={key} className={i === selects.length - 1 ? "sm:col-span-2" : ""}>
-                <label className={label} htmlFor={key}>{name}</label>
-                <div className="relative">
-                  <select
-                    id={key}
-                    required
-                    value={form[key]}
-                    onChange={(e) => set(key)(e.target.value)}
-                    className={`${field} appearance-none pr-11 ${form[key] ? "" : "text-[#6b7690]"}`}
-                  >
-                    <option value="" disabled>{t("form.select")}</option>
-                    {options.map((o) => (
-                      <option key={o} value={o}>{o}</option>
-                    ))}
-                  </select>
-                  <ChevronDown aria-hidden className="pointer-events-none absolute right-4 top-1/2 h-5 w-5 -translate-y-1/2 text-soft" />
-                </div>
+            <div className="sm:col-span-2">
+              <label className={label} htmlFor="problem">{t("form.problem")}</label>
+              <div className="relative">
+                <select
+                  id="problem"
+                  value={form.problem}
+                  onChange={(e) => set("problem")(e.target.value)}
+                  className={`${field} appearance-none pr-11 ${form.problem ? "" : "text-[#6b7690]"}`}
+                >
+                  <option value="">{t("form.select")}</option>
+                  {problems.map((o) => (
+                    <option key={o} value={o}>{o}</option>
+                  ))}
+                </select>
+                <ChevronDown aria-hidden className="pointer-events-none absolute right-4 top-1/2 h-5 w-5 -translate-y-1/2 text-soft" />
               </div>
-            ))}
+            </div>
             <div className="sm:col-span-2">
               <label className={label} htmlFor="message">{t("form.message")}</label>
               <textarea id="message" rows={4} value={form.message} onChange={(e) => set("message")(e.target.value)} className={field} placeholder={t("form.messagePlaceholder")} />
@@ -135,9 +127,14 @@ export function ContactSection() {
           >
             {status === "loading" ? t("form.submitting") : t("form.submit")}
           </button>
+          <p className="mt-5 text-[15px] leading-[1.5] text-soft">
+            {t.rich("form.privacyNote", {
+              link: (chunks) => <Link href="/privacy" className="underline underline-offset-4 hover:text-blue">{chunks}</Link>,
+            })}
+          </p>
           <div aria-live="polite" className="text-[17px] font-medium">
             {status === "success" && <p className="mt-5 text-[#13714b]">{t("form.success")}</p>}
-            {status === "error" && <p className="mt-5 text-[#b3261e]">{errorMsg}</p>}
+            {status === "error" && <p className="mt-5 text-[#b3261e]">{t("form.genericError", { email: contactEmail })}</p>}
           </div>
         </form>
       </div>
