@@ -10,6 +10,7 @@ import { COMPANIES, SITES, inbox, workers, documents, permits } from "@/complian
 import { useShellUser } from "./UserContext";
 import { NavProgress } from "./NavProgress";
 import { Suspense } from "react";
+import posthog from "posthog-js";
 import { useToast, useSoon, type Feature } from "@/compliance/components/Toast";
 
 function useOutside<T extends HTMLElement>(open: boolean, close: () => void) {
@@ -101,6 +102,7 @@ function Notifications() {
 
 /** Ends the demo visit and goes back to the website. */
 export async function leaveDemo() {
+  posthog.capture("demo_left", { demo: "compliance" });
   await fetch("/api/compliance-demo", { method: "DELETE" }).catch(() => null);
   window.location.assign("/");
 }

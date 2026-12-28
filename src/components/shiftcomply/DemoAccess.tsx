@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { ArrowLeft, ArrowRight, BedDouble, FileCheck2, Users } from "lucide-react";
 import { Link } from "@/i18n/navigation";
+import posthog from "posthog-js";
 
 /** The access-code form for the ShiftComply demo. A correct code opens /shiftcomply-demo. */
 export function DemoAccess() {
@@ -23,10 +24,12 @@ export function DemoAccess() {
       body: JSON.stringify({ code, locale }),
     }).catch(() => null);
     if (res?.ok) {
+      posthog.capture("demo_access_granted", { demo: "shiftcomply" });
       // Full page load: the demo app has its own layout.
       window.location.assign("/shiftcomply-demo");
       return;
     }
+    posthog.capture("demo_access_failed", { demo: "shiftcomply", reason: res?.status === 401 ? "wrong_code" : "error" });
     setError(res?.status === 401 ? t("wrong") : t("failed"));
     setBusy(false);
   };

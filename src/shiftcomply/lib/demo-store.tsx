@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useMemo, useRef, useState, type ReactNode } from "react";
+import posthog from "posthog-js";
 import * as sample from "./mock-data";
 import type { ActivityItem, DocumentItem, Employee, Room } from "./mock-data";
 import { addDays, TODAY, toISO } from "./dates";
@@ -540,6 +541,7 @@ export function DemoStoreProvider({ children }: { children: ReactNode }) {
       loadDemoData: () => change(() => ({ next: seed(), message: t("Sample data restored") }), s),
 
       signOut: async () => {
+        posthog.capture("demo_left", { demo: "shiftcomply" });
         await fetch("/api/shiftcomply-demo", { method: "DELETE" });
         window.location.href = sitePath(lang, "/shiftcomply");
       },
